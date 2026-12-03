@@ -1,8 +1,9 @@
 # Games Palace · Calcinaia
 
-Sito vetrina e video promo per i monitor in sala, costruiti sul marchio originale della sala
-(cinque stelle oro, "Games" in corsivo, PALACE maiuscolo tra due filetti) e sui colori dell'arredamento:
-avorio, rosso del tappeto, oro. Font: Pinyon Script, Cormorant Garamond, Montserrat (inclusi in locale).
+Sito vetrina e video promo per i monitor in sala. Logo: versione **A "Firma"** — "Games" in corsivo,
+PALACE tra due filetti e **VLT & SLOT** sotto, senza le stelle (file in `brand/logo/`; le altre proposte
+sono in `brand/proposte-logo/`). Colori dell'arredamento: avorio, rosso del tappeto, oro.
+Font: Cormorant Garamond e Montserrat (inclusi in locale).
 Le foto della sala sono in `site/foto/` e sono usate sia dal sito sia dai video.
 
 ## Sito — `site/`
@@ -11,7 +12,10 @@ Sito statico (HTML/CSS/JS, nessuna dipendenza, font inclusi in locale): si pubbl
 - Avviso maggiore età all'ingresso, fascia "gioco responsabile" e numero verde ISS nel footer.
 - **Foto**: sono in `site/foto/` (ingrandite dalle foto Google originali). Per sostituirne una basta
   sovrascrivere il file con lo stesso nome; le nuove foto professionali miglioreranno molto la resa.
-- Testi, telefono e orari sono in `site/index.html`.
+- Testi, telefono e orari sono in `site/index.html`. Gli orari sono sempre in vista: nella barra in alto,
+  nell'intestazione e nella sezione "Dove siamo".
+- **Natale**: neve leggera nell'intestazione, sezione "Buone Feste" con luci e palline, ticker con gli auguri.
+  Dopo le feste basta togliere `class="natale"` dal tag `<html>` in `site/index.html`.
 
 ## Video — `video/`
 ### Canali — `video/out/TV-1.mp4` … `TV-5.mp4` e `BAR.mp4`
@@ -37,11 +41,20 @@ Tutti i testi stanno nell'area sicura delle TV (5% dai bordi, così l'overscan n
 vanno mai a capo spezzando le parole: il renderer lo controlla su ogni scena e si ferma se trova un testo tagliato.
 
 ### Scene singole — `video/out/scene/`
-apertura · nuova-gestione · orari · sala-vlt-slot (rulli) · jackpot · galleria · vlt · slot · bar ·
-promo-caffe · promozioni · aperitivo · mattino · notte · dove-siamo (non usata nei canali) · accoglienza · gioco-responsabile
+apertura · nuova-gestione · orari · sala-vlt-slot (rulli) · jackpot · jackpot-rete · galleria · vlt · slot · bar ·
+promo-caffe · aperitivo · mattino · notte · dove-siamo (non usata nei canali) · accoglienza · gioco-responsabile ·
+natale-auguri · natale-anno-nuovo · natale-feste · natale-brindisi
+
+Ogni canale ha sempre le scene orari e jackpot (in due versioni) e, durante le feste, gli auguri di Natale.
+
+### Tema di Natale
+Neve, filo di luci sotto l'intestazione, palline appese ai lati e "Buone Feste" accanto a "Nuova gestione",
+in tutte le scene. Si attiva con `tema: "natale"` in `video/scenes/contenuti.js`. Dopo le feste:
+`tema: ""`, togliere le scene `natale-*` dai canali in `videos.json` e rilanciare `node render.mjs`.
 
 ### Immagini statiche — `video/out/`
-`sfondo-monitor.png` (logo, Sala VLT & Slot, orari) e `sfondo-monitor-solo-logo.png`, in 4K (3840×2160).
+In 4K (3840×2160), senza indirizzo: `sfondo-monitor-natale.png` e `sfondo-monitor-natale-solo-logo.png` (con neve,
+palline e "Buone Feste"), `sfondo-monitor.png` e `sfondo-monitor-solo-logo.png` (versione normale, per dopo le feste).
 
 ### Modificare testi, promo e canali
 - **Testi e info** (orari, indirizzo, telefono, testi di ogni scheda): `video/scenes/contenuti.js`.

@@ -12,6 +12,12 @@
   .frame::before{content:"";position:absolute;inset:12px;border:1px solid rgba(201,162,74,.25)}
   body.solo-logo .txt{display:none}
   body.solo-logo .biglogo .logo{width:1000px}
+  .feste{display:none;margin-top:44px;font:italic 500 64px/1 var(--gp-serif);color:var(--gp-gold-light)}
+  .tema-natale .feste{display:block}
+  .tema-natale .biglogo .logo{width:780px}
+  .tema-natale.solo-logo .biglogo .logo{width:900px}
+  .hang{position:absolute;inset:0;z-index:5}
+  .hang .bauble{top:42px}
 </style></head>
 <body data-duration="1" data-chrome="legal">
 <div class="stage">
@@ -20,13 +26,19 @@
   <div class="rays"></div>
   <div class="sparkles"></div>
   <div class="frame"></div>
+  <div class="hang"></div>
   <div class="center">
     <div class="biglogo" data-logo></div>
-    <div class="kicker kick txt"><span class="line"></span>Sala VLT &amp; Slot<span class="line"></span></div>
+    <div class="feste">Buone Feste</div>
     <div class="hours txt">Tutti i giorni · 10:00 – 03:00</div>
   </div>
 </div>
 <script>if (new URLSearchParams(location.search).get("info") === "0") document.body.classList.add("solo-logo");</script>
 <script src="contenuti.js"></script>
 <script src="common.js"></script>
+<script>
+  if (document.body.classList.contains("tema-natale"))
+    [[120, 150, 110, "rosso"], [290, 60, 80, "oro"], [190, 330, 70, "verde"], [1690, 140, 110, "oro"], [1530, 50, 80, "rosso"], [1640, 320, 70, "verde"]]
+      .forEach(function (b, i) { hangBauble(document.querySelector(".hang"), b[0], b[1], b[2], b[3], -i * 0.7); });
+</script>
 </body></html>

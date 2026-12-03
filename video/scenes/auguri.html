@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Auguri</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  /* Auguri di Natale (?v=natale) e di Anno Nuovo (?v=anno) */
+  .bokeh{position:absolute;inset:0;z-index:-1;overflow:hidden}
+  .bokeh i{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(243,195,90,.55),rgba(243,195,90,0) 70%);animation:drift 9s ease-in-out infinite alternate both}
+  .bokeh i:nth-child(3n){background:radial-gradient(circle,rgba(224,40,79,.45),rgba(224,40,79,0) 70%)}
+  @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(40px,-30px) scale(1.15)}}
+  .hang{position:absolute;inset:0;z-index:5;pointer-events:none}
+  .hang .bauble{top:150px}
+  .star{width:120px;height:120px;margin-bottom:10px;filter:drop-shadow(0 0 24px rgba(243,220,149,.9));animation:glow 2.4s ease-in-out infinite alternate both}
+  @keyframes glow{from{transform:scale(.94);filter:drop-shadow(0 0 10px rgba(243,220,149,.6))}to{transform:scale(1.04);filter:drop-shadow(0 0 34px rgba(243,220,149,1))}}
+  .big{margin-top:10px;width:1150px;font:italic 500 190px/1 var(--gp-serif);text-transform:none;letter-spacing:.01em}
+  .sub{margin-top:26px;width:1150px}
+  .note{margin-top:40px}
+  .year{display:flex;gap:16px;margin-top:20px}
+  .win{width:150px;height:200px;border-radius:14px;overflow:hidden;position:relative;background:rgba(18,6,10,.8);border:3px solid rgba(201,162,74,.7);
+    box-shadow:inset 0 18px 24px rgba(0,0,0,.8),inset 0 -18px 24px rgba(0,0,0,.8)}
+  .win .strip{position:absolute;left:0;right:0;top:0}
+  .win .strip div{height:200px;display:grid;place-items:center;font:600 160px/1 var(--gp-serif);color:#fff3c4}
+  .win .strip div:last-child{background:var(--gp-gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .anno .big{font-size:150px}
+</style></head>
+<body data-duration="11" data-manual>
+<div class="stage">
+  <img class="photo" alt="">
+  <div class="vignette"></div>
+  <div class="bokeh"></div>
+  <div class="hang"></div>
+  <div class="content"><div class="center"></div></div>
+</div>
+<script src="contenuti.js"></script>
+<script src="common.js"></script>
+<script>
+  var v = new URLSearchParams(location.search).get("v") || "natale";
+  var C = document.querySelector(".center");
+  document.querySelector(".photo").src = "../../site/foto/" + (v === "anno" ? "sala-vlt.jpg" : "accoglienza.jpg");
+  var STAR = '<svg class="star" viewBox="0 0 100 100" data-in="inZoom .3"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".6" stop-color="#c9a24a"/><stop offset="1" stop-color="#94702a"/></linearGradient></defs>' +
+    '<path d="M50 2 L58 42 L98 50 L58 58 L50 98 L42 58 L2 50 L42 42Z" fill="url(#sg)"/><path d="M50 22 L54 46 L78 50 L54 54 L50 78 L46 54 L22 50 L46 46Z" fill="#fff8e6" transform="rotate(45 50 50)" opacity=".8"/></svg>';
+  if (v === "anno") {
+    document.body.classList.add("anno");
+    C.innerHTML = '<span class="t-tag" data-in="inZoom .3">Games Palace</span>' +
+      '<div class="year" data-nocheck data-in="inFade .5"></div>' +
+      '<div class="t-title big" data-fit="160" data-in="inUp 2.9"><span class="shine">Buon Anno</span></div>' +
+      '<div class="t-sub sub" data-fit="140" data-in="inUp 3.5">Grazie per averci scelto: vi aspettiamo anche nel nuovo anno</div>';
+    var from = "2026", to = "2027", Y = document.querySelector(".year"), H = 200;
+    to.split("").forEach(function (ch, k) {
+      var html = "<div>" + from[k] + "</div>", n = from[k] === ch ? 1 : 12;
+      if (n > 1) for (var i = 1; i < n - 1; i++) html += "<div>" + ((Number(from[k]) + i) % 10) + "</div>";
+      if (n > 1) html += "<div>" + ch + "</div>";
+      Y.insertAdjacentHTML("beforeend", '<div class="win"><div class="strip">' + html + "</div></div>");
+      if (n > 1) Y.lastChild.firstChild.animate([{ transform: "translateY(0)" }, { transform: "translateY(" + -(n - 1) * H + "px)" }],
+        { duration: 1600, delay: 900, easing: "cubic-bezier(.25,.1,.2,1.03)", fill: "both" });
+    });
+  } else {
+    C.innerHTML = STAR +
+      '<div class="t-title big" data-fit="200" data-in="inUp .8"><span class="shine">Buone Feste</span></div>' +
+      '<div class="t-sub sub" data-fit="140" data-in="inUp 1.5">Il Games Palace vi augura un sereno Natale e un felice Anno Nuovo</div>' +
+      '<span class="t-note note" data-in="inZoom 2.2">Tutti i giorni · 10:00 – 03:00</span>';
+  }
+  var hang = document.querySelector(".hang");
+  [[150, 120, 92, "rosso"], [330, 40, 70, "oro"], [1540, 70, 76, "oro"], [1700, 150, 96, "rosso"], [1620, 10, 54, "verde"], [250, 230, 58, "verde"]]
+    .forEach(function (b, i) { hangBauble(hang, b[0], b[1], b[2], b[3], -i * 0.7); });
+  var bk = document.querySelector(".bokeh");
+  for (var i = 0; i < 22; i++) {
+    var e = document.createElement("i"), s = 80 + rnd() * 220;
+    e.style.cssText = "left:" + rnd() * 100 + "%;top:" + rnd() * 90 + "%;width:" + s + "px;height:" + s + "px;margin:" + -s / 2 + "px;animation-delay:" + -rnd() * 9 + "s";
+    bk.appendChild(e);
+  }
+  GP.ready();
+</script>
+</body></html>

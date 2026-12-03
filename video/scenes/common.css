@@ -66,7 +66,7 @@ body{font-family:var(--gp-sans);color:var(--gp-ivory)}
 .t-note{display:inline-block;padding:20px 52px;background:var(--gp-gold-grad);color:#2a1a05;font:800 30px/1 var(--gp-sans);letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
 .t-points{list-style:none;margin:0;padding:0;display:grid;gap:22px;text-align:left}
 .t-points li{display:flex;align-items:center;gap:22px;font:600 44px/1.15 var(--gp-sans);color:#fff}
-.t-points li::before{content:"";flex:none;width:30px;height:30px;background:var(--gp-gold-grad);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.t-points li::before{content:"";flex:none;width:22px;height:22px;background:var(--gp-gold-grad);transform:rotate(45deg);margin:0 4px}
 
 .shine{background:linear-gradient(100deg,#94702a 0%,#c9a24a 20%,#fff3c4 30%,#c9a24a 40%,#94702a 60%,#c9a24a 80%,#fff3c4 90%,#c9a24a 100%);
   background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
@@ -86,3 +86,22 @@ body{font-family:var(--gp-sans);color:var(--gp-ivory)}
 @keyframes inRight{from{opacity:0;transform:translateX(80px)}to{opacity:1;transform:none}}
 @keyframes inFade{from{opacity:0}to{opacity:1}}
 @keyframes out{from{opacity:1}to{opacity:0}}
+
+/* ---------- Tema di Natale ---------- */
+.snow{position:absolute;inset:0;z-index:20;pointer-events:none;overflow:hidden}
+.snow i{position:absolute;top:-20px;border-radius:50%;background:radial-gradient(circle,#fff 0%,rgba(255,255,255,.85) 40%,rgba(255,255,255,0) 72%);
+  animation-name:snowfall,snowsway;animation-timing-function:linear,ease-in-out;animation-iteration-count:infinite,infinite;animation-direction:normal,alternate;animation-fill-mode:both,both}
+@keyframes snowfall{from{transform:translateY(0)}to{transform:translateY(1140px)}}
+@keyframes snowsway{from{translate:-22px 0}to{translate:22px 0}}
+.lights{position:absolute;left:0;top:0;width:1920px;height:240px;z-index:31;pointer-events:none}
+.lights svg{position:absolute;inset:0}
+.lights i{position:absolute;width:11px;height:16px;margin:-2px 0 0 -5.5px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--c);
+  box-shadow:0 0 14px 4px var(--c);animation:twinkle 2s ease-in-out infinite both}
+.lights i::before{content:"";position:absolute;left:3px;top:-4px;width:5px;height:5px;background:#3a3127;border-radius:1px}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
+.tema-natale .topbar::after{display:none}
+.baubles-side{position:absolute;inset:0;z-index:31;pointer-events:none}
+.bauble{position:absolute;top:174px;transform-origin:50% 0;animation:swing 3.6s ease-in-out infinite alternate both}
+.bauble__str{display:block;width:2px;height:var(--len);margin:0 auto;background:linear-gradient(#c9a24a,#94702a)}
+.bauble svg{display:block;width:100%;height:auto;margin-top:-2px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
+@keyframes swing{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}

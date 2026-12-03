@@ -27,6 +27,13 @@
       "scene": "jackpot.html"
     },
     {
+      "name": "jackpot-rete",
+      "scene": "jackpot.html",
+      "params": {
+        "v": "2"
+      }
+    },
+    {
       "name": "galleria",
       "scene": "galleria.html"
     },
@@ -56,13 +63,6 @@
       "scene": "card.html",
       "params": {
         "id": "caffe"
-      }
-    },
-    {
-      "name": "promozioni",
-      "scene": "card.html",
-      "params": {
-        "id": "promozioni"
       }
     },
     {
@@ -106,21 +106,51 @@
       "params": {
         "id": "responsabile"
       }
+    },
+    {
+      "name": "natale-auguri",
+      "scene": "auguri.html",
+      "params": {
+        "v": "natale"
+      }
+    },
+    {
+      "name": "natale-anno-nuovo",
+      "scene": "auguri.html",
+      "params": {
+        "v": "anno"
+      }
+    },
+    {
+      "name": "natale-feste",
+      "scene": "card.html",
+      "params": {
+        "id": "natale"
+      }
+    },
+    {
+      "name": "natale-brindisi",
+      "scene": "card.html",
+      "params": {
+        "id": "brindisi"
+      }
     }
   ],
   "canali": [
     {
       "name": "TV-1",
       "order": [
-        "apertura",
-        "vlt",
-        "promo-caffe",
-        "orari",
+        "natale-auguri",
         "jackpot",
+        "vlt",
+        "orari",
+        "jackpot-rete",
+        "promo-caffe",
+        "natale-feste",
         "gioco-responsabile",
+        "sala-vlt-slot",
         "bar",
         "notte",
-        "promozioni",
         "galleria"
       ]
     },
@@ -128,44 +158,50 @@
       "name": "TV-2",
       "order": [
         "sala-vlt-slot",
+        "natale-feste",
+        "jackpot",
         "nuova-gestione",
-        "promozioni",
-        "galleria",
         "orari",
-        "aperitivo",
+        "galleria",
+        "natale-anno-nuovo",
+        "jackpot-rete",
         "gioco-responsabile",
         "slot",
-        "jackpot",
-        "promo-caffe"
+        "aperitivo",
+        "apertura"
       ]
     },
     {
       "name": "TV-3",
       "order": [
-        "jackpot",
+        "jackpot-rete",
         "orari",
+        "natale-auguri",
         "bar",
         "mattino",
-        "apertura",
+        "jackpot",
         "accoglienza",
         "gioco-responsabile",
+        "natale-brindisi",
         "vlt",
         "notte",
-        "promozioni"
+        "apertura"
       ]
     },
     {
       "name": "TV-4",
       "order": [
         "galleria",
-        "apertura",
-        "slot",
+        "natale-anno-nuovo",
         "jackpot",
+        "slot",
+        "orari",
         "notte",
+        "natale-auguri",
         "promo-caffe",
         "gioco-responsabile",
+        "jackpot-rete",
         "sala-vlt-slot",
-        "orari",
         "aperitivo"
       ]
     },
@@ -173,47 +209,68 @@
       "name": "TV-5",
       "order": [
         "orari",
-        "sala-vlt-slot",
-        "accoglienza",
-        "promozioni",
-        "vlt",
-        "gioco-responsabile",
-        "nuova-gestione",
         "jackpot",
+        "natale-feste",
+        "accoglienza",
+        "vlt",
+        "natale-brindisi",
+        "gioco-responsabile",
+        "jackpot-rete",
+        "nuova-gestione",
         "mattino",
+        "natale-auguri",
         "slot"
       ]
     },
     {
       "name": "BAR",
       "order": [
+        "natale-brindisi",
         "bar",
-        "promo-caffe",
-        "aperitivo",
         "orari",
+        "promo-caffe",
+        "natale-auguri",
+        "jackpot",
+        "aperitivo",
         "mattino",
-        "accoglienza",
         "gioco-responsabile",
         "galleria",
-        "promozioni",
+        "natale-anno-nuovo",
         "nuova-gestione",
         "notte",
-        "apertura"
+        "accoglienza"
       ]
     }
   ],
   "immagini": [
     {
+      "name": "sfondo-monitor-natale",
+      "scene": "sfondo.html",
+      "at": 4
+    },
+    {
+      "name": "sfondo-monitor-natale-solo-logo",
+      "scene": "sfondo.html",
+      "at": 4,
+      "params": {
+        "info": "0"
+      }
+    },
+    {
       "name": "sfondo-monitor",
       "scene": "sfondo.html",
-      "at": 0.5
+      "at": 0.5,
+      "params": {
+        "tema": ""
+      }
     },
     {
       "name": "sfondo-monitor-solo-logo",
       "scene": "sfondo.html",
       "at": 0.5,
       "params": {
-        "info": "0"
+        "info": "0",
+        "tema": ""
       }
     }
   ],

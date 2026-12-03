@@ -5,7 +5,9 @@ window.INFO = {
   orariEtichetta: "Tutti i giorni",
   orari: "10:00 – 03:00",
   indirizzo: "Via del Tiglio 149/F · Calcinaia",
-  telefono: "0587 291514"
+  telefono: "0587 291514",
+  // Tema stagionale: "natale" aggiunge neve, luci e decorazioni a tutte le scene. Dopo le feste: tema: "" e rilanciare il render.
+  tema: "natale"
 };
 
 // Schede: layout "centro" (testo centrato, foto sfocata dietro) o "foto" (foto a sinistra, testo a destra).
@@ -23,8 +25,6 @@ window.SCHEDE = {
     punti: ["Caffetteria", "Bibite e aperitivi", "Servizio attento e cortese"], nota: "Vi aspettiamo al bar" },
   caffe: { layout: "centro", foto: "bar.jpg", tag: "Benvenuto", titolo: "Il caffè è offerto dalla casa",
     sotto: "Un benvenuto dalla nuova gestione", nota: "Chiedete al bar" },
-  promozioni: { layout: "centro", foto: "corridoio.jpg", tag: "In sala", titolo: "Promozioni in sala",
-    sotto: "Iniziative riservate ai nostri clienti, ogni settimana", nota: "Informazioni al bar" },
   aperitivo: { layout: "centro", foto: "bar.jpg", tag: "Bar", titolo: "L'aperitivo al Games Palace",
     sotto: "Una pausa di gusto, in un ambiente elegante", nota: "Vi aspettiamo al bar" },
   mattino: { layout: "centro", foto: "bar.jpg", tag: "Dalle 10:00", titolo: "Buongiorno al Games Palace",
@@ -35,6 +35,11 @@ window.SCHEDE = {
     punti: ["Via del Tiglio 149/F", "Centro Torretta White", "56012 Calcinaia (PI)"], nota: "Tel. 0587 291514" },
   accoglienza: { layout: "foto", foto: "accoglienza.jpg", tag: "Accoglienza", titolo: "Benvenuti",
     punti: ["Ambiente elegante e curato", "Spazi confortevoli", "Accoglienza cortese"], nota: "Tutti i giorni dalle 10:00" },
+  // Scene di Natale (usate dai canali solo durante le feste)
+  natale: { layout: "centro", foto: "accoglienza.jpg", tag: "Natale al Games Palace", titolo: "Vi aspettiamo per le feste",
+    sotto: "Sala VLT & Slot aperta tutti i giorni, in orario continuato", nota: "10:00 – 03:00" },
+  brindisi: { layout: "foto", foto: "bar.jpg", tag: "Bar · Feste", titolo: "Un brindisi per le feste",
+    punti: ["Caffetteria e aperitivi", "Un'atmosfera calda ed elegante", "Servizio attento e cortese"], nota: "Tutti i giorni · 10:00 – 03:00" },
   responsabile: { layout: "centro", tag: "Gioco responsabile", titolo: "Il gioco è un divertimento",
     punti: ["Stabilite un limite di tempo e di spesa", "Gioco vietato ai minori di 18 anni", "Telefono Verde: 800 558 822"] }
 };

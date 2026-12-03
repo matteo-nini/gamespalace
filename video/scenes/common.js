@@ -10,6 +10,10 @@
   var seed = 7;
   window.rnd = function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
 
+  var q = new URLSearchParams(location.search);
+  var TEMA = q.has("tema") ? q.get("tema") : (I.tema || "");
+  if (TEMA) document.body.classList.add("tema-" + TEMA);
+
   var LOGO = '<img class="logo" src="../../site/assets/logo-light.svg" alt="">';
   document.querySelectorAll("[data-logo]").forEach(function (el) { el.innerHTML = LOGO; });
 
@@ -18,9 +22,9 @@
   var chrome = document.body.dataset.chrome || "full";
   var html = "";
   if (chrome === "full") {
-    html += '<div class="topshade"></div><div class="topbar">' + LOGO + '<div class="topbar__title"><b>' + I.sala + "</b><small>" + I.sottotitolo + "</small></div></div>" +
+    html += '<div class="topshade"></div><div class="topbar">' + LOGO + '<div class="topbar__title"><b>' + I.sala + "</b><small>" + I.sottotitolo + (TEMA === "natale" ? " · Buone Feste" : "") + "</small></div></div>" +
       '<div class="infobar"><div class="infobar__in">' +
-      '<div class="infobar__hours"><small>' + I.orariEtichetta + "</small><b>" + I.orari + "</b></div>" +
+      '<div class="infobar__hours"><small>Aperti ' + I.orariEtichetta.toLowerCase() + "</small><b>" + I.orari + "</b></div>" +
       '<div class="infobar__sep"></div>' +
       '<div class="infobar__addr"><small>Dove siamo</small><b>' + I.indirizzo + "</b></div>" +
       '<div class="infobar__sep"></div>' +
@@ -30,6 +34,64 @@
   html += '<div class="legal"><b>18+</b>Gioco vietato ai minori · Il gioco può causare dipendenza patologica · Gioca responsabilmente · Telefono Verde 800 558 822</div>';
   if (chrome === "full") html += '<div class="fadebox"></div>';
   stage.insertAdjacentHTML("beforeend", html);
+
+  // ---------- Tema di Natale: neve, filo di luci sotto l'intestazione, palline appese ai lati ----------
+  // Tutto in CSS/Web Animations e pseudo-casuale deterministico, quindi ogni render è identico.
+  var BAUBLE = function (c1, c2, id) {
+    return '<svg viewBox="0 0 60 74" aria-hidden="true"><defs><radialGradient id="' + id + '" cx=".35" cy=".38" r=".75">' +
+      '<stop offset="0" stop-color="' + c1 + '"/><stop offset="1" stop-color="' + c2 + '"/></radialGradient></defs>' +
+      '<rect x="23" y="0" width="14" height="12" rx="2" fill="#c9a24a"/><rect x="23" y="9" width="14" height="3" fill="#94702a"/>' +
+      '<circle cx="30" cy="42" r="29" fill="url(#' + id + ')"/>' +
+      '<path d="M5 38 Q30 48 55 38" stroke="#ecd593" stroke-width="2.4" fill="none" opacity=".85"/>' +
+      '<path d="M7 50 Q30 60 53 50" stroke="#ecd593" stroke-width="1.4" fill="none" opacity=".6"/>' +
+      '<ellipse cx="20" cy="30" rx="7" ry="4.5" fill="#fff" opacity=".55" transform="rotate(-35 20 30)"/></svg>';
+  };
+  window.GP_BAUBLE = BAUBLE;
+  window.hangBauble = function (parent, x, len, size, kind, delay) {
+    var col = kind === "oro" ? ["#fff3c4", "#a77c22"] : kind === "verde" ? ["#5fb07a", "#0f3d24"] : ["#ff6b81", "#7d0a1f"];
+    var b = document.createElement("div");
+    b.className = "bauble";
+    b.style.cssText = "left:" + x + "px;width:" + size + "px;--len:" + len + "px";
+    b.innerHTML = '<i class="bauble__str"></i>' + BAUBLE(col[0], col[1], "bg" + Math.round(rnd() * 1e9));
+    b.style.animationDelay = (delay || 0) + "s";
+    parent.appendChild(b);
+    return b;
+  };
+  function natale() {
+    var snow = document.createElement("div");
+    snow.className = "snow"; snow.setAttribute("aria-hidden", "true");
+    for (var i = 0; i < 110; i++) {
+      var f = document.createElement("i"), z = rnd();
+      var size = 3 + z * 9;
+      f.style.cssText = "left:" + (rnd() * 104 - 2) + "%;width:" + size + "px;height:" + size + "px;opacity:" + (0.35 + z * 0.55).toFixed(2) +
+        ";animation-duration:" + (16 - z * 8).toFixed(2) + "s," + (2.5 + rnd() * 3).toFixed(2) + "s;animation-delay:" + (-rnd() * 16).toFixed(2) + "s," + (-rnd() * 5).toFixed(2) + "s" +
+        (z < 0.3 ? ";filter:blur(1.5px)" : "");
+      snow.appendChild(f);
+    }
+    stage.appendChild(snow);
+    if (chrome !== "full") return;
+    // Filo di luci a festoni, appeso sotto l'intestazione
+    var W = 1920, Y = 172, SAG = 26, N = 8, seg = W / N, path = "", bulbs = "";
+    var COLS = ["#fff3c4", "#f3c35a", "#e0284f", "#fff3c4", "#7fd39a"];
+    for (var k = 0; k < N; k++) {
+      var x0 = k * seg, x1 = x0 + seg;
+      path += (k ? " " : "M0 " + Y) + " Q" + (x0 + seg / 2) + " " + (Y + SAG * 2) + " " + x1 + " " + Y;
+      for (var j = 1; j <= 5; j++) {
+        var t = j / 6, bx = x0 + seg * t, by = Y + 2 * SAG * 2 * t * (1 - t) / 1;
+        var c = COLS[(k * 5 + j) % COLS.length];
+        bulbs += '<i style="left:' + bx.toFixed(1) + "px;top:" + by.toFixed(1) + "px;--c:" + c + ";animation-delay:" + (-rnd() * 2).toFixed(2) + "s;animation-duration:" + (1.4 + rnd() * 1.4).toFixed(2) + 's"></i>';
+      }
+    }
+    stage.insertAdjacentHTML("beforeend", '<div class="lights" aria-hidden="true"><svg width="1920" height="240"><path d="' + path +
+      '" stroke="#1d3a26" stroke-width="3" fill="none"/></svg>' + bulbs + "</div>");
+    // Palline appese ai margini (fuori dall'area dei testi)
+    var side = document.createElement("div");
+    side.className = "baubles-side"; side.setAttribute("aria-hidden", "true");
+    stage.appendChild(side);
+    hangBauble(side, 22, 70, 52, "rosso", 0);
+    hangBauble(side, 1846, 110, 52, "oro", -1.2);
+  }
+  if (TEMA === "natale") natale();
 
   // Adatta il corpo dei testi [data-fit="altezza max in px"]: niente parole che escono dal riquadro
   window.fitText = function () {
