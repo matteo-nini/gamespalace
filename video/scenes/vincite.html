@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Muro delle vincite</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  /* Ticket grande a sinistra che cambia ogni ~4 s, elenco di tutte le vincite a destra. ?start=N ruota l'ordine */
+  .stack{position:absolute;left:0;top:20px;width:980px;height:600px}
+  .ticket{position:absolute;inset:0;opacity:0}
+  .ticket__photo{position:absolute;left:10px;right:10px;top:6px;height:430px;display:grid;place-items:center}
+  .ticket__photo img{max-width:100%;max-height:100%;display:block;background:#fff;padding:14px;
+    box-shadow:0 0 0 3px #c9a24a,0 30px 70px -20px rgba(0,0,0,.85),0 0 90px rgba(201,162,74,.25);transform:rotate(-1.2deg)}
+  .ticket__cap{position:absolute;left:0;right:0;top:470px;display:flex;align-items:center;justify-content:center;gap:34px;
+    padding:18px 30px;background:linear-gradient(180deg,#c3173a,#8a0c24);box-shadow:0 0 0 3px #c9a24a}
+  .ticket__amount{font:800 76px/1 var(--gp-sans);color:#fff;white-space:nowrap}
+  .ticket__date{font:italic 500 38px/1.1 var(--gp-serif);color:var(--gp-gold-light);white-space:nowrap}
+  .side{position:absolute;left:1040px;right:0;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
+  .side .t-title{font-size:84px;width:100%}
+  .side .t-sub{margin-top:14px;font-size:42px;width:100%}
+  .list{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:10px}
+  .list li{display:flex;justify-content:space-between;align-items:baseline;padding:12px 22px;border-left:4px solid rgba(201,162,74,.35);background:rgba(18,6,10,.35)}
+  .list li span{font:500 30px/1 var(--gp-sans);color:#e3d8cc;white-space:nowrap}
+  .list li b{font:800 34px/1 var(--gp-sans);color:#fff;white-space:nowrap}
+  .list li.on{border-left-color:#ecd593;background:linear-gradient(90deg,rgba(179,18,46,.85),rgba(179,18,46,.35))}
+  .list li.on b{color:var(--gp-gold-light)}
+</style></head>
+<body data-duration="23" data-manual>
+<div class="stage">
+  <img class="photo" src="../../site/foto/sala-vlt.jpg" alt="">
+  <div class="vignette"></div>
+  <div class="rays"></div>
+  <div class="sparkles"></div>
+  <div class="content">
+    <div class="stack"></div>
+    <div class="side">
+      <span class="t-tag" data-in="inRight .3" style="align-self:flex-start">Vincite in sala</span>
+      <div class="t-title" data-fit="100" data-in="inRight .6" style="margin-top:22px"><span class="shine">Il muro delle vincite</span></div>
+      <div class="t-sub" data-fit="60" data-in="inRight .9">Ticket pagati al Games Palace</div>
+      <ul class="list"></ul>
+    </div>
+  </div>
+</div>
+<script src="contenuti.js"></script>
+<script src="common.js"></script>
+<script>
+  var MESI = ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
+  var GG = ["Domenica","Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato"];
+  var euro = function (n) { // € 3.400,04 (separatore delle migliaia anche sotto 10.000)
+    var p = n.toFixed(2).split("."); return "€ " + p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ".") + "," + p[1]; };
+  var parse = function (s) { var p = s.split("-"); return new Date(+p[0], p[1] - 1, +p[2]); };
+  var V = VINCITE.slice(0, 5);
+  var start = Number(new URLSearchParams(location.search).get("start") || 0) % V.length;
+  var order = V.slice(start).concat(V.slice(0, start));
+  var stack = document.querySelector(".stack"), list = document.querySelector(".list");
+  var T0 = 900, SLOT = 21000 / order.length;
+  V.forEach(function (v) {
+    var d = parse(v.data);
+    list.insertAdjacentHTML("beforeend", "<li><span>" + d.getDate() + " " + MESI[d.getMonth()] + "</span><b>" + euro(v.importo) + "</b></li>");
+  });
+  list.querySelectorAll("li").forEach(function (li, i) { li.dataset.in = "inRight " + (1.2 + i * 0.15).toFixed(2); });
+  order.forEach(function (v, k) {
+    var d = parse(v.data);
+    stack.insertAdjacentHTML("beforeend", '<div class="ticket"><div class="ticket__photo"><img src="../ticket/' + v.foto + '" alt=""></div>' +
+      '<div class="ticket__cap"><div class="ticket__amount">' + euro(v.importo) + '</div>' +
+      '<div class="ticket__date">' + GG[d.getDay()] + " " + d.getDate() + " " + MESI[d.getMonth()] + " " + d.getFullYear() + " · ore " + v.ora + "</div></div></div>");
+    var t = stack.lastChild, at = T0 + k * SLOT;
+    t.animate([{ opacity: 0, transform: "translateX(-60px) scale(.96)" }, { opacity: 1, transform: "none", offset: 0.1 },
+      { opacity: 1, transform: "none", offset: 0.9 }, { opacity: 0, transform: "translateX(60px) scale(.96)" }],
+      { duration: SLOT + 300, delay: at, easing: "ease-in-out", fill: "both" });
+    var li = list.children[V.indexOf(v)];
+    setClass(li, at + 200, at + SLOT);
+  });
+  // Evidenzia la riga del ticket mostrato (animazione "a gradino", così il renderer la può fermare a qualunque istante)
+  function setClass(li, from, to) {
+    li.animate([{ background: "linear-gradient(90deg,rgba(179,18,46,.85),rgba(179,18,46,.35))", borderLeftColor: "#ecd593" },
+      { background: "linear-gradient(90deg,rgba(179,18,46,.85),rgba(179,18,46,.35))", borderLeftColor: "#ecd593" }],
+      { duration: to - from, delay: from, fill: "none" });
+  }
+  GP.ready();
+</script>
+</body></html>

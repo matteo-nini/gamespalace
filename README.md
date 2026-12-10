@@ -47,6 +47,17 @@ natale-auguri · natale-anno-nuovo · natale-feste · natale-brindisi
 
 Ogni canale ha sempre le scene orari e jackpot (in due versioni) e, durante le feste, gli auguri di Natale.
 
+### Muro delle vincite — `video/out/VINCITE.mp4` e `VINCITE-classico.mp4` (+ versioni da 1 ora)
+Canale per una TV dedicata: il muro delle vincite (ticket grande che cambia ogni ~4 s + elenco di tutte le vincite)
+alternato a orari, jackpot e gioco responsabile. `VINCITE` è natalizio, `VINCITE-classico` è per dopo le feste.
+- **Solo ticket reali** pagati in sala, con la **foto del ticket** (`video/ticket/`) e sotto importo, data e ora in grande.
+  Le foto sono ritagliate sul solo ticket (niente nomi scritti a mano) e codice a barre e codice di convalida sono
+  sfocati: con quei codici un ticket non ancora scaduto si potrebbe incassare.
+- Per aggiungere o sostituire un ticket: foto ritagliata e oscurata in `video/ticket/`, una riga in
+  `video/scenes/contenuti.js` → `VINCITE` (il muro mostra i primi 5), poi `node render.mjs muro-vincite` e `node render.mjs canali`.
+- L'importo è quello del ticket incassato (credito residuo), non necessariamente la vincita netta: per questo
+  la scritta è "Ticket pagato in sala".
+
 ### Tema di Natale
 Neve, filo di luci sotto l'intestazione, palline appese ai lati e "Buone Feste" accanto a "Nuova gestione",
 in tutte le scene. Si attiva con `tema: "natale"` in `video/scenes/contenuti.js`. Dopo le feste:
@@ -66,4 +77,5 @@ palline e "Buone Feste"), `sfondo-monitor.png` e `sfondo-monitor-solo-logo.png` 
 
 ## Da verificare prima della pubblicazione
 - Telefono `0587 291514` e indirizzo vengono dal vecchio sito: confermare che siano ancora validi con la nuova gestione.
+- Muro delle vincite: verificare con il concessionario che sia ammesso sui monitor interni (i limiti del Decreto Dignità riguardano anche la comunicazione delle vincite).
 - Pubblicità del gioco con vincite in denaro: il Decreto Dignità (art. 9, DL 87/2018) e le linee guida AGCOM limitano fortemente i messaggi promozionali, soprattutto online. Far verificare testi del sito e dei video al concessionario/consulente prima dell'uso.

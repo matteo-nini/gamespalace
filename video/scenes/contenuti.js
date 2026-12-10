@@ -43,3 +43,14 @@ window.SCHEDE = {
   responsabile: { layout: "centro", tag: "Gioco responsabile", titolo: "Il gioco è un divertimento",
     punti: ["Stabilite un limite di tempo e di spesa", "Gioco vietato ai minori di 18 anni", "Telefono Verde: 800 558 822"] }
 };
+
+// Muro delle vincite: SOLO ticket reali pagati in sala, con la foto del ticket (in video/ticket/).
+// La foto va ritagliata sul solo ticket (niente nomi) e con barcode e codice di convalida coperti.
+// Per aggiungerne uno: foto in video/ticket/, una riga qui, poi `node render.mjs muro-vincite` e `node render.mjs canali`.
+window.VINCITE = [
+  { foto: "2026-12-05.jpg", data: "2026-12-05", ora: "18:46", importo: 1170.10 },
+  { foto: "2026-12-03.jpg", data: "2026-12-03", ora: "14:55", importo: 900.00 },
+  { foto: "2026-12-01.jpg", data: "2026-12-01", ora: "21:43", importo: 3400.04 },
+  { foto: "2026-11-26.jpg", data: "2026-11-26", ora: "18:58", importo: 3000.00 },
+  { foto: "2026-11-13.jpg", data: "2026-11-13", ora: "16:31", importo: 1000.00 }
+];

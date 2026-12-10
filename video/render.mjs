@@ -28,8 +28,10 @@ const { scene, canali, immagini = [], lunghi } = JSON.parse(readFileSync(join(RO
 const filter = process.argv[2];
 const onlyLong = filter === "lunghi";
 const onlyChannels = filter === "canali" || onlyLong;
-const jobs = onlyChannels ? [] : scene.filter((v) => !filter || v.name.includes(filter));
-const stills = onlyChannels ? [] : immagini.filter((v) => !filter || v.name.includes(filter));
+// il filtro accetta più nomi separati da virgola: node render.mjs orari,jackpot
+const match = (name) => !filter || filter.split(",").some((f) => name.includes(f));
+const jobs = onlyChannels ? [] : scene.filter((v) => match(v.name));
+const stills = onlyChannels ? [] : immagini.filter((v) => match(v.name));
 
 function ffmpeg(args) {
   const p = spawn("ffmpeg", ["-y", "-loglevel", "error", ...args], { stdio: ["pipe", "inherit", "inherit"] });

@@ -134,6 +134,92 @@
       "params": {
         "id": "brindisi"
       }
+    },
+    {
+      "name": "muro-vincite",
+      "scene": "vincite.html"
+    },
+    {
+      "name": "muro-vincite-2",
+      "scene": "vincite.html",
+      "params": {
+        "start": "2"
+      }
+    },
+    {
+      "name": "muro-vincite-3",
+      "scene": "vincite.html",
+      "params": {
+        "start": "4"
+      }
+    },
+    {
+      "name": "muro-vincite-classico",
+      "scene": "vincite.html",
+      "params": {
+        "tema": ""
+      }
+    },
+    {
+      "name": "muro-vincite-classico-2",
+      "scene": "vincite.html",
+      "params": {
+        "start": "2",
+        "tema": ""
+      }
+    },
+    {
+      "name": "muro-vincite-classico-3",
+      "scene": "vincite.html",
+      "params": {
+        "start": "4",
+        "tema": ""
+      }
+    },
+    {
+      "name": "orari-classico",
+      "scene": "orario.html",
+      "params": {
+        "tema": ""
+      }
+    },
+    {
+      "name": "jackpot-classico",
+      "scene": "jackpot.html",
+      "params": {
+        "tema": ""
+      }
+    },
+    {
+      "name": "jackpot-rete-classico",
+      "scene": "jackpot.html",
+      "params": {
+        "v": "2",
+        "tema": ""
+      }
+    },
+    {
+      "name": "sala-vlt-slot-classico",
+      "scene": "rulli.html",
+      "params": {
+        "tema": ""
+      }
+    },
+    {
+      "name": "gioco-responsabile-classico",
+      "scene": "card.html",
+      "params": {
+        "id": "responsabile",
+        "tema": ""
+      }
+    },
+    {
+      "name": "vlt-classico",
+      "scene": "card.html",
+      "params": {
+        "id": "vlt",
+        "tema": ""
+      }
     }
   ],
   "canali": [
@@ -239,6 +325,34 @@
         "nuova-gestione",
         "notte",
         "accoglienza"
+      ]
+    },
+    {
+      "name": "VINCITE",
+      "order": [
+        "muro-vincite",
+        "orari",
+        "jackpot",
+        "muro-vincite-2",
+        "natale-auguri",
+        "gioco-responsabile",
+        "muro-vincite-3",
+        "jackpot-rete",
+        "sala-vlt-slot"
+      ]
+    },
+    {
+      "name": "VINCITE-classico",
+      "order": [
+        "muro-vincite-classico",
+        "orari-classico",
+        "jackpot-classico",
+        "muro-vincite-classico-2",
+        "vlt-classico",
+        "gioco-responsabile-classico",
+        "muro-vincite-classico-3",
+        "jackpot-rete-classico",
+        "sala-vlt-slot-classico"
       ]
     }
   ],
