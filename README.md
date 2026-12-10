@@ -50,10 +50,9 @@ Ogni canale ha sempre le scene orari e jackpot (in due versioni) e, durante le f
 ### Muro delle vincite — `video/out/VINCITE.mp4` e `VINCITE-classico.mp4` (+ versioni da 1 ora)
 Canale per una TV dedicata: il muro delle vincite (ticket grande che cambia ogni ~4 s + elenco di tutte le vincite)
 alternato a orari, jackpot e gioco responsabile. `VINCITE` è natalizio, `VINCITE-classico` è per dopo le feste.
-- **Solo ticket reali** pagati in sala, con la **foto del ticket** (`video/ticket/`) e sotto importo, data e ora in grande.
-  Le foto sono ritagliate sul solo ticket (niente nomi scritti a mano) e codice a barre e codice di convalida sono
-  sfocati: con quei codici un ticket non ancora scaduto si potrebbe incassare.
-- Per aggiungere o sostituire un ticket: foto ritagliata e oscurata in `video/ticket/`, una riga in
+- **Solo ticket reali** pagati in sala, con la **foto del ticket** (`video/ticket/`, integrale e non oscurata,
+  ritagliata sul solo ticket) e sotto importo, data e ora in grande. Usare solo ticket già incassati.
+- Per aggiungere o sostituire un ticket: foto ritagliata in `video/ticket/`, una riga in
   `video/scenes/contenuti.js` → `VINCITE` (il muro mostra i primi 5), poi `node render.mjs muro-vincite` e `node render.mjs canali`.
 - L'importo è quello del ticket incassato (credito residuo), non necessariamente la vincita netta: per questo
   la scritta è "Ticket pagato in sala".

@@ -45,7 +45,7 @@ window.SCHEDE = {
 };
 
 // Muro delle vincite: SOLO ticket reali pagati in sala, con la foto del ticket (in video/ticket/).
-// La foto va ritagliata sul solo ticket (niente nomi) e con barcode e codice di convalida coperti.
+// La foto va ritagliata sul solo ticket. Usare solo ticket già incassati.
 // Per aggiungerne uno: foto in video/ticket/, una riga qui, poi `node render.mjs muro-vincite` e `node render.mjs canali`.
 window.VINCITE = [
   { foto: "2026-12-05.jpg", data: "2026-12-05", ora: "18:46", importo: 1170.10 },
