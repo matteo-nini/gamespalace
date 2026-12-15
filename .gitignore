@@ -7,3 +7,6 @@ video/node_modules/
 video/out/vecchi/
 .DS_Store
 gamespalace-sito*.zip
+.claude/settings.local.json
+.impeccable/config.local.json
+gamespalace-sito-aggiornamento/
