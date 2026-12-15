@@ -1,0 +1,129 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+<link rel="stylesheet" href="/home/user/gamespalace/site/assets/brand.css">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:var(--gp-sans)}
+.k{display:none}
+:root{--f:/home/user/gamespalace/site/foto/}
+.ph{background-size:cover;background-position:center}
+/* ============ D1 Avorio & Oro ============ */
+.d1 .site{width:1440px;height:900px;background:#f8f3ea;color:#2a2420;position:relative;overflow:hidden}
+.d1 .nav{display:flex;align-items:center;justify-content:space-between;padding:22px 80px;border-bottom:1px solid #e2d6c0}
+.d1 .nav img{height:58px}.d1 .nav a{font:600 12px var(--gp-sans);letter-spacing:.22em;text-transform:uppercase;color:#2a2420;margin-left:34px;text-decoration:none}
+.d1 .nav .cta{background:#7d0a1f;color:#fff;padding:12px 22px}
+.d1 .hero{display:grid;grid-template-columns:1fr 520px;gap:80px;padding:70px 80px 0;align-items:center}
+.d1 .eyb{font:600 12px var(--gp-sans);letter-spacing:.34em;text-transform:uppercase;color:#94702a;display:flex;align-items:center;gap:14px}
+.d1 .eyb::before{content:"";width:40px;height:1px;background:#c9a24a}
+.d1 h1{font:500 78px/1.02 var(--gp-serif);margin:22px 0 0}.d1 h1 em{color:#7d0a1f}
+.d1 .lead{font:italic 500 24px/1.5 var(--gp-serif);color:#5a524b;max-width:520px;margin:26px 0 0}
+.d1 .hours{display:inline-grid;margin-top:34px;padding:18px 34px;border:1px solid #c9a24a;outline:1px solid #c9a24a;outline-offset:5px}
+.d1 .hours small{font:600 11px var(--gp-sans);letter-spacing:.3em;text-transform:uppercase;color:#94702a}.d1 .hours b{font:500 44px/1.1 var(--gp-serif)}
+.d1 .arch{height:640px;border-radius:260px 260px 0 0;box-shadow:0 0 0 1px #c9a24a,0 0 0 14px #f8f3ea,0 0 0 15px #c9a24a}
+.d1 .video{width:1920px;height:1080px;background:#f3ece0;position:relative;overflow:hidden;color:#2a2420}
+.d1 .video .arch{position:absolute;left:110px;top:170px;width:660px;height:690px}
+.d1 .video .top{position:absolute;left:96px;right:96px;top:40px;display:flex;justify-content:space-between;align-items:center}
+.d1 .video .top img{height:96px}.d1 .video .top b{font:500 46px var(--gp-serif);letter-spacing:.14em;text-transform:uppercase;color:#7d0a1f}
+.d1 .video .txt{position:absolute;left:940px;right:110px;top:260px}
+.d1 .video h2{font:500 104px/1 var(--gp-serif);margin:24px 0}.d1 .video p{font:italic 500 44px/1.3 var(--gp-serif);color:#5a524b;margin:0}
+.d1 .video .eyb{font-size:24px}
+.d1 .video .band{position:absolute;left:0;right:0;bottom:56px;height:120px;background:#7d0a1f;display:flex;align-items:center;justify-content:center;gap:70px;color:#fff;border-top:3px solid #c9a24a;border-bottom:3px solid #c9a24a}
+.d1 .video .band small{display:block;font:600 18px var(--gp-sans);letter-spacing:.3em;text-transform:uppercase;color:#ecd593}.d1 .video .band b{font:600 46px var(--gp-sans)}
+.d1 .video .legal,.d2 .video .legal,.d3 .video .legal{position:absolute;left:0;right:0;bottom:16px;text-align:center;font:600 18px var(--gp-sans)}
+.d1 .sig{width:620px;padding:22px 26px;background:#fff;display:flex;gap:24px;align-items:center;font:13px/1.6 Arial,sans-serif;color:#2a2420}
+.d1 .sig img{width:150px}.d1 .sig .bar{width:1px;align-self:stretch;background:#c9a24a}
+.d1 .sig b{font:600 17px Georgia,serif;color:#7d0a1f}.d1 .sig small{display:block;color:#94702a;letter-spacing:.2em;text-transform:uppercase;font-size:10px;margin-top:6px}
+/* ============ D2 Notte Bordeaux (Art Déco) ============ */
+.d2 .site{width:1440px;height:900px;position:relative;overflow:hidden;color:#f8f3ea;background:#140509}
+.d2 .site .ph{position:absolute;inset:0;opacity:.35;filter:sepia(.3)}
+.d2 .site::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(60,10,22,.3),#140509 85%)}
+.d2 .frame{position:absolute;inset:28px;border:1px solid rgba(201,162,74,.7);z-index:2;pointer-events:none}
+.d2 .frame::before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,162,74,.3)}
+.d2 .corner{position:absolute;width:70px;height:70px;z-index:3}
+.d2 .nav{position:absolute;z-index:4;left:80px;right:80px;top:56px;display:flex;justify-content:center;gap:46px}
+.d2 .nav a{font:600 12px var(--gp-sans);letter-spacing:.3em;text-transform:uppercase;color:#ecd593;text-decoration:none}
+.d2 .center{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.d2 .fan{width:180px;margin-bottom:-6px}
+.d2 .center img.logo{width:560px}
+.d2 .center .kick{margin-top:26px;font:600 15px var(--gp-sans);letter-spacing:.5em;text-transform:uppercase;color:#ecd593}
+.d2 .deco{margin-top:30px;display:flex;align-items:center;gap:22px}
+.d2 .deco i{width:120px;height:1px;background:linear-gradient(90deg,transparent,#c9a24a)}.d2 .deco i:last-child{transform:scaleX(-1)}
+.d2 .deco b{font:500 40px var(--gp-serif);letter-spacing:.08em;color:#fff}
+.d2 .btns{margin-top:34px;display:flex;gap:16px}.d2 .btns a{padding:15px 30px;font:600 12px var(--gp-sans);letter-spacing:.24em;text-transform:uppercase;border:1px solid #c9a24a;color:#ecd593}
+.d2 .btns a:first-child{background:linear-gradient(180deg,#f3dc95,#c9a24a 55%,#94702a);color:#2a1a05}
+.d2 .video{width:1920px;height:1080px;position:relative;overflow:hidden;background:#140509;color:#fff}
+.d2 .video .ph{position:absolute;inset:0;opacity:.32;filter:sepia(.3) blur(2px)}
+.d2 .video::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(70,12,26,.35),#140509 80%)}
+.d2 .video .frame{inset:30px 30px 92px}
+.d2 .video .center{bottom:220px;top:120px}
+.d2 .video .top{position:absolute;z-index:4;left:96px;right:96px;top:62px;display:flex;justify-content:space-between;align-items:center}
+.d2 .video .top img{height:92px}.d2 .video .top b{font:500 46px var(--gp-serif);letter-spacing:.2em;text-transform:uppercase;color:#ecd593}
+.d2 .video h2{font:500 120px/1 var(--gp-serif);letter-spacing:.06em;text-transform:uppercase;margin:16px 0 0;background:linear-gradient(180deg,#fff3c4,#c9a24a 60%,#94702a);-webkit-background-clip:text;color:transparent}
+.d2 .video p{font:italic 500 46px var(--gp-serif);margin:24px 0 0;color:#efe6d6}
+.d2 .video .band{position:absolute;z-index:4;left:96px;right:96px;bottom:118px;height:110px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #c9a24a;border-bottom:1px solid #c9a24a}
+.d2 .video .band small{display:block;font:600 18px var(--gp-sans);letter-spacing:.34em;text-transform:uppercase;color:#c9a24a}.d2 .video .band b{font:600 50px var(--gp-sans)}
+.d2 .video .legal{z-index:4;color:#cfc3b5;bottom:30px}
+.d2 .sig{width:620px;padding:22px 26px;background:#1c0a0f;display:flex;gap:24px;align-items:center;font:13px/1.6 Arial,sans-serif;color:#efe6d6;border:1px solid #c9a24a}
+.d2 .sig img{width:150px}.d2 .sig .bar{width:1px;align-self:stretch;background:#c9a24a}
+.d2 .sig b{font:600 17px Georgia,serif;color:#ecd593}.d2 .sig small{display:block;color:#c9a24a;letter-spacing:.2em;text-transform:uppercase;font-size:10px;margin-top:6px}
+.d2 .sig a{color:#efe6d6}
+/* ============ D3 Contemporaneo ============ */
+.d3 .site{width:1440px;height:900px;background:#fff;color:#141414;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.d3 .l{padding:36px 70px;display:flex;flex-direction:column}
+.d3 .nav{display:flex;align-items:center;gap:30px}.d3 .nav img{height:60px;margin-right:auto}
+.d3 .nav a{font:600 12px var(--gp-sans);letter-spacing:.16em;text-transform:uppercase;color:#141414;text-decoration:none}
+.d3 .tag{margin-top:auto;display:inline-block;align-self:flex-start;background:#b3122e;color:#fff;padding:8px 14px;font:700 12px var(--gp-sans);letter-spacing:.24em;text-transform:uppercase}
+.d3 h1{font:500 104px/.95 var(--gp-serif);margin:24px 0 0;letter-spacing:-.01em}.d3 h1 em{color:#b3122e}
+.d3 .row{display:flex;gap:34px;margin:44px 0 30px;padding-top:26px;border-top:2px solid #141414}
+.d3 .row small{display:block;font:600 11px var(--gp-sans);letter-spacing:.26em;text-transform:uppercase;color:#777}.d3 .row b{font:700 24px var(--gp-sans);white-space:nowrap}
+.d3 .r{position:relative}.d3 .r .ph{position:absolute;inset:0}
+.d3 .r .badge{position:absolute;left:-60px;bottom:70px;background:#141414;color:#fff;padding:26px 30px}
+.d3 .r .badge small{font:600 11px var(--gp-sans);letter-spacing:.26em;text-transform:uppercase;color:#ecd593}.d3 .r .badge b{display:block;font:700 46px var(--gp-sans);margin-top:6px}
+.d3 .video{width:1920px;height:1080px;display:grid;grid-template-columns:1000px 1fr;grid-template-rows:1fr 150px 54px;color:#fff;background:#141414}
+.d3 .video .ph{grid-row:1/2}
+.d3 .video .panel{background:#b3122e;padding:80px 90px 60px;display:flex;flex-direction:column}
+.d3 .video .panel img{width:300px}
+.d3 .video h2{font:500 116px/.95 var(--gp-serif);margin:auto 0 0}.d3 .video p{font:600 34px/1.35 var(--gp-sans);margin:28px 0 0;color:#ffe9ec}
+.d3 .video .band{grid-column:1/3;display:flex;align-items:center;gap:80px;padding:0 96px;background:#141414;border-top:4px solid #c9a24a}
+.d3 .video .band small{display:block;font:600 18px var(--gp-sans);letter-spacing:.3em;text-transform:uppercase;color:#ecd593}.d3 .video .band b{font:700 52px var(--gp-sans)}
+.d3 .video .legal{position:static;grid-column:1/3;background:#141414;color:#bbb;padding-top:10px}
+.d3 .sig{width:620px;padding:20px 24px;background:#fff;display:flex;gap:22px;align-items:center;font:13px/1.6 Arial,sans-serif;color:#141414;border-left:6px solid #b3122e}
+.d3 .sig img{width:140px}.d3 .sig b{font:700 16px Arial,sans-serif}.d3 .sig small{display:block;color:#b3122e;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:10px}
+.sig a{color:inherit;text-decoration:none}
+</style></head><body>
+<!-- D1 -->
+<div class="d1">
+<div class="k site" id="d1-site"><div class="nav"><img src="L.svg"><div><a>La sala</a><a>Il bar</a><a>Vincite</a><a>Dove siamo</a><a class="cta">0587 291514</a></div></div>
+<div class="hero"><div><div class="eyb">Calcinaia · Centro Torretta White</div><h1>Sala VLT &amp; Slot,<br><em>con eleganza.</em></h1><p class="lead">Un ambiente curato, un servizio attento e un bar completo. Vi aspettiamo, ogni giorno.</p>
+<div class="hours"><small>Aperti tutti i giorni</small><b>10:00 – 03:00</b></div></div><div class="arch ph" style="background-image:url(/home/user/gamespalace/site/foto/accoglienza.jpg)"></div></div></div>
+<div class="k video" id="d1-video"><div class="top"><img src="L.svg"><b>Sala VLT &amp; Slot</b></div><div class="arch ph" style="background-image:url(/home/user/gamespalace/site/foto/vlt-dettaglio.jpg)"></div>
+<div class="txt"><div class="eyb">Videolottery</div><h2>La sala VLT</h2><p>Ampia selezione di giochi e jackpot progressivi, in un ambiente curato.</p></div>
+<div class="band"><div><small>Aperti tutti i giorni</small><b>10:00 – 03:00</b></div><div><small>Dove siamo</small><b>Via del Tiglio 149/F · Calcinaia</b></div></div>
+<div class="legal">18+ · Il gioco può causare dipendenza patologica · Telefono Verde 800 558 822</div></div>
+<div class="k sig" id="d1-sig"><img src="L.svg"><div class="bar"></div><div><b>Games Palace</b><small>Sala VLT &amp; Slot · Calcinaia</small><div style="margin-top:8px">Via del Tiglio 149/F, Centro Torretta White, 56012 Calcinaia (PI)<br>Tel. 0587 291514 · <a>info@gamespalace.it</a> · <a>gamespalace.it</a><br>Aperti tutti i giorni, 10:00 – 03:00</div></div></div>
+</div>
+<!-- D2 -->
+<div class="d2">
+<div class="k site" id="d2-site"><div class="ph" style="background-image:url(/home/user/gamespalace/site/foto/sala-vlt.jpg)"></div><div class="frame"></div>
+<div class="nav"><a>La sala</a><a>Il bar</a><a>Vincite</a><a>Dove siamo</a><a>0587 291514</a></div>
+<div class="center"><svg class="fan" viewBox="0 0 180 70"><g fill="none" stroke="#c9a24a" stroke-width="1.2"><path d="M10 68 A80 80 0 0 1 170 68"/><path d="M30 68 A60 60 0 0 1 150 68"/><path d="M50 68 A40 40 0 0 1 130 68"/><path d="M90 68 L90 8 M90 68 L40 22 M90 68 L140 22 M90 68 L17 48 M90 68 L163 48"/></g></svg>
+<img class="logo" src="Ld.svg"><div class="kick">Calcinaia · Centro Torretta White</div><div class="deco"><i></i><b>Tutti i giorni 10:00 – 03:00</b><i></i></div><div class="btns"><a>Come arrivare</a><a>Chiamateci</a></div></div></div>
+<div class="k video" id="d2-video"><div class="ph" style="background-image:url(/home/user/gamespalace/site/foto/vlt-dettaglio.jpg)"></div><div class="frame"></div>
+<div class="top"><img src="Ld.svg"><b>Sala VLT &amp; Slot</b></div>
+<div class="center"><svg class="fan" viewBox="0 0 180 70" style="width:220px"><g fill="none" stroke="#c9a24a" stroke-width="1.2"><path d="M10 68 A80 80 0 0 1 170 68"/><path d="M30 68 A60 60 0 0 1 150 68"/><path d="M50 68 A40 40 0 0 1 130 68"/><path d="M90 68 L90 8 M90 68 L40 22 M90 68 L140 22 M90 68 L17 48 M90 68 L163 48"/></g></svg><h2>La sala VLT</h2><p>Ampia selezione di giochi e jackpot progressivi</p></div>
+<div class="band"><div><small>Aperti tutti i giorni</small><b>10:00 – 03:00</b></div><div><small>Dove siamo</small><b>Via del Tiglio 149/F · Calcinaia</b></div><div><small>Telefono</small><b>0587 291514</b></div></div>
+<div class="legal">18+ · Il gioco può causare dipendenza patologica · Telefono Verde 800 558 822</div></div>
+<div class="k sig" id="d2-sig"><img src="Ld.svg"><div class="bar"></div><div><b>Games Palace</b><small>Sala VLT &amp; Slot · Calcinaia</small><div style="margin-top:8px">Via del Tiglio 149/F, Centro Torretta White, 56012 Calcinaia (PI)<br>Tel. 0587 291514 · <a>info@gamespalace.it</a> · <a>gamespalace.it</a><br>Aperti tutti i giorni, 10:00 – 03:00</div></div></div>
+</div>
+<!-- D3 -->
+<div class="d3">
+<div class="k site" id="d3-site"><div class="l"><div class="nav"><img src="L.svg"><a>La sala</a><a>Bar</a><a>Vincite</a><a>Contatti</a></div>
+<span class="tag">Nuova gestione</span><h1>Sala VLT<br>&amp; Slot <em>a Calcinaia</em></h1>
+<div class="row"><div><small>Orari</small><b>10:00 – 03:00</b></div><div><small>Telefono</small><b>0587 291514</b></div><div><small>Dove</small><b>Via del Tiglio 149/F</b></div></div></div>
+<div class="r"><div class="ph" style="background-image:url(/home/user/gamespalace/site/foto/accoglienza.jpg)"></div><div class="badge"><small>Aperti tutti i giorni</small><b>10 – 03</b></div></div></div>
+<div class="k video" id="d3-video"><div class="ph" style="background-image:url(/home/user/gamespalace/site/foto/vlt-dettaglio.jpg)"></div>
+<div class="panel"><img src="Ld.svg"><h2>La sala VLT</h2><p>Ampia selezione di giochi e jackpot progressivi.</p></div>
+<div class="band"><div><small>Aperti tutti i giorni</small><b>10:00 – 03:00</b></div><div><small>Dove siamo</small><b>Via del Tiglio 149/F · Calcinaia</b></div><div><small>Telefono</small><b>0587 291514</b></div></div>
+<div class="legal">18+ · Il gioco può causare dipendenza patologica · Telefono Verde 800 558 822</div></div>
+<div class="k sig" id="d3-sig"><img src="L.svg"><div><b>Games Palace</b><small>Sala VLT &amp; Slot</small><div style="margin-top:6px">Via del Tiglio 149/F, Centro Torretta White, 56012 Calcinaia (PI)<br>Tel. 0587 291514 · <a>info@gamespalace.it</a> · <a>gamespalace.it</a><br>Aperti tutti i giorni, 10:00 – 03:00</div></div></div>
+</div>
+<script>var id=location.hash.slice(1),e=document.getElementById(id);e.style.display=id.endsWith("sig")?"flex":(id.startsWith("d3")?"grid":"block");</script>
+</body></html>
