@@ -2,7 +2,8 @@
 //   node render.mjs              → tutte le scene, i canali TV e le immagini statiche
 //   node render.mjs jackpot      → solo le scene/immagini il cui nome contiene "jackpot" (i canali non vengono rimontati)
 //   node render.mjs canali       → rimonta solo i canali TV (e le versioni lunghe) dalle scene già renderizzate
-//   node render.mjs lunghi [min] → solo le versioni lunghe dei canali, in out/lunghi/ (durata da videos.json o in minuti)
+//   node render.mjs lunghi [min] → solo le versioni lunghe dei canali, in out/<stile>/lunghi/ (durata da videos.json o in minuti)
+// Stili grafici: ogni stile in videos.json ("stili") finisce in out/<stile>/. Per uno solo: STILE=avorio node render.mjs …
 // Codifica pensata per TV e lettori USB datati: H.264 High@4.0, 25 fps, bitrate limitato, keyframe ogni 2 s.
 // Durante il render ogni testo visibile viene controllato: se esce dall'area sicura TV o dal suo riquadro, il render si ferma.
 // Richiede Playwright (Chromium) e ffmpeg.
@@ -19,12 +20,24 @@ try { ({ chromium } = require("playwright")); }
 catch { ({ chromium } = require("/opt/node-tools/node_modules/playwright")); }
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
+const CONF = JSON.parse(readFileSync(join(ROOT, "videos.json"), "utf8"));
+// Senza STILE: un render per ciascuno stile, uno dopo l'altro
+if (!process.env.STILE) {
+  for (const st of CONF.stili || ["notte"]) {
+    console.log("=== stile " + st);
+    const p = spawn(process.execPath, [fileURLToPath(import.meta.url), ...process.argv.slice(2)], { stdio: "inherit", env: { ...process.env, STILE: st } });
+    const code = await new Promise((r) => p.on("close", r));
+    if (code) process.exit(code);
+  }
+  process.exit(0);
+}
+const STILE = process.env.STILE;
 const FPS = 25;
-const OUT = join(ROOT, "out");
+const OUT = join(ROOT, "out", STILE);
 const OUT_SCENE = join(OUT, "scene");
 mkdirSync(OUT_SCENE, { recursive: true });
 
-const { scene, canali, immagini = [], lunghi } = JSON.parse(readFileSync(join(ROOT, "videos.json"), "utf8"));
+const { scene, canali, immagini = [], lunghi } = CONF;
 const filter = process.argv[2];
 const onlyLong = filter === "lunghi";
 const onlyChannels = filter === "canali" || onlyLong;
@@ -38,7 +51,7 @@ function ffmpeg(args) {
   const done = new Promise((res, rej) => p.on("close", (c) => (c ? rej(new Error("ffmpeg " + c)) : res())));
   return { stdin: p.stdin, done };
 }
-const sceneUrl = (job) => pathToFileURL(join(ROOT, "scenes", job.scene)).href + "?" + new URLSearchParams(job.params || {});
+const sceneUrl = (job) => pathToFileURL(join(ROOT, "scenes", job.scene)).href + "?" + new URLSearchParams({ ...(job.params || {}), stile: STILE });
 const seek = (page, ms) => page.evaluate((t) => document.getAnimations().forEach((a) => { a.pause(); a.currentTime = t; }), ms);
 async function open(page, job) {
   await page.goto(sceneUrl(job), { waitUntil: "load" });

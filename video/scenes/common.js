@@ -13,8 +13,12 @@
   var q = new URLSearchParams(location.search);
   var TEMA = q.has("tema") ? q.get("tema") : (I.tema || "");
   if (TEMA) document.body.classList.add("tema-" + TEMA);
+  // Stile grafico: avorio (chiaro), notte (Art Déco scuro), moderno (nero/bianco/rosso)
+  var STILE = q.get("stile") || I.stile || "notte";
+  document.documentElement.classList.add("stile-" + STILE);
+  window.GP_STILE = STILE;
 
-  var LOGO = '<img class="logo" src="../../site/assets/logo-light.svg" alt="">';
+  var LOGO = '<img class="logo" src="../../site/assets/' + (STILE === "avorio" ? "logo.svg" : "logo-light.svg") + '" alt="">';
   document.querySelectorAll("[data-logo]").forEach(function (el) { el.innerHTML = LOGO; });
 
   // Cornice: logo + "Sala VLT & Slot" in alto, fascia rossa con orari/indirizzo/telefono, avvertenze legali.

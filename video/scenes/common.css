@@ -105,3 +105,113 @@ body{font-family:var(--gp-sans);color:var(--gp-ivory)}
 .bauble__str{display:block;width:2px;height:var(--len);margin:0 auto;background:linear-gradient(#c9a24a,#94702a)}
 .bauble svg{display:block;width:100%;height:auto;margin-top:-2px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
 @keyframes swing{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+
+/* =====================================================================
+   Stili grafici (?stile=avorio|notte|moderno, oppure INFO.stile)
+   ===================================================================== */
+
+/* ---------- 2 · Notte Bordeaux (Art Déco) ---------- */
+.stile-notte .stage::after{content:"";position:absolute;left:30px;right:30px;top:30px;height:810px;z-index:28;pointer-events:none;
+  border:1px solid rgba(201,162,74,.6);box-shadow:inset 0 0 0 9px transparent,inset 0 0 0 10px rgba(201,162,74,.25)}
+.stile-notte .infobar{background:linear-gradient(180deg,#2a0a12,#1c0a0f);box-shadow:0 -1px 0 #c9a24a,0 1px 0 #c9a24a,0 -20px 50px rgba(0,0,0,.45)}
+.stile-notte .infobar__hours b{background:var(--gp-gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stile-notte .infobar__sep{background:linear-gradient(180deg,transparent,#c9a24a,transparent)}
+.stile-notte .t-tag{background:transparent;box-shadow:inset 0 0 0 2px #c9a24a;color:var(--gp-gold-light)}
+.stile-notte .t-points li::before{background:none;border:2px solid #c9a24a}
+
+/* ---------- 1 · Avorio & Oro (chiaro) ---------- */
+.stile-avorio,.stile-avorio body{background:#f8f3ea}
+.stile-avorio{color:#2a2420}
+.stile-avorio .stage{background:radial-gradient(ellipse 80% 75% at 50% 45%,#fffaf1 0%,#f8f3ea 55%,#ebe0cc 100%)}
+.stile-avorio .photo{opacity:.22;filter:saturate(.8) blur(3px)}
+.stile-avorio .photo ~ .vignette,.stile-avorio .vignette{background:radial-gradient(ellipse at center,rgba(248,243,234,.55) 0%,rgba(248,243,234,.96) 78%)}
+.stile-avorio .rays{background:repeating-conic-gradient(from 0deg,rgba(201,162,74,.12) 0deg 4deg,transparent 4deg 15deg)}
+.stile-avorio .sparkles i{background:#c9a24a;box-shadow:0 0 10px 2px rgba(201,162,74,.5)}
+.stile-avorio .topshade{background:linear-gradient(180deg,rgba(248,243,234,.95) 0%,rgba(248,243,234,.7) 60%,transparent 100%)}
+.stile-avorio .topbar .logo{filter:none}
+.stile-avorio .topbar__title b{color:#7d0a1f;text-shadow:none}
+.stile-avorio .topbar__title small{color:#94702a}
+.stile-avorio .stage::after{content:"";position:absolute;left:30px;right:30px;top:30px;height:810px;z-index:28;pointer-events:none;
+  border:1px solid rgba(201,162,74,.7);border-radius:0 0 0 0;box-shadow:inset 0 0 0 9px transparent,inset 0 0 0 10px rgba(201,162,74,.35)}
+.stile-avorio .infobar{background:#7d0a1f;box-shadow:0 -3px 0 #c9a24a,0 3px 0 #c9a24a,0 -20px 50px rgba(125,10,31,.18)}
+.stile-avorio .legal{color:#5a524b}
+.stile-avorio .legal b{color:#b3122e;border-color:#b3122e}
+.stile-avorio .fadebox{background:#f8f3ea}
+.stile-avorio .shine{background:linear-gradient(100deg,#5c0716 0%,#7d0a1f 25%,#b3122e 33%,#7d0a1f 42%,#5c0716 60%,#7d0a1f 80%,#b3122e 90%,#7d0a1f 100%);
+  background-size:300% 100%;-webkit-background-clip:text;background-clip:text}
+.stile-avorio .t-sub{color:#5a524b}
+.stile-avorio .t-points li{color:#2a2420}
+.stile-avorio .t-tag{background:#7d0a1f;box-shadow:0 0 0 3px #f8f3ea,0 0 0 4px #c9a24a}
+.stile-avorio .kicker{color:#94702a}
+.stile-avorio .biglogo .logo{filter:none}
+.stile-avorio .snow i{background:radial-gradient(circle,rgba(201,162,74,.95) 0%,rgba(201,162,74,.6) 40%,rgba(201,162,74,0) 72%)}
+.stile-avorio .lights svg path{stroke:#94702a}
+/* scene */
+.stile-avorio .hour small{color:#94702a}
+.stile-avorio .hour b{color:#2a2420;text-shadow:none}
+.stile-avorio .bleed img{filter:saturate(.95) brightness(1)}
+.stile-avorio .bleed::after{background:none}
+.stile-avorio .slide::after{background:linear-gradient(90deg,rgba(248,243,234,.95) 0%,rgba(248,243,234,.55) 50%,rgba(248,243,234,0) 75%),
+  linear-gradient(180deg,rgba(248,243,234,.85) 0%,transparent 25%,transparent 62%,rgba(248,243,234,.9) 100%)}
+.stile-avorio .cap small{color:#94702a}
+.stile-avorio .cap b{color:#2a2420}
+.stile-avorio .cap span{color:#5a524b}
+.stile-avorio .list li{background:rgba(255,255,255,.7);border-left-color:rgba(201,162,74,.6)}
+.stile-avorio .list li span{color:#5a524b}
+.stile-avorio .list li b{color:#2a2420}
+.stile-avorio .list li.on{background:linear-gradient(90deg,#7d0a1f,#a3112c);border-left-color:#c9a24a}
+.stile-avorio .list li.on span{color:#f8f3ea}
+.stile-avorio .info{color:#5a524b}
+.stile-avorio .feste{color:#7d0a1f}
+.stile-avorio .tagline .t-sub,.stile-avorio .sub.t-sub{color:#5a524b}
+
+/* ---------- 3 · Contemporaneo (nero, bianco, rosso) ---------- */
+.stile-moderno .stage{background:#121212}
+.stile-moderno .photo{opacity:.4;filter:saturate(.85) contrast(1.05) blur(3px)}
+.stile-moderno .photo ~ .vignette{background:linear-gradient(180deg,rgba(18,18,18,.7),rgba(18,18,18,.85))}
+.stile-moderno .vignette{background:radial-gradient(ellipse at center,transparent 40%,rgba(18,18,18,.9) 100%)}
+.stile-moderno .rays{display:none}
+.stile-moderno .sparkles{display:none}
+.stile-moderno .topshade{background:linear-gradient(180deg,rgba(18,18,18,.95) 0%,rgba(18,18,18,.6) 60%,transparent 100%)}
+.stile-moderno .topbar::after{left:0;right:0;height:3px;bottom:-18px;background:#b3122e}
+.stile-moderno .topbar__title b{font:800 44px/1 var(--gp-sans);letter-spacing:.18em;color:#fff;text-shadow:none}
+.stile-moderno .topbar__title small{color:#ff5c77;font-weight:700}
+.stile-moderno .infobar{background:#fff;box-shadow:0 -6px 0 #b3122e,0 -20px 50px rgba(0,0,0,.45)}
+.stile-moderno .infobar small{color:#b3122e}
+.stile-moderno .infobar b{color:#141414}
+.stile-moderno .infobar__sep{background:#141414;width:3px}
+.stile-moderno .legal{color:#bdbdbd}
+.stile-moderno .fadebox{background:#121212}
+.stile-moderno .shine{background:none;color:#fff;-webkit-text-fill-color:#fff;animation:none}
+.stile-moderno .t-title{font-family:var(--gp-sans);font-weight:800;letter-spacing:.02em;line-height:1.02}
+.stile-moderno .t-sub{font-family:var(--gp-sans);font-style:normal;font-weight:500;color:#d6d6d6}
+.stile-moderno .t-tag{box-shadow:none;background:#b3122e}
+.stile-moderno .t-note{background:#fff;color:#141414;box-shadow:inset 0 -6px 0 #b3122e}
+.stile-moderno .t-points li::before{background:#b3122e;transform:none}
+.stile-moderno .kicker{color:#ff5c77}
+.stile-moderno .line{background:#b3122e}
+/* scene */
+.stile-moderno .hour small{color:#ff5c77}
+.stile-moderno .bridge i{background:#b3122e}
+.stile-moderno .bleed img{filter:grayscale(.15) brightness(.85)}
+.stile-moderno .bleed::after{background:linear-gradient(180deg,rgba(18,18,18,.15),rgba(18,18,18,.35))}
+.stile-moderno .slide::after{background:linear-gradient(90deg,rgba(18,18,18,.9) 0%,rgba(18,18,18,.35) 55%,rgba(18,18,18,.1) 100%),
+  linear-gradient(180deg,rgba(18,18,18,.75) 0%,transparent 25%,transparent 60%,rgba(18,18,18,.85) 100%)}
+.stile-moderno .cap small{color:#ff5c77}
+.stile-moderno .cap b{font:800 104px/1 var(--gp-sans);color:#fff}
+.stile-moderno .cap span{font-family:var(--gp-sans);font-style:normal;font-size:40px;color:#d6d6d6}
+.stile-moderno .panel{background:linear-gradient(180deg,#1f1f1f,#121212);border-color:#b3122e;box-shadow:0 0 0 14px rgba(18,18,18,.7),0 0 120px rgba(179,18,46,.3)}
+.stile-moderno .machine{background:linear-gradient(180deg,#262626,#121212);box-shadow:0 0 0 5px #b3122e,0 0 0 12px rgba(18,18,18,.7),0 50px 120px -30px rgba(179,18,46,.45)}
+.stile-moderno .ticket__cap{background:#b3122e;box-shadow:none}
+.stile-moderno .ticket__photo img{box-shadow:0 0 0 3px #fff,0 30px 70px -20px rgba(0,0,0,.85)}
+.stile-moderno .ticket__date{font-family:var(--gp-sans);font-style:normal;font-size:32px;color:#fff}
+.stile-moderno .list li{background:rgba(255,255,255,.06);border-left-color:#444}
+.stile-moderno .list li.on{background:#b3122e;border-left-color:#fff}
+.stile-moderno .list li.on b{color:#fff}
+.stile-moderno .info{font-family:var(--gp-sans);font-style:normal;font-size:38px;color:#d6d6d6}
+.stile-moderno .hours{background:#b3122e;box-shadow:none}
+.stile-moderno .feste{font-family:var(--gp-sans);font-style:normal;font-weight:800;font-size:54px;letter-spacing:.1em;text-transform:uppercase;color:#fff}
+.stile-moderno .frame{border-color:rgba(255,255,255,.35)}
+.stile-moderno .frame::before{border-color:rgba(179,18,46,.6)}
+.stile-moderno .big{font-family:var(--gp-sans);font-style:normal;font-weight:800;font-size:150px}
+.stile-moderno .anno .big{font-size:120px}

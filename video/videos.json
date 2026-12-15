@@ -1,4 +1,9 @@
 {
+  "stili": [
+    "avorio",
+    "notte",
+    "moderno"
+  ],
   "scene": [
     {
       "name": "apertura",

@@ -1,4 +1,5 @@
-video/out/lunghi/
-video/out/scene-leggere/
+video/out/*/lunghi/
+video/out/*/scene-leggere/
+video/out/*/scene/
 site/dati/accessi.json
 site/dati/*.tmp
