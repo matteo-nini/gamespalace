@@ -204,7 +204,9 @@ body{font-family:var(--gp-sans);color:var(--gp-ivory)}
 .stile-moderno .machine{background:linear-gradient(180deg,#262626,#121212);box-shadow:0 0 0 5px #b3122e,0 0 0 12px rgba(18,18,18,.7),0 50px 120px -30px rgba(179,18,46,.45)}
 .stile-moderno .ticket__cap{background:#b3122e;box-shadow:none}
 .stile-moderno .ticket__photo img{box-shadow:0 0 0 3px #fff,0 30px 70px -20px rgba(0,0,0,.85)}
-.stile-moderno .ticket__date{font-family:var(--gp-sans);font-style:normal;font-size:32px;color:#fff}
+.stile-moderno .ticket__date{font-family:var(--gp-sans);font-style:normal;font-size:25px;color:#fff}
+.stile-moderno .ticket__amount{font-size:68px}
+.stile-moderno .ticket__cap{gap:26px}
 .stile-moderno .list li{background:rgba(255,255,255,.06);border-left-color:#444}
 .stile-moderno .list li.on{background:#b3122e;border-left-color:#fff}
 .stile-moderno .list li.on b{color:#fff}
