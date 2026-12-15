@@ -1,2 +1,4 @@
 video/out/lunghi/
 video/out/scene-leggere/
+site/dati/accessi.json
+site/dati/*.tmp

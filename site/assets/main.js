@@ -12,7 +12,7 @@
     });
   }
 
-  // Header trasparente → pieno allo scroll
+  // Ombra sotto l'intestazione allo scroll
   var nav = document.querySelector(".nav");
   var onScroll = function () { nav.classList.toggle("is-scrolled", window.scrollY > 40); };
   onScroll();
@@ -74,5 +74,4 @@
     }
   }
 
-  document.getElementById("year").textContent = new Date().getFullYear();
 })();
