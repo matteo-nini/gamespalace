@@ -3,8 +3,8 @@
 declare(strict_types=1);
 
 const GP_DIR_DATI = __DIR__ . '/../dati';
-const GP_FILE_IMPOSTAZIONI = GP_DIR_DATI . '/impostazioni.json';
-const GP_FILE_ADMIN = GP_DIR_DATI . '/admin.json';
+const GP_FILE_IMPOSTAZIONI = GP_DIR_DATI . '/impostazioni.json.php';
+const GP_FILE_ADMIN = GP_DIR_DATI . '/admin.json.php';
 
 // Dati che non cambiano (per modificarli serve mettere mano al codice)
 const GP = [
@@ -49,16 +49,28 @@ const GP_DEFAULT = [
   'capitale'       => '',
 ];
 
+// I dati sono salvati in file .php che iniziano con una riga di blocco: se qualcuno
+// li apre dal browser vede una pagina vuota, anche se il server ignora i file .htaccess.
+const GP_BLOCCO = "<?php http_response_code(404); exit; ?>\n";
+
 function gp_leggi_json(string $file): array {
-  if (!is_file($file)) return [];
-  $j = json_decode((string) file_get_contents($file), true);
-  return is_array($j) ? $j : [];
+  $vecchio = substr($file, 0, -4); // vecchio formato «nome.json», usato prima di questo aggiornamento
+  if (is_file($file)) $testo = substr((string) file_get_contents($file), strlen(GP_BLOCCO));
+  elseif (is_file($vecchio)) $testo = (string) file_get_contents($vecchio);
+  else return [];
+  $j = json_decode($testo, true);
+  if (!is_array($j)) return [];
+  if (!is_file($file)) gp_scrivi_json($file, $j); // converte subito il vecchio file e lo cancella
+  return $j;
 }
 
 function gp_scrivi_json(string $file, array $dati): bool {
-  $tmp = $file . '.' . bin2hex(random_bytes(4)) . '.tmp';
-  $ok = file_put_contents($tmp, json_encode($dati, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), LOCK_EX) !== false;
-  return $ok && rename($tmp, $file);
+  $tmp = $file . '.' . bin2hex(random_bytes(4)) . '.tmp.php';
+  $ok = file_put_contents($tmp, GP_BLOCCO . json_encode($dati, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), LOCK_EX) !== false;
+  if (!($ok && rename($tmp, $file))) { @unlink($tmp); return false; }
+  $vecchio = substr($file, 0, -4);
+  if (is_file($vecchio)) @unlink($vecchio);
+  return true;
 }
 
 function gp_impostazioni(): array {

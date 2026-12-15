@@ -11,7 +11,7 @@ gp_avvia_sessione();
 const DURATA_SESSIONE = 7200;      // 2 ore
 const TENTATIVI_MAX = 5;           // accessi errati consentiti…
 const FINESTRA_TENTATIVI = 900;    // …in 15 minuti
-$FILE_ACCESSI = GP_DIR_DATI . '/accessi.json';
+$FILE_ACCESSI = GP_DIR_DATI . '/accessi.json.php';
 
 if (empty($_SESSION['csrf'])) $_SESSION['csrf'] = bin2hex(random_bytes(32));
 $csrf = $_SESSION['csrf'];

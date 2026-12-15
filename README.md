@@ -27,7 +27,7 @@ Protezioni:
 - la sessione scade dopo 2 ore;
 - le cartelle `dati/` e `inc/` non sono raggiungibili dal web.
 
-Le impostazioni sono salvate in `site/dati/impostazioni.json`. La password è salvata in forma cifrata (hash) in `site/dati/admin.json`.
+Le impostazioni sono salvate in `site/dati/impostazioni.json.php`. La password è salvata in forma cifrata (hash) in `site/dati/admin.json.php`. Questi file iniziano con una riga PHP che li rende illeggibili dal browser anche se il server ignorasse i file `.htaccess`.
 
 ### Pubblicazione su SiteGround
 1. In Site Tools: Dominio → Collegare gamespalace.it e attivare **Let's Encrypt** (HTTPS). PHP 8.1 o superiore.
