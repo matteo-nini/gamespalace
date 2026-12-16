@@ -41,7 +41,7 @@ function gp_testa(string $titolo, string $descr, string $percorso = '/', bool $i
                   'postalCode' => GP['cap'], 'addressRegion' => GP['prov'], 'addressCountry' => 'IT'],
   ];
   if ($o = gp_orario_schema($S['orario'])) $schema['openingHours'] = $o;
-  $colore = '#0a0a12';
+  $colore = ['luce' => '#0a0a12', 'bianca' => '#f7f6f3'][$S['stile']] ?? '#0a0a12';
   $font = 'unbounded-latin-600-normal';
   ?><!doctype html>
 <html lang="it" data-stile="<?= e($S['stile']) ?>"<?= $classi ? ' class="' . e($classi) . '"' : '' ?>>
