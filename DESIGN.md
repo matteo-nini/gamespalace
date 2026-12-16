@@ -1,450 +1,373 @@
 ---
 name: Games Palace
-description: Sito informativo della sala VLT & Slot di Calcinaia, in quattro mondi grafici che condividono un solo HTML.
+description: "Sito informativo della sala VLT & Slot di Calcinaia: una postazione della sala accesa, in due stili selezionabili, «Luce delle postazioni» (sera) e «Sala bianca» (giorno)."
 colors:
-  boiserie-intonaco: "#f3f2ee"
-  boiserie-intonaco-ombra: "#e7e5df"
-  boiserie-soffitto: "#e2e1dc"
-  boiserie-superficie: "#fbfaf7"
-  boiserie-inchiostro: "#24201c"
-  boiserie-muted: "#57514a"
-  boiserie-argento: "#8f8b88"
-  boiserie-linea: "#d8d4cb"
-  boiserie-tappeto: "#a3112a"
-  boiserie-tappeto-scuro: "#7d0a1f"
-  boiserie-luce: "#fffdf6"
-  boiserie-neve: "#b9c3cf"
-  bacheca-feltro: "#161616"
-  bacheca-feltro-scuro: "#0e0e0e"
-  bacheca-superficie: "#1d1d1d"
-  bacheca-plastica: "#f1eee6"
-  bacheca-muted: "#c4beb2"
-  bacheca-linea: "#3a3a3a"
-  bacheca-rosso: "#ff5c6c"
-  bacheca-rosso-pieno: "#c8102e"
-  bacheca-spessore-tassello: "#9a958b"
-  bacheca-etichetta-tassello: "#4a463f"
-  cartelli-cemento: "#e6e6e3"
-  cartelli-cemento-ombra: "#dcdcd8"
-  cartelli-cartello: "#ffffff"
-  cartelli-nero: "#141414"
-  cartelli-muted: "#45474a"
-  cartelli-linea: "#cfcfca"
-  cartelli-rosso: "#c8102e"
-  cartelli-rosso-scuro: "#9b0c23"
-  cartelli-blu: "#1d4f91"
-  cartelli-blu-testo: "#e2e9f3"
-  cartelli-asfalto: "#2c2e31"
-  cartelli-mezzeria: "#f1f1ee"
-  cartelli-neve: "#9fb3c8"
-  sera-notte: "#17132f"
-  sera-notte-profonda: "#120f26"
-  sera-parete: "#231d4d"
-  sera-parete-chiara: "#2e2763"
-  sera-viola: "#6a55e0"
-  sera-blu: "#3d6bff"
-  sera-luce: "#fff6e6"
-  sera-lavanda: "#d9d4ff"
-  sera-testo: "#f3f1ff"
-  sera-muted: "#c8c2ec"
-  sera-linea: "rgba(217,212,255,.18)"
-  sera-su-luce: "#1b1638"
-  sera-etichetta-medaglione: "#4a4270"
-  sera-aperto: "#1a7f4e"
-  sera-aperto-punto: "#1fa463"
-  bollino-18: "#c8102e"
+  laccato: "#0a0a12"
+  notte: "#12122a"
+  pannello: "#17172e"
+  fondo-piede: "#07070d"
+  testo: "#f5f5fa"
+  attenuato: "#c3c3dc"
+  linea: "rgba(244,242,238,.14)"
+  blu-led: "#3d6bff"
+  viola-led: "#8a5cff"
+  viola-coda: "#c06bff"
+  ciano-spigolo: "#5fe6ff"
+  boiserie: "#f4f2ee"
+  inchiostro: "#15152a"
+  grigio-targa: "#4a4a66"
+  luce-calda: "#ffe9c2"
+  luce-calda-chiara: "#fff3dc"
+  testo-su-calda: "#1a1206"
+  rosso-logo: "#c8102e"
+  verde-aperto: "#0d7a45"
+  fondo-disegni: "#0f0f22"
+  tratto-disegni: "#a9bbff"
+  bianca-muro: "#f7f6f3"
+  bianca-muro-ombra: "#eceae4"
+  bianca-legno: "#d9cfc2"
+  bianca-superficie: "#ffffff"
+  bianca-attenuato: "#50506a"
+  bianca-linea: "rgba(21,21,42,.12)"
+  bianca-indaco: "#3a2fb8"
+  bianca-indaco-scuro: "#2a2190"
+  bianca-tratto-disegni: "#3a3a5a"
 typography:
-  boiserie-display:
-    fontFamily: "Marcellus, Georgia, serif"
-    fontSize: "clamp(2rem,6.4vw,3.2rem)"
-    fontWeight: 400
-    lineHeight: 1.1
-    letterSpacing: "0.04em"
-  boiserie-insegna:
-    fontFamily: "Marcellus, Georgia, serif"
-    fontSize: "1.05rem"
-    fontWeight: 400
-    lineHeight: 1.35
-    letterSpacing: "0.16em"
-  boiserie-orario:
-    fontFamily: "Mulish, system-ui, sans-serif"
-    fontSize: "clamp(2.6rem,12vw,3.4rem)"
-    fontWeight: 300
+  display-orario:
+    fontFamily: "Unbounded, system-ui, sans-serif"
+    fontSize: "clamp(2.1rem, 10vw, 2.9rem)"
+    fontWeight: 600
     lineHeight: 1.05
-    letterSpacing: "0em"
-    fontFeature: "\"lnum\", \"tnum\""
-  boiserie-targa:
-    fontFamily: "Marcellus, Georgia, serif"
-    fontSize: "1.55rem"
-    fontWeight: 400
-    lineHeight: 1.15
-    letterSpacing: "0.03em"
-  boiserie-body:
-    fontFamily: "Mulish, system-ui, sans-serif"
-    fontSize: "1.125rem"
-    fontWeight: 400
-    lineHeight: 1.65
-  boiserie-label:
-    fontFamily: "Marcellus, Georgia, serif"
-    fontSize: "1rem"
-    fontWeight: 400
-    lineHeight: 1.6
-    letterSpacing: "0.08em"
-  bacheca-display:
-    fontFamily: "Archivo Narrow, Arial Narrow, sans-serif"
-    fontSize: "clamp(2rem,7vw,3.4rem)"
+    letterSpacing: "-0.02em"
+    fontFeature: "tnum, lnum"
+  headline:
+    fontFamily: "Unbounded, system-ui, sans-serif"
+    fontSize: "clamp(1.8rem, 6vw, 3rem)"
     fontWeight: 600
     lineHeight: 1.12
-    letterSpacing: "0.07em"
-  bacheca-insegna:
-    fontFamily: "Archivo Narrow, Arial Narrow, sans-serif"
-    fontSize: "clamp(2rem,8.6vw,3.6rem)"
-    fontWeight: 700
-    lineHeight: 1.05
-    letterSpacing: "0.07em"
-  bacheca-orario:
-    fontFamily: "Archivo Narrow, Arial Narrow, sans-serif"
-    fontSize: "clamp(2.9rem,13vw,4.8rem)"
-    fontWeight: 700
-    lineHeight: 1
-    letterSpacing: "0.03em"
-  bacheca-body:
-    fontFamily: "Archivo, system-ui, sans-serif"
-    fontSize: "1.125rem"
-    fontWeight: 400
-    lineHeight: 1.65
-  bacheca-label:
-    fontFamily: "Archivo Narrow, Arial Narrow, sans-serif"
+    letterSpacing: "-0.01em"
+  tasto-valore:
+    fontFamily: "Unbounded, system-ui, sans-serif"
+    fontSize: "1.3rem"
+    fontWeight: 600
+    lineHeight: 1.15
+    letterSpacing: "-0.01em"
+  title:
+    fontFamily: "Unbounded, system-ui, sans-serif"
     fontSize: "1.05rem"
     fontWeight: 600
     lineHeight: 1.3
-    letterSpacing: "0.07em"
-  cartelli-display:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "clamp(2.2rem,8vw,3.6rem)"
-    fontWeight: 700
-    lineHeight: 1.02
-    letterSpacing: "0.01em"
-  cartelli-orario:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "clamp(2.5rem,12vw,3.5rem)"
-    fontWeight: 700
-    lineHeight: 1
-    letterSpacing: "0.01em"
-  cartelli-button:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "1.2rem"
-    fontWeight: 700
-    lineHeight: 1.2
-    letterSpacing: "0.03em"
-  cartelli-body:
-    fontFamily: "Barlow, system-ui, sans-serif"
+  lead:
+    fontFamily: "Manrope, system-ui, sans-serif"
+    fontSize: "1.25rem"
+    fontWeight: 600
+    lineHeight: 1.5
+  body:
+    fontFamily: "Manrope, system-ui, sans-serif"
     fontSize: "1.125rem"
     fontWeight: 400
     lineHeight: 1.65
-  cartelli-label:
-    fontFamily: "Barlow, system-ui, sans-serif"
-    fontSize: "1rem"
+  tasto-etichetta:
+    fontFamily: "Manrope, system-ui, sans-serif"
+    fontSize: "0.9rem"
     fontWeight: 600
     lineHeight: 1.25
-  sera-display:
-    fontFamily: "Jost, system-ui, sans-serif"
-    fontSize: "clamp(2.2rem,7vw,3.6rem)"
-    fontWeight: 300
-    lineHeight: 1.05
-    letterSpacing: "-0.01em"
-  sera-orario:
-    fontFamily: "Jost, system-ui, sans-serif"
-    fontSize: "clamp(2.3rem,10.6vw,4rem)"
-    fontWeight: 300
-    lineHeight: 1
-    letterSpacing: "-0.02em"
-  sera-title:
-    fontFamily: "Jost, system-ui, sans-serif"
-    fontSize: "1.4rem"
-    fontWeight: 500
-    lineHeight: 1.2
-  sera-body:
-    fontFamily: "Jost, system-ui, sans-serif"
-    fontSize: "1.125rem"
-    fontWeight: 400
-    lineHeight: 1.65
+  label-incisa:
+    fontFamily: "Unbounded, system-ui, sans-serif"
+    fontSize: "0.85rem"
+    fontWeight: 600
+    lineHeight: 1.6
+    letterSpacing: "0.04em"
 rounded:
-  boiserie: "2px"
-  boiserie-concavo: "22px"
-  bacheca: "3px"
-  cartelli-stato: "6px"
-  cartelli-tel: "8px"
-  cartelli-btn: "10px"
-  cartelli-riga: "12px"
-  cartelli-pannello: "14px"
-  cartelli-grande: "16px"
-  sera-medaglione: "16px"
-  sera-carta: "22px"
-  sera-pillola: "999px"
+  postazione: "130px 130px 28px 28px / 86px 86px 28px 28px"
+  cappello: "118px 118px 14px 14px / 78px 78px 14px 14px"
+  targa: "14px"
+  tasto: "16px"
+  schermo: "18px"
+  pannello: "20px"
+  riquadro: "24px"
+  pillola: "999px"
 spacing:
   gutter: "16px"
   max: "1160px"
-  sezione: "clamp(64px,9vw,120px)"
-  griglia: "clamp(40px,6vw,80px)"
-  mosaico: "10px"
-  tocco-min: "48px"
-  btn-min: "52px"
+  tasti: "10px"
+  tasti-servizio: "14px"
+  schermi: "16px"
+  fila: "34px"
+  sezione: "clamp(60px, 9vw, 112px)"
 components:
-  boiserie-targa:
-    backgroundColor: "#ffffff"
-    textColor: "{colors.boiserie-inchiostro}"
-    typography: "{typography.boiserie-targa}"
-    padding: "16px 18px"
-  boiserie-targa-hover:
-    backgroundColor: "{colors.boiserie-luce}"
-    textColor: "{colors.boiserie-tappeto}"
-  boiserie-btn-primary:
-    backgroundColor: "{colors.boiserie-tappeto}"
-    textColor: "#ffffff"
-    rounded: "{rounded.boiserie}"
+  tasto-chiamate:
+    backgroundColor: "{colors.luce-calda}"
+    textColor: "{colors.testo-su-calda}"
+    typography: "{typography.tasto-valore}"
+    rounded: "{rounded.tasto}"
+    padding: "10px 18px"
+    height: "66px"
+  tasto-indicazioni:
+    backgroundColor: "{colors.blu-led}"
+    textColor: "{colors.testo}"
+    typography: "{typography.tasto-valore}"
+    rounded: "{rounded.tasto}"
+    padding: "10px 18px"
+    height: "66px"
+  targa:
+    backgroundColor: "{colors.boiserie}"
+    textColor: "{colors.inchiostro}"
+    typography: "{typography.display-orario}"
+    rounded: "{rounded.targa}"
+    padding: "14px 16px 12px"
+  tasto-servizio:
+    backgroundColor: "{colors.pannello}"
+    textColor: "{colors.testo}"
+    typography: "{typography.title}"
+    rounded: "{rounded.pannello}"
+    padding: "20px 20px 22px"
+  button-primary:
+    backgroundColor: "{colors.luce-calda}"
+    textColor: "{colors.testo-su-calda}"
+    rounded: "{rounded.targa}"
     padding: "0.85em 1.6em"
     height: "52px"
-  boiserie-btn-primary-hover:
-    backgroundColor: "{colors.boiserie-tappeto-scuro}"
-  boiserie-medaglione:
-    backgroundColor: "{colors.boiserie-luce}"
-    textColor: "{colors.boiserie-inchiostro}"
-    rounded: "50%"
-    size: "min(350px, calc(100vw - 32px))"
-  bacheca-tassello:
-    backgroundColor: "{colors.bacheca-plastica}"
-    textColor: "#111111"
-    typography: "{typography.bacheca-label}"
-    rounded: "{rounded.bacheca}"
-    padding: "12px 16px"
-  bacheca-tassello-hover:
-    backgroundColor: "#ffffff"
-  bacheca-btn-primary:
-    backgroundColor: "{colors.bacheca-plastica}"
-    textColor: "#111111"
-    rounded: "{rounded.bacheca}"
+  button-primary-hover:
+    backgroundColor: "{colors.luce-calda-chiara}"
+  button-primary-bianca:
+    backgroundColor: "{colors.bianca-indaco}"
+    textColor: "{colors.bianca-superficie}"
+    rounded: "{rounded.targa}"
     padding: "0.85em 1.6em"
     height: "52px"
-  cartelli-cartello:
-    backgroundColor: "{colors.cartelli-cartello}"
-    textColor: "{colors.cartelli-nero}"
-    rounded: "{rounded.cartelli-riga}"
-    padding: "16px 20px"
-  cartelli-freccia:
-    backgroundColor: "{colors.cartelli-rosso}"
-    textColor: "#ffffff"
-    typography: "{typography.cartelli-display}"
-    padding: "16px 56px 16px 22px"
-  cartelli-btn-primary:
-    backgroundColor: "{colors.cartelli-rosso}"
-    textColor: "#ffffff"
-    typography: "{typography.cartelli-button}"
-    rounded: "{rounded.cartelli-btn}"
-    padding: "1em 1.8em"
-  cartelli-btn-primary-hover:
-    backgroundColor: "{colors.cartelli-rosso-scuro}"
-  cartelli-pittogramma:
-    backgroundColor: "{colors.cartelli-blu}"
-    textColor: "#ffffff"
-    rounded: "{rounded.cartelli-stato}"
-    size: "46px"
-  sera-tabella:
-    backgroundColor: "{colors.sera-parete}"
-    textColor: "{colors.sera-testo}"
-    rounded: "{rounded.sera-carta}"
-    padding: "26px 22px 22px"
-  sera-medaglione:
-    backgroundColor: "{colors.sera-luce}"
-    textColor: "{colors.sera-su-luce}"
-    typography: "{typography.sera-orario}"
-    rounded: "{rounded.sera-medaglione}"
-    padding: "18px 20px"
-  sera-btn-primary:
-    backgroundColor: "{colors.sera-luce}"
-    textColor: "{colors.sera-su-luce}"
-    rounded: "{rounded.sera-pillola}"
-    padding: "0.85em 1.6em"
-    height: "52px"
-  sera-btn-primary-hover:
-    backgroundColor: "#ffffff"
-  sera-tappa:
-    backgroundColor: "{colors.sera-parete}"
-    textColor: "{colors.sera-testo}"
-    rounded: "{rounded.sera-carta}"
-    width: "min(74vw, 300px)"
-  bollino-18:
-    backgroundColor: "#ffffff"
-    textColor: "#111111"
-    rounded: "50%"
-    size: "46px"
+  button-primary-bianca-hover:
+    backgroundColor: "{colors.bianca-indaco-scuro}"
+  nav-telefono:
+    backgroundColor: "{colors.luce-calda}"
+    textColor: "{colors.testo-su-calda}"
+    rounded: "{rounded.pillola}"
+    padding: "0 16px"
+    height: "48px"
+  pannello-info:
+    backgroundColor: "{colors.pannello}"
+    textColor: "{colors.testo}"
+    rounded: "{rounded.pannello}"
+    padding: "8px 24px"
+  tasto-servizio-bianca:
+    backgroundColor: "{colors.bianca-superficie}"
+    textColor: "{colors.inchiostro}"
+    typography: "{typography.title}"
+    rounded: "{rounded.pannello}"
+    padding: "20px 20px 22px"
+  didascalia-schermo:
+    backgroundColor: "{colors.laccato}"
+    textColor: "{colors.testo}"
+    rounded: "{rounded.pillola}"
+    padding: "6px 14px"
 ---
 
 # Design System: Games Palace
 
 ## Overview
 
-**Creative North Star: "Il cartello della sala"**
+**Creative North Star: "La postazione accesa di sera"**
 
-Il sito non è una pubblicità: è il cartello informativo della sala. In apertura c'è la cosa che si consulta (orario, aperto ora, telefono, strada) dentro un oggetto che il pubblico conosce già, e ogni stile grafico è un oggetto diverso. Quattro mondi, un solo HTML: la parete della sala di giorno (Boiserie), il listino a lettere del bar (Bacheca del bar), la segnaletica stradale italiana (Cartelli stradali) e la sala com'è oggi, la sera, nella luce blu e viola (Sala di sera). Il titolare sceglie il mondo dal pannello `/admin`; il contenuto, l'ordine delle sezioni e i dati restano identici.
+Il sito è una postazione della sala, accesa di sera. Chi lo apre riconosce subito una sala slot dalla sagoma: il cappello ad arco che si illumina con il logo, lo schermo arrotondato, la pulsantiera, i profili di luce blu e viola che corrono sugli spigoli. Ma sullo schermo non c'è un gioco: c'è la sala stessa che si muove (il video in loop), sotto la targhetta bianca con l'orario e se la sala è aperta adesso, e sui tasti illuminati «Chiamate» e «Indicazioni». Il resto della pagina continua la stessa sala: il servizio come una fila di tasti accesi, le foto dentro schermi con il profilo di luce, la sala ridisegnata come un neon, il pannello «Dove siamo».
 
-Ogni colore è un materiale della sala o della strada (intonaco, tappeto, feltro, plastica, alluminio, cemento, asfalto, parete, luce) e ogni ombra è lo spessore di un oggetto fisico, mai decorazione. Il pubblico è adulto, anche anziano, quasi sempre da telefono: testo grande (corpo 1.125rem), cifre dritte e tabellari, zone da toccare di almeno 48px.
+La materia è poca e precisa: laccato nero profondo e notte come fondo, la luce LED che va dal ciano al blu al viola solo sui bordi, il bianco boiserie delle pareti della sala per la targhetta dell'orario, la luce calda del bar per tutto ciò che è servizio e contatto. Il mondo rifiuta il nero-oro da casinò con monete e rulli e il crema-serif da hotel: niente oro, niente simboli da gioco, niente vincite sugli schermi.
 
-Rifiuti confermati: il nero-oro da casinò e il crema-serif «elegante». Questo sistema ha sostituito il vecchio look Avorio & Oro / Notte Bordeaux / Contemporaneo (Cormorant Garamond + Montserrat, oro in gradiente), che sopravvive solo in `site/assets/brand.css` (token `--gp-*`), nel pannello `/admin`, nei video dei canali TV (`video/`) e nelle firme email (`firma/`). Quei token non sono il sistema del sito pubblico.
+La stessa postazione vive in due luci, scelte dal pannello: **«Luce delle postazioni»** (chiave `luce`) è la sala di sera, tutta laccato nero e luce LED; **«Sala bianca»** (chiave `bianca`) è la sala di giorno, com'è davvero alla base, con pareti bianche a pannelli, una fascia di pavimento in legno chiaro e sezioni bianche. In entrambe le postazioni restano nere laccate con il profilo di luce: cambia la stanza intorno, non la macchina.
+
+Il sito è informativo per legge e per scelta: la postazione mostra la sala, l'orario e la strada, mai un invito a giocare. Il pubblico è adulto, anche anziano, quasi sempre da telefono e di sera: testo grande, contrasti netti, i due tasti di contatto sopra la piega a 390px.
 
 **Key Characteristics:**
-- Un solo HTML (`site/index.php` + `site/inc/layout.php`), quattro file tema in `site/assets/temi/`, scelti con `data-stile` sull'elemento `<html>`.
-- L'oggetto del mondo contiene orario, stato aperto/chiuso, telefono e indicazioni, sempre sopra la piega a 390px.
-- Solo foto vere della sala (`site/foto/`; le `sera-*.jpg` sono fotogrammi del video del titolare).
-- Icone solo dallo sprite SVG in linea in `layout.php`; font solo da `site/assets/fonts`.
-- Il blocco legale (18+, gioco responsabile, numero verde ISS, dati ADM e societari) chiude ogni pagina in chiaro, in tutti i mondi.
+- Un solo HTML e due stili: la stanza cambia (notte o parete bianca), la postazione no.
+- Una sola postazione accesa al centro; a desktop due postazioni in penombra ai lati con foto della sala negli schermi.
+- In «Luce delle postazioni» fondo scuro (laccato, notte, pannello) lavato dal basso da luce blu e viola; in «Sala bianca» muro bianco a pannelli, fascia di legno chiaro, sezioni bianche con ombre morbide.
+- Profili di luce a gradiente disegnati come bordo di 2px, solo sulle superfici che nella sala sono illuminate.
+- Luce calda (sempre con testo scuro) per il servizio e il contatto, blu e viola per la macchina e la strada, ciano solo sugli spigoli; in «Sala bianca» l'indaco prende link, etichette e pulsanti comuni.
+- Unbounded per titoli e cifre, Manrope per il testo; l'orario è la cifra più grande della prima schermata.
+- Foto e video veri della sala, sempre dentro uno schermo; disegni della sala tracciati come neon.
+
+### Stili selezionabili
+
+Il sito pubblico ha due stili con la stessa struttura HTML, elencati in `GP_STILI` in `site/inc/config.php`: «Luce delle postazioni» (chiave `luce`, stile predefinito in `GP_DEFAULT`) e «Sala bianca» (chiave `bianca`). I fogli si caricano in quest'ordine:
+- `site/assets/style.css`: la struttura comune (accessibilità, impaginazione, avviso età, Natale, pagine di testo, colori neutri di ripiego).
+- `site/assets/temi/luce.css`: il mondo intero (caratteri Unbounded e Manrope, colori, sagome, profili di luce, postazione).
+- `site/assets/temi/bianca.css`: importa `luce.css` e ridefinisce solo la stanza: variabili di fondo, testo, accento, pavimento, parete, disegni, e le superfici di sezione, intestazione, piè, avviso età. Non tocca la postazione.
+
+Il foglio `site/assets/brand.css` (Cormorant Garamond e Montserrat) resta per il pannello `/admin`, per i video in `video/` e per le firme in `firma/`; non fa parte del mondo del sito. L'anteprima di uno stile si apre dal pannello con `/?anteprima=bianca` (solo per l'amministratore collegato).
+
+Per aggiungere un altro stile selezionabile:
+1. Aggiungere una voce a `GP_STILI` in `site/inc/config.php`, con nome e descrizione; la chiave è anche il nome del foglio del tema.
+2. Creare il foglio nella cartella `site/assets/temi/`, con il nome della chiave e l'estensione `.css`. Per una variante della stessa sala, partire da `site/assets/temi/bianca.css`: importare `luce.css` e ridefinire solo le variabili e le superfici della stanza. Per un mondo nuovo, partire da `site/assets/temi/luce.css` (stesse classi, stesse variabili `--illu-*` per i disegni). `site/inc/layout.php` lo carica già da `$S['stile']`.
+3. In `site/inc/layout.php` aggiungere la chiave alla mappa `$colore` (il colore di `theme-color`: oggi `#0a0a12` per `luce`, `#f7f6f3` per `bianca`). La variabile `$font` (carattere precaricato, oggi `unbounded-latin-600-normal`) è fissa: va resa dipendente dallo stile solo se il nuovo stile cambia carattere. I caratteri si ospitano in `site/assets/fonts/` con la licenza OFL accanto.
+4. Aggiungere l'immagine di anteprima 480×300 nella cartella `site/admin/anteprime/`, con il nome della chiave, come `site/admin/anteprime/luce.jpg` e `site/admin/anteprime/bianca.jpg`.
+5. Aumentare il numero `?v=` su tutti i fogli e su `main.js` in `site/inc/layout.php`, su `brand.css` e `admin.css` in `site/admin/index.php`, e sull'`@import` di `luce.css` dentro `site/assets/temi/bianca.css` (e in ogni altro tema che lo importa).
 
 ## Colors
 
-Quattro tavolozze indipendenti, ciascuna fatta dei materiali del proprio oggetto; nessuna condivide l'accento con le altre, tranne il rosso segnaletico #c8102e del bollino 18+.
+Una sala in cui la luce ha tre temperature: LED blu e viola per la macchina, bianco boiserie per la targhetta, luce calda del bar per il servizio. I token senza prefisso sono di «Luce delle postazioni» e valgono anche per la postazione in «Sala bianca»; i token con prefisso `bianca-` sono solo della stanza di «Sala bianca».
 
-### Struttura comune (`style.css`)
-Il `:root` di `style.css` definisce i ruoli che ogni tema riassegna: `--bg`, `--bg-alt`, `--surface`, `--text`, `--muted`, `--line`, `--accent`, `--accent-hover`, `--on-accent`, `--focus`, `--neve`, `--head`, `--body`. I valori di partenza ricalcano la Boiserie e servono solo da ripiego; un tema nuovo deve riassegnarli tutti.
-- **Bollino 18+** (#c8102e su bianco): bordo di 5px del cerchio «18+» nel piè di pagina, identico in tutti i mondi.
+### Primary
+- **Luce calda del bar** (#ffe9c2): il colore del servizio e del contatto. In entrambi gli stili: tasto «Chiamate», tasto telefono dell'intestazione, icone dei servizi alla persona (bar alla postazione, personale), riquadro dell'orario delle feste. Solo in «Luce delle postazioni» anche pulsante primario, seconda riga dei titoli di sezione, etichette del pannello «Dove siamo», link nelle pagine di testo e avviso in evidenza (in «Sala bianca» li prende l'indaco). Il testo sopra è sempre **testo su luce calda** (#1a1206); l'hover schiarisce a **luce calda chiara** (#fff3dc).
 
-### Boiserie (`avorio`)
-- **Intonaco** (#f3f2ee): fondo della pagina e dell'intestazione, la parete bianca fredda.
-- **Intonaco in ombra** (#e7e5df): sezione «In sala» e zoccolo del piè di pagina.
-- **Soffitto** (#e2e1dc): base del gradiente del soffitto stellato sopra il medaglione.
-- **Superficie** (#fbfaf7): passe-partout delle foto e riquadro dell'avviso età.
-- **Inchiostro** (#24201c): testo; **Muted** (#57514a): testi secondari ed etichette.
-- **Argento** (#8f8b88): filetto delle targhe bianche (anello interno di 1px).
-- **Tappeto** (#a3112a) e **Tappeto scuro** (#7d0a1f): la passatoia rossa, i pulsanti, il telefono, lo stato «Aperto ora», la sezione «Dove siamo»; lo scuro è hover e bordo della passatoia.
-- **Luce** (#fffdf6): cuore caldo del medaglione retroilluminato e hover delle targhe.
+### Secondary
+- **Blu LED** (#3d6bff) e **viola LED** (#8a5cff): la luce della macchina. Insieme formano il tasto «Indicazioni» (gradiente a 135°), il lavaggio di luce sul pavimento dell'apertura e di «Dove siamo», il bagliore sotto la postazione, il fondo del cappello. Il viola è anche il colore della selezione del testo.
+- **Viola di coda** (#c06bff): solo l'ultimo punto del gradiente del profilo.
 
-### Bacheca del bar (`notte`)
-- **Feltro** (#161616) e **Feltro scuro** (#0e0e0e): fondo a scanalature orizzontali ogni 12px con peluria in rumore SVG; lo scuro per intestazione, «Dove siamo» e piè di pagina.
-- **Plastica** (#f1eee6): le lettere bianche, i tasselli-pulsante, i link. È l'accento del mondo (`--accent`).
-- **Rosso lettera** (#ff5c6c): le lettere rosse: stato aperto, `.sub` dei titoli, etichette `dt`, anello di focus.
-- **Rosso pieno** (#c8102e): solo selezione del testo e barra dell'avviso.
-- **Muted** (#c4beb2), **Linea** (#3a3a3a); **Spessore tassello** (#9a958b) per il bordo inferiore di 2px dei tasselli, **Etichetta tassello** (#4a463f) per le scritte piccole sui tasselli.
+### Tertiary
+- **Ciano dello spigolo** (#5fe6ff): un filo di luce. Primo punto del profilo, linea sotto l'intestazione e sopra il piè di pagina, anello delle icone dei servizi, anello di messa a fuoco (3px, distanza 3px).
+- **Rosso del logo** (#c8102e): il bordo del simbolo 18+ nel piè di pagina e «a Calcinaia» nella targhetta.
+- **Verde aperto** (#0d7a45, pallino #16a35f): solo lo stato «Aperto ora» sulla targhetta.
 
-### Cartelli stradali (`moderno`)
-- **Cemento** (#e6e6e3) e **Cemento in ombra** (#dcdcd8): fondo della pagina.
-- **Cartello** (#ffffff) con **Nero** (#141414): pannelli bianchi con filetto nero; nero anche per il badge «Aperto ora».
-- **Rosso** (#c8102e) e **Rosso scuro** (#9b0c23): la freccia del marchio, i pulsanti, il telefono, le etichette `dt`.
-- **Blu servizi** (#1d4f91): pannello dei servizi, quadrati dei pittogrammi, anello di focus; **Blu testo** (#e2e9f3) per le descrizioni sul pannello blu.
-- **Asfalto** (#2c2e31) con **Mezzeria** (#f1f1ee): piè di pagina con la linea tratteggiata (46px pieno, 36px vuoto).
+### Neutral
+- **Laccato** (#0a0a12): fondo della pagina, dell'apertura in basso, delle feste; anche `theme-color` di «Luce delle postazioni».
+- **Notte** (#12122a): fondo della sala e della parte alta dell'apertura.
+- **Pannello** (#17172e): tasti di servizio, pannello info, riquadro delle feste, avviso età.
+- **Fondo del piè** (#07070d): solo il piè di pagina.
+- **Testo** (#f5f5fa) e **attenuato** (#c3c3dc): testo principale e secondario sul fondo scuro.
+- **Linea** (rgba(244,242,238,.14)): divisori tra le righe del pannello info e delle tabelle.
+- **Boiserie** (#f4f2ee): la targhetta dell'orario, sfumata da #fbfaf7; e, quasi trasparente (7%), la parete a pannelli dietro la fila. Sopra: **inchiostro** (#15152a) e **grigio della targa** (#4a4a66).
+- **Fondo dei disegni** (#0f0f22) e **tratto dei disegni** (#a9bbff): le tavole della sala, con la luce calda per le lampade.
 
-### Sala di sera (`sera`)
-- **Notte** (#17132f) e **Notte profonda** (#120f26): fondo e piè di pagina; sopra il fondo un lavaggio fisso di radiali blu (#3d6bff al 38%) e viola (#6a55e0 al 42%).
-- **Parete** (#231d4d) e **Parete chiara** (#2e2763): le superfici a pannelli (tabella, schede, info, avviso età).
-- **Luce** (#fff6e6): il bianco caldo del medaglione, dei pulsanti e del telefono; è l'accento (`--accent`), con **Su luce** (#1b1638) come testo sopra.
-- **Lavanda** (#d9d4ff): `.sub` dei titoli, etichette, base delle modanature e della linea (`rgba(217,212,255,.18)`).
-- **Testo** (#f3f1ff), **Muted** (#c8c2ec), **Etichetta medaglione** (#4a4270).
-- **Aperto** (#1a7f4e) con **Punto aperto** (#1fa463): l'unico verde del sistema, solo per lo stato aperto sul medaglione chiaro.
+### Sala bianca (solo la stanza)
+- **Muro** (#f7f6f3): fondo della pagina, della sala e delle feste; anche `theme-color`. Nell'apertura sfuma dal bianco e incontra a metà altezza la parete a pannelli (righe al 7% e una cornice al 6% di inchiostro).
+- **Legno chiaro** (#d9cfc2 → #e6ded3): la fascia di pavimento sotto la fila di postazioni, dal 62% dell'apertura in giù.
+- **Ombra del muro** (#eceae4): il piè di pagina.
+- **Bianco** (#ffffff): sezioni servizio e «Dove siamo», tasti di servizio, pannello info, riquadri feste e avviso età, fondo dei disegni.
+- **Inchiostro** (#15152a) e **attenuato** (#50506a): testo; **linea** rgba(21,21,42,.12) per i divisori.
+- **Indaco** (#3a2fb8, hover #2a2190): seconda riga dei titoli, etichette incise, link, pulsanti primari («Apri in Google Maps», «Sì, sono maggiorenne»), avviso in evidenza, con testo bianco. Le icone dei servizi della sala in blu #2c3fb0 su blu al 10%.
+- **Tratto dei disegni** (#3a3a5a) su bianco, senza bagliore neon; messa a fuoco in blu LED (#3d6bff) invece che in ciano.
 
 ### Named Rules
-**The Materiale Rule.** Ogni colore di un mondo nomina un materiale del suo oggetto (intonaco, tappeto, feltro, plastica, cemento, asfalto, parete, luce); un colore che non è un materiale non entra nella tavolozza. Unica eccezione funzionale: il verde dello stato aperto in Sala di sera.
+**The Luce Calda Rule.** La luce calda (#ffe9c2) appartiene a ciò che è servizio o contatto: telefono, strada verso la sala, bar, personale, orari. Un elemento decorativo o di navigazione non la usa mai, e in ogni stile porta sempre il testo scuro #1a1206.
 
-**The Stato Rule.** «Aperto ora» prende sempre il colore più forte del mondo (tappeto in Boiserie, rosso lettera in Bacheca, badge nero in Cartelli, verde sul medaglione in Sala di sera); «Chiuso ora» resta neutro (muted, o badge bianco bordato di nero in Cartelli), mai rosso.
+**The Filo Ciano Rule.** Il ciano (#5fe6ff) è un filo sugli spigoli: bordi, linee di 1px, anelli, messa a fuoco. Non è mai un fondo pieno né un colore di testo.
+
+**The Postazione Nera Rule.** In ogni stile la postazione resta laccata nera con cappello acceso, schermo, targhetta boiserie e tasti illuminati: uno stile cambia la stanza (fondi, sezioni, accento, disegni), mai la macchina.
+
+**The Rosso del Logo Rule.** Il rosso (#c8102e) compare solo nel simbolo 18+ e in un dettaglio della targhetta; non è un colore d'azione.
 
 ## Typography
 
-**Boiserie:** Marcellus (Georgia, serif) per titoli, insegna, targhe ed etichette; Mulish (system-ui) per il corpo e per tutte le cifre. Capitali romane incise nella parete, maiuscolo spaziato nelle etichette.
-**Bacheca del bar:** Archivo Narrow (Arial Narrow) per tutto ciò che è «lettera infilata nel feltro», sempre maiuscolo con tracking .07em e ombra di rilievo; Archivo per il corpo.
-**Cartelli stradali:** Barlow Condensed per titoli, pulsanti, valori e cartelli, maiuscolo; Barlow per il corpo e le etichette.
-**Sala di sera:** solo Jost: 300 per titoli e orario (tracking negativo), 400 per il corpo, 500 per titoli di scheda, valori ed etichette.
+**Display Font:** Unbounded (ripiego system-ui, sans-serif), pesi 400 e 600, ospitato in `site/assets/fonts/`. Largo e geometrico come le scritte illuminate delle postazioni; porta titoli, cifre, valori dei tasti ed etichette incise.
+**Body Font:** Manrope (ripiego system-ui, sans-serif), pesi 400, 600 e 700, ospitato in `site/assets/fonts/`. Chiaro e grande per un pubblico anche anziano, al telefono. Caratteri e gerarchia sono gli stessi nei due stili.
 
 ### Hierarchy
-- **Display** (titoli `.h2`): Boiserie Marcellus 400 clamp(2rem,6.4vw,3.2rem)/1.1 +.04em; Bacheca Archivo Narrow 600 clamp(2rem,7vw,3.4rem)/1.12 maiuscolo; Cartelli Barlow Condensed 700 clamp(2.2rem,8vw,3.6rem)/1.02 maiuscolo; Sera Jost 300 clamp(2.2rem,7vw,3.6rem)/1.05 −.01em. La seconda riga `.sub` va nell'accento secondario del mondo.
-- **Insegna** (h1 `.tabella__titolo`, «Sala VLT & Slot a Calcinaia»; il nome «Games Palace» è nascosto visivamente perché c'è il logo): Boiserie Marcellus 1.05rem maiuscolo +.16em dentro il medaglione; Bacheca 700 clamp(2rem,8.6vw,3.6rem); Cartelli 700 clamp(1.9rem,8.5vw,2.6rem) bianco sulla freccia rossa; Sera Jost 300 clamp(1.9rem,8vw,2.8rem).
-- **Orario** (`.riga--orario .riga__val`): il testo più grande della pagina in ogni mondo, mai a capo (`white-space:nowrap`), cifre `lining-nums tabular-nums`.
-- **Valore** (`.riga__val` di telefono e strada): 1.45–2.4rem secondo il mondo; **Etichetta** (`.riga__et`): 0.9–1.05rem.
-- **Body**: 1.125rem/1.65 in tutti i mondi, misura 62ch nei testi, 40ch nel `.lead`.
+- **Display orario** (Unbounded 600, clamp(2.1rem, 10vw, 2.9rem), interlinea 1.05, -0.02em, cifre tabellari e allineate, mai a capo): l'orario sulla targhetta. È la cifra più grande della prima schermata.
+- **Headline** (Unbounded 600, clamp(1.8rem, 6vw, 3rem), 1.12, -0.01em, `text-wrap: balance`): titoli di sezione. La seconda parte del titolo (`.sub`) va a capo in peso 400, in luce calda («Luce delle postazioni») o indaco («Sala bianca»).
+- **Valore del tasto** (Unbounded 600, 1.3rem, 1.15, -0.01em): il numero di telefono e «Indicazioni» sui tasti della pulsantiera.
+- **Title** (Unbounded 600, 1.05rem, 1.3): nomi dei servizi, titoli delle tavole disegnate.
+- **Lead** (Manrope 600, 1.25rem, 1.5, massimo 40ch): la frase d'apertura di una sezione.
+- **Body** (Manrope 400, 1.125rem, 1.65): tutto il testo; misura 56–70ch.
+- **Etichetta del tasto** (Manrope 600, 0.9rem, 1.25, opacità .85): la riga sopra il valore («Chiamate», l'indirizzo).
+- **Etichetta incisa** (Unbounded 600, 0.85rem, 1.6, +0.04em, maiuscolo): le voci del pannello «Dove siamo» in luce calda (indaco in «Sala bianca»). Il titolo della targhetta (0.82rem, +0.06em, maiuscolo, grigio della targa) è la stessa incisione.
 
 ### Named Rules
-**The Cifre Dritte Rule.** Orari e telefono usano sempre cifre allineate e tabellari; in Boiserie passano a Mulish 300 perché le cifre antiche di Marcellus si leggono male da telefono.
+**The Cifre Rule.** Orari, telefono e numeri sono sempre in Unbounded con cifre tabellari e allineate (`tabular-nums lining-nums`) e non vanno mai a capo.
+
+**The Incisione Rule.** Il maiuscolo spaziato esiste solo come incisione su una superficie: la targhetta dell'orario e le etichette del pannello info. Non diventa mai un occhiello sopra un titolo di sezione.
 
 ## Layout
 
-Una colonna su telefono, con margine laterale di 16px (`--gutter`) e contenitore massimo di 1160px (`.wrap`). Sezioni distanziate di clamp(64px,9vw,120px) (i temi Bacheca e Cartelli stringono a clamp(56px,8vw,104/100px)). Griglie a due colonne per «Nuova gestione» e «Dove siamo» (gap clamp(40px,6vw,80px)), che diventano una colonna sotto 860px.
+Contenitore `.wrap` largo fino a 1160px con margine laterale di 16px. Le sezioni respirano con clamp(60px, 9vw, 112px) in verticale; il riquadro delle feste con clamp(56px, 8vw, 96px).
 
-L'apertura cambia composizione per mondo, sullo stesso markup: Boiserie impila soffitto stellato, medaglione e passatoia con due targhe, e a 900px mette la foto a destra; Bacheca e Cartelli affiancano oggetto e foto (4:5) da 900px; Sala di sera apre con la foto a tutta larghezza (50svh, max 520px) e la tabella che vi risale sopra di 110px, poi a 900px la foto passa a destra con dissolvenza verso il fondo.
+**Apertura.** Sotto i 980px una sola postazione accesa a tutta larghezza (massimo 460px), centrata; le due in penombra sono nascoste. Dai 980px una fila a tre colonne (1fr, minmax(0, 460px), 1fr) allineate in basso, distanza 34px; le laterali (massimo 300px, opacità .5, saturazione .7, schermo 3:4, base di 90px) si appoggiano alla postazione centrale. Dai 1200px la centrale arriva a 500px e le laterali a 320px. Lo sfondo dell'apertura sovrappone il pavimento di luce, la parete a tre pannelli e il passaggio dalla notte al laccato.
 
-Il mosaico foto usa 6 colonne (righe clamp(130px,18vw,230px), gap 10px) e 2 colonne sotto 700px. In Sala di sera servizi e foto diventano un percorso orizzontale a scroll-snap (schede larghe min(74vw,300px) e min(70vw,280px)), che torna griglia a 5 colonne da 1100px.
+**Postazione.** Dall'alto: cappello (96px, 72px nelle laterali), schermo 16:11 con il video, targhetta, pulsantiera a una colonna con distanza di 10px. Margini interni 10–12px tra le parti.
 
-Punti di rottura osservati: 340, 520, 560, 700, 760, 860, 900, 980, 1100px.
+**Servizio.** Sei tasti in griglia 3 colonne, 2 sotto i 900px, 1 sotto i 560px; distanza 14px (10px su telefono).
+
+**Sala.** Griglia di schermi a 3 colonne, distanza 16px; il primo schermo occupa 2×2. Sotto i 760px 2 colonne, distanza 10px, primo e ultimo a tutta riga. Poi tre tavole disegnate in fila (una colonna sotto i 760px).
+
+**Dove siamo.** Due colonne (pannello info e disegno dell'ingresso), una sotto gli 860px; le righe del pannello passano da etichetta di 120px a etichetta sopra il valore.
+
+**Intestazione.** Fissa in alto; i link di sezione spariscono sotto i 980px, il tasto telefono diventa un cerchio di 48px sotto i 520px, l'orario sparisce sotto i 340px.
+
+In «Sala bianca» la griglia è identica; cambia solo lo sfondo dell'apertura (muro, parete a pannelli, fascia di legno dal 62%, lavaggio blu al 16% sul pavimento) e le postazioni in penombra salgono a opacità .7.
+
+Punti di passaggio osservati: 340, 520, 560, 760, 860, 900, 980, 1200px.
 
 ## Elevation & Depth
 
-Nessun mondo usa ombre d'atmosfera generiche: la profondità è sempre quella di un oggetto fisico.
+La profondità è luce, non carta: superfici scure che si staccano per bagliore colorato e per il profilo luminoso. Le ombre nere servono solo a far sparire la base delle postazioni nel buio.
 
-**Shadow Vocabulary**
-- **Rilievo Boiserie** (`inset 1px 1px 0 #fff, inset -1px -1px 0 rgba(60,48,36,.14), 1px 1px 0 rgba(255,255,255,.9), -1px -1px 0 rgba(60,48,36,.1), 0 2px 6px rgba(60,48,36,.06)`): cornice di boiserie con luce dall'alto a sinistra, su pannelli, foto e info.
-- **Alone del medaglione** (`0 0 0 10px intonaco, 0 0 0 11px rgba(60,48,36,.12), 0 0 0 12px #fff, 0 0 60px 18px rgba(255,236,190,.55)`): la retroilluminazione.
-- **Spessore targa / tassello** (Boiserie `0 3px 0 rgba(0,0,0,.25)`; Bacheca `0 2px 0 #9a958b, 0 8px 14px -6px rgba(0,0,0,.7)`): il bordo inferiore di un oggetto spesso, solo verticale.
-- **Cornice d'alluminio** (Bacheca: bordo 10px con `border-image` a gradiente spazzolato, `0 14px 30px -8px rgba(0,0,0,.75)` più ombre interne nere): la bacheca appesa.
-- **Filetto + ombra cartello** (Cartelli: `inset 0 0 0 5px #fff, inset 0 0 0 8px #141414` più `0 2px 0 rgba(0,0,0,.08), 0 12px 22px -14px rgba(0,0,0,.45)`): il pannello stradale staccato dal cemento. Varianti blu e rossa per pannello servizi e pulsanti.
-- **Modanatura di sera** (`inset 0 0 0 1px rgba(217,212,255,.22), inset 0 0 0 11px rgba(217,212,255,.12)`): doppia cornice sottile dei pannelli nella luce viola; la tabella aggiunge `0 0 80px -20px rgba(106,85,224,.6)`.
+### Shadow Vocabulary
+- **Bagliore della postazione** (`inset 0 1px 0 rgba(255,255,255,.12), 0 40px 60px -30px rgba(61,107,255,.55), 0 20px 40px -20px rgba(0,0,0,.9)`): il corpo della postazione, luce blu che cade sul pavimento.
+- **Cappello acceso** (`inset 0 0 0 1px rgba(95,230,255,.35), inset 0 -2px 0 rgba(95,230,255,.6)`): il filo ciano dentro il cappello; il logo ha `drop-shadow(0 2px 10px rgba(138,92,255,.6))`.
+- **Vetro dello schermo** (`inset 0 0 0 2px #000, 0 0 0 1px rgba(255,255,255,.1)`) con un riflesso diagonale bianco al 13% e un velo di laccato in basso.
+- **Spessore del tasto** (Chiamate `0 3px 0 #b8935a, 0 12px 24px -10px rgba(255,214,150,.75)`; Indicazioni `0 3px 0 #3b2fa8, 0 12px 24px -10px rgba(110,90,255,.85)`; targhetta `0 2px 0 #c9c6d6, 0 10px 24px -8px rgba(244,242,238,.3)`): il bordo fisico del tasto, nel tono scuro del tasto stesso, più il bagliore del suo colore.
+- **Linea di luce dell'intestazione** (`0 1px 0 rgba(95,230,255,.25), 0 2px 0 rgba(138,92,255,.25)`; dopo 24px di scorrimento `0 1px 0 rgba(95,230,255,.35), 0 12px 30px -14px rgba(0,0,0,.9)`).
+- **Tasto telefono** (`0 0 0 3px rgba(255,233,194,.18), 0 6px 18px -6px rgba(255,214,150,.6)`).
+- **Ombra morbida della sala bianca** (`0 12px 26px -18px rgba(21,21,42,.35)`; sui tasti di servizio preceduta da `0 1px 0 rgba(21,21,42,.04)`): solo in «Sala bianca», per tasti di servizio, pannello info e tavole disegnate su fondo bianco. Postazione in «Sala bianca»: `inset 0 1px 0 rgba(255,255,255,.12), 0 30px 50px -28px rgba(61,107,255,.5), 0 22px 40px -22px rgba(21,21,42,.55)`; intestazione `0 1px 0 rgba(61,107,255,.35), 0 2px 0 rgba(138,92,255,.2)`.
+- **Disegni al neon** (`drop-shadow(0 0 2px rgba(110,140,255,.7))` sul tratto, `drop-shadow(0 0 1px rgba(169,187,255,.6))` sulla tavola).
 
 ### Named Rules
-**The Spessore Rule.** Un'ombra esiste solo se l'oggetto esiste nella sala o per strada: rilievo d'intonaco, targa, tassello di plastica, cornice d'alluminio, cartello, pannello a modanatura. Gli scostamenti netti sono solo verticali e non superano 3px.
+**The Profilo Rule.** Il profilo luminoso è un bordo di 2px con il gradiente a 170° ciano → blu → viola → viola di coda, disegnato con la maschera su `::before` e con lo stesso raggio della superficie. Si accende solo sulle superfici che nella sala sono illuminate: postazione accesa, schermi delle foto, tasti di servizio, pannello info, riquadro delle feste, avviso età. Mai su testo, pulsanti o immagini senza schermo. In «Sala bianca» il profilo dei tasti di servizio scende a opacità .75.
+
+**The Spessore del Tasto Rule.** Il bordo pieno sotto (2–3px, verso il basso, nel tono scuro del tasto) appartiene solo ai tasti della pulsantiera e alla targhetta, ed è accompagnato dalla corsa del tasto (`translateY(2px)` alla pressione). Pannelli, schermi e pulsanti comuni non lo usano.
 
 ## Shapes
 
-- **Boiserie:** spigoli quasi vivi (2px) per pulsanti e telefono; i pannelli hanno angoli concavi di 22px ottenuti con una maschera di quattro radiali (`--concavo`), come i pannelli del bancone; medaglione perfettamente circolare.
-- **Bacheca:** feltro e cornici a spigolo vivo; solo i tasselli di plastica hanno 3px.
-- **Cartelli:** angoli tondi da segnaletica: 6px badge e pittogrammi, 8px telefono, 10px pulsanti, 12px righe, 14px pannelli, 16px pannello servizi e avviso età; la freccia del marchio è un `clip-path` con punta di 36px e filetto bianco interno.
-- **Sala di sera:** forme morbide: 22px schede e tabella, 16px medaglione, pillola (999px) per pulsanti, righe telefono/strada e didascalie; icone in cerchi.
+Due famiglie di forma. La **sagoma** della macchina: la postazione ha un arco ellittico in alto (130px/86px) e angoli di 28px in basso; il cappello ripete l'arco (118px/78px) e chiude a 14px. Le **superfici** della sala sono rettangoli morbidi: targhetta e pulsanti 14px, tasti e schermo della postazione 16px, schermi delle foto e tavole 18px, pannelli e tasti di servizio 20px, riquadri feste e avviso età 24px. Pillole (999px) per il tasto telefono e le didascalie degli schermi; cerchi per le icone dei servizi (52px) e il simbolo 18+ (46px, bordo rosso di 5px). I divisori sono linee di 1px nel colore linea; non ci sono bordi visibili se non il profilo di luce.
+
+**The Sagoma Rule.** L'arco ellittico in alto appartiene solo alla postazione e al suo cappello; nessun'altra superficie lo imita.
 
 ## Components
 
-### Intestazione (`.nav`)
-Sticky, logo a sinistra, link alle sezioni (nascosti sotto 980px), orario sempre visibile (giorni in piccolo sopra), pulsante «Chiamate» alto 48px; sotto 520px il pulsante diventa un quadrato (cerchio in Sala di sera) di 48px con il solo pittogramma; sotto 340px l'orario sparisce. Allo scroll riceve `.is-scrolled` e un'ombra.
+### Postazione (componente firma)
+*La macchina della sala, accesa, che mostra la sala invece del gioco.* Corpo in gradiente verticale #1a1a34 → #101022 → #0b0b16, raggio della sagoma, interno 12px 12px 16px, bagliore della postazione, profilo luminoso. Il cappello (#0d0d20 con alba viola-blu dal basso) porta il logo chiaro alto 68px e, se il movimento è consentito, si accende all'apertura con l'animazione `accensione` (1.6s, cubic-bezier(.2,.7,.2,1): sfarfallio poi luce piena). Lo schermo 16:11 contiene il video della sala (webm e mp4, immagine di attesa) con riflesso e velo; con «riduci movimento» o risparmio dati il video resta fermo sull'immagine. A Natale la neve cade dentro lo schermo. Le postazioni in penombra sono decorative (`aria-hidden`), con foto vere.
 
-### Tabella (signature)
-L'oggetto del mondo che contiene h1, riga orario con stato live, riga telefono e riga indicazioni. Lo stato «Aperto ora · chiude alle …» / «Chiuso ora · apre alle …» è calcolato da `main.js` sull'ora di Europe/Rome a partire dall'orario del pannello, solo se i giorni sono «Tutti i giorni» e non c'è un avviso attivo.
-- **Boiserie:** medaglione circolare retroilluminato (350px, 400px da desktop) con insegna e orario, sotto la passatoia rossa a trama diagonale con due targhe bianche a filetto argento (telefono, indicazioni); hover luce calda e valore in tappeto.
-- **Bacheca:** riquadro di feltro in cornice d'alluminio, linea a puntini sopra l'orario, orario gigante in lettere bianche, stato in lettere rosse; telefono e strada su tasselli in plastica. Le lettere di titoli e orario hanno un leggero disallineamento casuale ma deterministico applicato da `main.js` (`.l`, ±1.6px e ±1.3°).
-- **Cartelli:** palo grigio dietro, freccia rossa del marchio con l'insegna, poi cartelli bianchi bordati di nero con pittogramma su quadrato blu e freccia nera a destra (ruotata di 45° per il telefono); stato come badge nero (aperto) o bianco bordato (chiuso); hover: filetto rosso.
-- **Sala di sera:** pannello di parete viola a 22px sopra la foto, con dentro il medaglione bianco caldo dell'orario e lo stato verde; telefono e strada come pillole traslucide con icona in cerchio di luce.
+### Targhetta dell'orario
+*Una placca di boiserie avvitata sotto lo schermo.* Fondo #fbfaf7 → boiserie, raggio 14px, interno 14px 16px 12px, testo centrato. È uguale in entrambi gli stili. Contiene il titolo della pagina (H1, incisione maiuscola), i giorni, l'orario in display e lo stato calcolato sull'ora di Roma: «Aperto ora · chiude alle …» in verde con pallino, oppure «Chiuso ora · apre alle …» in grigio della targa. Lo stato si nasconde quando c'è un avviso attivo o quando i giorni non sono «Tutti i giorni».
 
-### Pulsanti (`.btn`)
-Altezza minima 52px, padding .85em 1.6em, icona 22px. Primario: tappeto a trama (Boiserie, 2px), tassello di plastica (Bacheca, 3px), rosso con filetto bianco interno (Cartelli, 10px, maiuscolo condensato), pillola di luce con alone (Sala di sera). Secondario `.btn--outline`: bordo 2px nel colore del testo, fondo trasparente. Focus: anello 3px con scostamento 3px nel `--focus` del mondo.
+### Tasti della pulsantiera
+*Tasti fisici illuminati.* Griglia icona (28px) + etichetta + valore, altezza minima 66px, interno 10px 18px, raggio 16px. **Chiamate**: gradiente luce calda chiara → luce calda, testo su luce calda. **Indicazioni**: gradiente 135° blu → viola, testo bianco, apre Google Maps. Hover: `brightness(1.08)`; pressione: corsa di 2px; transizione .15s.
 
-### Servizi (`.servizi`)
-Cinque voci (Videolottery, Slot, Bar, Area relax, Parcheggio) con foto, pittogramma, titolo e una riga. Boiserie: schede a pannello concavo con foto 3:4, il Parcheggio a tutta riga con «P» su quadrato tappeto; Bacheca: listino senza foto, righe separate da puntini e pittogramma rosso; Cartelli: pannello blu con pittogrammi bianchi da 76px, senza foto; Sala di sera: schede-tappa a scroll orizzontale con foto e icona in cerchio.
+### Tasti di servizio
+*Una fila di tasti accesi, uno per servizio.* Fondo pannello (bianco con ombra morbida in «Sala bianca»), raggio 20px, interno 20px 20px 22px, profilo luminoso. Icona in un cerchio di 52px: blu al 16% con anello ciano per i servizi della sala, luce calda piena per quelli alla persona (`ts--caldo`). Titolo in title, testo attenuato 1.02rem.
 
-### Galleria (`.mosaic`)
-Cinque foto vere in mosaico con didascalia: in Boiserie passe-partout bianco e didascalia incisa sotto; in Bacheca cornice d'alluminio e didascalia su striscia nera; in Cartelli targhetta bianca bordata di nero; in Sala di sera percorso a scroll-snap con didascalia a pillola.
+### Schermi delle foto
+*Ogni foto della sala sta dentro uno schermo.* Fondo nero, raggio 18px, 3:2, profilo luminoso sopra la foto. Didascalia in pillola in basso a sinistra, Manrope 600 0.95rem: laccato all'82% con testo bianco in «Luce delle postazioni», bianco al 92% con inchiostro in «Sala bianca».
 
-### Dove siamo (`.info` + Google Maps)
-`dl` a righe (Indirizzo, Orario, Telefono, Email) con orario grande e pulsante «Apri in Google Maps». In Boiserie la passatoia rossa riempie l'intera sezione e l'info è una targa bianca.
+### Tavole disegnate
+*La sala tracciata con la luce.* SVG in linea da `site/assets/illustrazioni/` (bar, salotto, sala VLT, ingresso) con le classi `t` (tratto 1.6), `tf` (tratto fine 1, opacità .6), `luce`, `oro`, `rosso`, `bianco`, `foglia`, `punto`; i colori arrivano dal tema tramite `--illu-fondo`, `--illu-tratto`, `--illu-luce`, `--illu-rosso`, `--illu-blu`, `--illu-oro`, `--illu-bianco`. In «Luce delle postazioni»: fondo #0f0f22, tratto #a9bbff, lampade in luce calda, bagliore neon sul tratto. In «Sala bianca»: fondo bianco, tratto #3a3a5a, lampade in luce calda, oro #b8935a, nessun bagliore, ombra morbida. Raggio 18px (20px per l'ingresso).
 
-### Natale (`.feste`, classe `natale` su `<html>`)
-Attivabile dal pannello: auguri, orario in riquadro, filo di luci SVG con lampadine che pulsano e neve su canvas nell'apertura (colore `--neve` del mondo); entrambi si fermano con «riduci movimento».
+### Pulsanti
+*Interruttori puliti.* Altezza minima 52px, interno .85em 1.6em, Manrope 700 1rem, raggio 14px, icona 22px. **Primario**: il colore `--accent` dello stile; luce calda con testo #1a1206 e hover luce calda chiara in «Luce delle postazioni», indaco con testo bianco e hover #2a2190 in «Sala bianca». **Contorno**: bordo 2px del colore del testo, trasparente (nell'avviso età in bianco). Messa a fuoco: anello di 3px a 3px di distanza, ciano o blu LED secondo lo stile.
 
-### Piè di pagina e avviso età
-Il blocco legale è obbligatorio e identico nei contenuti: bollino 18+ (cerchio 46px, bordo 5px #c8102e), avvertenze, numero verde 800 558 822, ADM, dati societari, privacy e cookie. Il fondo prende il materiale del mondo (zoccolo di parete, feltro scuro, asfalto con mezzeria, notte profonda). L'avviso età è un dialogo modale (max 460px) con «Sì, sono maggiorenne» primario e «No, esco» secondario, ricordato 30 giorni.
+### Intestazione
+*La cornice della sala.* Laccato al 94% con logo chiaro in «Luce delle postazioni», bianco al 96% con logo scuro in «Sala bianca»; fissa, logo alto 48px (40px su telefono), link Manrope 600 che in hover passano alla luce calda, orario in Unbounded 600 1rem con i giorni sopra (luce calda o indaco), tasto telefono a pillola in luce calda alto 48px.
 
-### Aggiungere un quinto mondo
-1. Aggiungere la chiave in `GP_STILI` in `site/inc/config.php` (nome e descrizione visibili nel pannello).
-2. Aggiungere la chiave alle mappe `$colore` (theme-color) e `$font` (font da precaricare) in `gp_testa()` di `site/inc/layout.php`.
-3. Creare `site/assets/temi/<chiave>.css`: `@font-face` dei font locali in `site/assets/fonts` (con licenza OFL accanto), riassegnazione di tutti i ruoli del `:root` di `style.css`, poi solo regole sulle classi esistenti. L'HTML non si tocca.
-4. Mettere l'anteprima `site/admin/anteprime/<chiave>.jpg` (480×300).
-5. Aumentare `?v=` su tutti i fogli di stile e su `main.js` in `layout.php` e in `site/admin/index.php`.
+### Pannello «Dove siamo»
+*Una scheda della sala.* Fondo pannello (bianco con ombra morbida in «Sala bianca»), raggio 20px, interno 8px 24px, profilo luminoso. Righe separate dalla linea; etichette incise in luce calda (indaco in «Sala bianca»); orario in Unbounded 600 1.7rem. Sotto, il pulsante primario «Apri in Google Maps».
+
+### Feste
+*Attivo dal pannello.* Riquadro pannello, raggio 24px, profilo luminoso, filo di luci con lampadine che scintillano (2s) appoggiato sul bordo alto, orario delle feste in un riquadro luce calda con cifre Unbounded 2.2rem. Luci e neve si fermano con «riduci movimento».
+
+### Avviso età
+*La prima cosa che il sito chiede.* Velo rgba(5,5,12,.9) (inchiostro al 75% in «Sala bianca»), riquadro pannello (bianco in «Sala bianca») largo 460px, raggio 24px, profilo luminoso, logo chiaro o scuro secondo il fondo, titolo Unbounded 600 1.6rem, pulsante primario «Sì, sono maggiorenne» e contorno «No, esco». La risposta è ricordata 30 giorni.
+
+### Piè di pagina
+*I dati legali in chiaro.* Fondo del piè con filo ciano in alto, testo #c9c9dd e link bianchi in «Luce delle postazioni»; ombra del muro con filo blu, testo attenuato e link in inchiostro in «Sala bianca». Blocco obbligatorio sempre presente: simbolo 18+ con il divieto ai minori e il messaggio sul gioco responsabile, Telefono Verde ISS 800 558 822, rimando ad ADM, dati del concessionario, della licenza e RIES quando presenti, dati societari, privacy e cookie.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** tenere un solo HTML per tutti i mondi e far cambiare il mondo solo al file tema scelto da `data-stile`.
-- **Do** mettere orario, stato, telefono e indicazioni dentro l'oggetto del mondo, sopra la piega a 390px.
-- **Do** usare cifre `lining-nums tabular-nums` per orari e telefono, e Mulish 300 per le cifre in Boiserie.
-- **Do** tenere le zone da toccare ad almeno 48px (52px per i pulsanti) e il corpo a 1.125rem.
-- **Do** prendere le icone solo dallo sprite SVG di `layout.php` (`#i-tel`, `#i-strada`, `#i-orario`, `#i-freccia`, `#i-bar`, `#i-relax`, `#i-vlt`, `#i-slot`, `#i-p`) e i font solo da `site/assets/fonts`.
-- **Do** usare solo foto vere della sala da `site/foto/`.
-- **Do** lasciare il blocco legale completo e leggibile nel piè di pagina di ogni mondo.
+- **Do** mettere nella prima schermata a 390px la postazione accesa con orario, stato e i due tasti «Chiamate» e «Indicazioni» sopra la piega.
+- **Do** mostrare dentro gli schermi solo la sala vera: il video in loop, le foto, i disegni ricavati dal video.
+- **Do** usare la luce calda (#ffe9c2) con il testo #1a1206 per ogni azione di contatto o servizio, in entrambi gli stili.
+- **Do** lasciare la postazione laccata nera con il profilo di luce anche in uno stile chiaro; uno stile nuovo ridefinisce la stanza, non la macchina.
+- **Do** disegnare il profilo luminoso con il gradiente a 170° e la maschera su `::before`, 2px, raggio ereditato.
+- **Do** scrivere orari e numeri in Unbounded con cifre tabellari, senza andare a capo.
+- **Do** fermare video, accensione, neve e luci quando il visitatore chiede meno movimento o risparmio dati.
+- **Do** tenere il blocco legale completo nel piè di pagina di ogni pagina.
+- **Do** colorare i disegni solo tramite le variabili `--illu-*` del tema.
 
 ### Don't:
-- **Don't** usare il nero-oro da casinò né il crema-serif «elegante», e non riportare sul sito i token `--gp-*` di `brand.css` (Cormorant Garamond, Montserrat, oro in gradiente) del vecchio look.
-- **Don't** mostrare vincite, importi, fiches, carte, monete o qualunque immagine o frase che inviti a giocare.
-- **Don't** aggiungere markup o classi valide per un solo mondo: se un mondo ha bisogno di un elemento, lo nasconde o lo trasforma via CSS (come `.servizio__foto` in Bacheca e Cartelli).
-- **Don't** usare ombre senza un oggetto dietro, né scostamenti netti orizzontali o superiori a 3px.
-- **Don't** usare il rosso per «Chiuso ora».
-- **Don't** caricare font, script o immagini da servizi esterni.
+- **Don't** usare il nero-oro da casinò, monete, rulli, fiches, simboli da gioco, importi o vincite, né sugli schermi né altrove.
+- **Don't** usare il crema-serif da hotel: Cormorant Garamond e Montserrat di `site/assets/brand.css` restano al pannello, ai video e alle firme.
+- **Don't** usare il ciano come fondo o come colore di testo.
+- **Don't** mettere testo bianco sulla luce calda, nemmeno in «Sala bianca».
+- **Don't** mettere il profilo luminoso su testo, pulsanti o foto fuori da uno schermo, né doppio sulla stessa superficie.
+- **Don't** usare il rosso del logo (#c8102e) per azioni o titoli; in «Sala bianca» l'accento delle azioni comuni è l'indaco (#3a2fb8).
+- **Don't** mettere un occhiello in maiuscolo spaziato sopra i titoli di sezione.
+- **Don't** dare l'arco della sagoma a superfici che non sono la postazione.
+- **Don't** caricare caratteri, script o immagini da server esterni.
