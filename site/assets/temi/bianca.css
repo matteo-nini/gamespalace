@@ -4,14 +4,13 @@
 @import url(luce.css?v=7);
 
 :root{
-  --muro:#f7f6f3;--muro-ombra:#eceae4;--legno:#d9cfc2;--inchiostro:#15152a;
+  --muro:#f7f6f3;--muro-ombra:#eceae4;--legno:#e4e3e0;--inchiostro:#15152a;
   --bg:var(--muro);--bg-alt:var(--muro-ombra);--surface:#fff;--text:var(--inchiostro);--muted:#50506a;--line:rgba(21,21,42,.12);
   --accent:#3a2fb8;--accent-hover:#2a2190;--on-accent:#fff;--focus:#3d6bff;
   --pavimento:radial-gradient(ellipse 60% 40% at 50% 100%,rgba(61,107,255,.16),transparent 70%);
-  --parete:repeating-linear-gradient(90deg,transparent 0 calc(33.33% - 1px),rgba(21,21,42,.07) calc(33.33% - 1px) 33.33%);
-  --boiserie-pannelli:linear-gradient(rgba(21,21,42,.06),rgba(21,21,42,.06)) 0 64%/100% 1px no-repeat;
+  --parete-img:url(../parete-chiara.svg);--parete-opacita:.09;
   color-scheme:light;
-  --illu-fondo:#fff;--illu-tratto:#3a3a5a;--illu-luce:#ffe9c2;--illu-rosso:#c8102e;--illu-blu:#5b7cff;--illu-oro:#b8935a;--illu-bianco:#fff;
+  --illu-fondo:#fff;--illu-tratto:#3d6bff;--illu-luce:#ffe9c2;--illu-rosso:#c8102e;--illu-blu:#5b7cff;--illu-oro:#b8935a;--illu-bianco:#fff;
 }
 body{background:var(--muro);color:var(--text)}
 ::selection{background:#3d6bff;color:#fff}
@@ -26,24 +25,20 @@ body{background:var(--muro);color:var(--text)}
 .nav__tel{box-shadow:0 0 0 1px #e8cf9f,0 6px 16px -8px rgba(160,110,40,.6)}
 
 /* Apertura: la parete bianca a pannelli e il pavimento chiaro; le postazioni restano accese */
-.apertura{background:var(--pavimento),var(--boiserie-pannelli),var(--parete),linear-gradient(180deg,#fff 0%,var(--muro) 62%,var(--legno) 62.2%,#e6ded3 100%)}
+.apertura{background:var(--pavimento),linear-gradient(180deg,#fff 0%,var(--muro) 62%,var(--legno) 62.2%,#d9d8d5 100%)}
 .postazione{box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 30px 50px -28px rgba(61,107,255,.5),0 22px 40px -22px rgba(21,21,42,.55)}
-.postazione--penombra{opacity:.7}
+.postazione--penombra{opacity:1;filter:none}
+.postazione--penombra .postazione__schermo img{filter:brightness(.55) saturate(.6)}
 
 .servizio{background:#fff}
 .servizio__testa p:not(.lead){color:var(--muted)}
-.ts{background:#fff;box-shadow:0 1px 0 rgba(21,21,42,.04),0 12px 26px -18px rgba(21,21,42,.35)}
-.ts::before{opacity:.75}
-.ts__icona{background:rgba(61,107,255,.1);color:#2c3fb0;box-shadow:inset 0 0 0 1px rgba(61,107,255,.35)}
-.ts--caldo .ts__icona{box-shadow:0 0 0 4px rgba(232,207,159,.35)}
-.ts p{color:var(--muted)}
 
 .sala{background:var(--muro)}
 .sala__intro{color:var(--muted)}
 .sala__sotto{color:#3a2fb8}
 .schermo figcaption{background:rgba(255,255,255,.92);color:var(--inchiostro)}
 .tavola .illu{filter:none;box-shadow:0 12px 26px -18px rgba(21,21,42,.35)}
-.tavola .illu .t,.dove__disegno .illu .t{filter:none}
+.tavola .illu .t,.dove__disegno .illu .t{filter:drop-shadow(0 0 2px rgba(61,107,255,.45))}
 
 .dove{background:#fff}
 .info{background:#fff;box-shadow:0 12px 26px -18px rgba(21,21,42,.35)}
@@ -71,4 +66,8 @@ body{background:var(--muro);color:var(--text)}
 .agegate .btn--primary{background:#3a2fb8;border-color:#3a2fb8;color:#fff}
 .avviso{background:#3a2fb8;color:#fff}
 /* la luce calda del bar resta con il testo scuro anche nello stile chiaro */
-.tasto--tel,.nav__tel,.feste__hours,.ts--caldo .ts__icona{color:#1a1206}
+.tasto--tel,.nav__tel,.feste__hours{color:#1a1206}
+.pulsantiera{background:linear-gradient(180deg,#191934,#10101f)}
+.schermo{border-color:#15152a}
+.info,.feste__in,.agegate__box{box-shadow:inset 0 0 0 1px rgba(61,107,255,.3),0 12px 26px -18px rgba(21,21,42,.35)}
+@media (min-width:980px){.apertura::before{inset:0 0 38% 0}}

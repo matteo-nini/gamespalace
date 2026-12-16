@@ -14,9 +14,9 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
     <section class="apertura" aria-labelledby="apertura-titolo">
       <div class="fila">
         <div class="postazione postazione--penombra" aria-hidden="true">
-          <div class="postazione__cappello"></div>
+          <div class="postazione__cappello"><img src="/assets/logo-light.svg" alt="" width="210" height="112"></div>
           <div class="postazione__schermo"><img src="/foto/logo-bancone.jpg" alt="" width="1572" height="1338" loading="lazy"></div>
-          <div class="postazione__base"></div>
+          <div class="postazione__tasti postazione__tasti--spenti"><span class="tasto tasto--spento"></span><span class="tasto tasto--spento"></span></div>
         </div>
 
         <div class="postazione postazione--accesa">
@@ -29,9 +29,8 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
             <canvas class="snow" aria-hidden="true"></canvas>
           </div>
           <div class="postazione__targa">
-            <h1 class="postazione__titolo" id="apertura-titolo">Sala VLT &amp; Slot <span>a Calcinaia</span></h1>
+            <h1 class="postazione__titolo" id="apertura-titolo">Sala VLT &amp; Slot a Calcinaia, <span>aperti <?= e($giorni) ?></span></h1>
             <p class="orario">
-              <span class="orario__giorni">Aperti <?= e($giorni) ?></span>
               <strong class="orario__ore"><?= e($S['orario']) ?></strong>
               <?php if ($ac): ?><span class="stato" data-apre="<?= e($ac[0]) ?>" data-chiude="<?= e($ac[1]) ?>" hidden></span><?php endif ?>
             </p>
@@ -51,9 +50,9 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
         </div>
 
         <div class="postazione postazione--penombra" aria-hidden="true">
-          <div class="postazione__cappello"></div>
+          <div class="postazione__cappello"><img src="/assets/logo-light.svg" alt="" width="210" height="112"></div>
           <div class="postazione__schermo"><img src="/foto/sala-relax.jpg" alt="" width="1572" height="1050" loading="lazy"></div>
-          <div class="postazione__base"></div>
+          <div class="postazione__tasti postazione__tasti--spenti"><span class="tasto tasto--spento"></span><span class="tasto tasto--spento"></span></div>
         </div>
       </div>
     </section>
@@ -64,7 +63,6 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
       <div class="wrap feste__in">
         <h2 class="h2" id="feste-title">Buone Feste <span class="sub">da tutti noi</span></h2>
         <p class="feste__lead">Vi auguriamo un sereno Natale e un felice Anno Nuovo. Per tutte le feste vi aspettiamo in sala e al bar, per un caffè, un brindisi e un momento di relax.</p>
-        <p class="feste__hours"><span>Aperti <?= e($giorni) ?></span> <strong><?= e($S['orario']) ?></strong></p>
       </div>
     </section>
     <?php endif ?>
@@ -76,45 +74,33 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
           <p class="lead">Games Palace riparte con una nuova gestione e con un obiettivo preciso: farvi sentire a vostro agio dal primo istante.</p>
           <p>Siamo al Centro Torretta White di Calcinaia, <?= e($giorni) ?> dalle <?= e($orario_testo) ?>, in orario continuato.</p>
         </div>
-        <ul class="tasti-servizio">
-          <li class="ts ts--caldo">
-            <svg class="ts__icona" aria-hidden="true"><use href="#i-vassoio"/></svg>
-            <h3>Bar alla postazione</h3>
-            <p>Caffè e bibite vi vengono serviti direttamente alla postazione.</p>
-          </li>
-          <li class="ts ts--caldo">
-            <svg class="ts__icona" aria-hidden="true"><use href="#i-persona"/></svg>
-            <h3>Personale sempre presente</h3>
-            <p>All'accoglienza e in sala trovate sempre qualcuno a disposizione.</p>
-          </li>
-          <li class="ts">
-            <svg class="ts__icona" aria-hidden="true"><use href="#i-clima"/></svg>
-            <h3>Aria condizionata</h3>
-            <p>Sale climatizzate in ogni stagione.</p>
-          </li>
-          <li class="ts">
-            <svg class="ts__icona" aria-hidden="true"><use href="#i-nofumo"/></svg>
-            <h3>Ambienti non fumatori</h3>
-            <p>Sale curate e senza fumo.</p>
-          </li>
-          <li class="ts">
-            <svg class="ts__icona" aria-hidden="true"><use href="#i-p"/></svg>
-            <h3>Parcheggio</h3>
-            <p>Il parcheggio del Centro Torretta White.</p>
-          </li>
-          <li class="ts">
-            <svg class="ts__icona" aria-hidden="true"><use href="#i-orario"/></svg>
-            <h3>Orario continuato</h3>
-            <p><?= e($S['giorni']) ?>, dalle <?= e($orario_testo) ?>.</p>
-          </li>
-        </ul>
+        <div class="pulsantiera">
+          <ul class="pulsantiera__grandi">
+            <li class="ts ts--caldo">
+              <svg class="ts__icona" aria-hidden="true"><use href="#i-vassoio"/></svg>
+              <h3>Bar alla postazione</h3>
+              <p>Caffè e bibite vi vengono serviti direttamente alla postazione.</p>
+            </li>
+            <li class="ts ts--caldo">
+              <svg class="ts__icona" aria-hidden="true"><use href="#i-persona"/></svg>
+              <h3>Personale sempre presente</h3>
+              <p>All'accoglienza e in sala trovate sempre qualcuno a disposizione.</p>
+            </li>
+          </ul>
+          <ul class="pulsantiera__piccoli">
+            <li class="tp"><svg aria-hidden="true"><use href="#i-clima"/></svg>Aria condizionata</li>
+            <li class="tp"><svg aria-hidden="true"><use href="#i-nofumo"/></svg>Ambienti per non fumatori</li>
+            <li class="tp"><svg aria-hidden="true"><use href="#i-p"/></svg>Parcheggio del centro</li>
+            <li class="tp"><svg aria-hidden="true"><use href="#i-orario"/></svg>Orario continuato</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section class="section sala" id="sala" aria-labelledby="sala-title">
       <div class="wrap">
         <h2 class="h2" id="sala-title">La sala</h2>
-        <p class="sala__intro">VLT e slot in sale ordinate e luminose, un bar completo e un salotto per una pausa.</p>
+        <p class="sala__intro">VLT e slot in sale ordinate e luminose, un bar e un salotto per una pausa.</p>
         <div class="schermi">
           <figure class="schermo schermo--grande"><img src="/foto/accoglienza.jpg" alt="L'accoglienza, con il bancone, i divani bianchi e il soffitto stellato" width="1572" height="1050" loading="lazy"><figcaption>Accoglienza</figcaption></figure>
           <figure class="schermo"><img src="/foto/sala-vlt.jpg" alt="Una sala VLT con le postazioni" width="1572" height="1050" loading="lazy"><figcaption>Sala VLT</figcaption></figure>
