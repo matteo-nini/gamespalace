@@ -5,7 +5,6 @@ gp_header(false);
 ?>
   <main class="doc">
     <div class="wrap">
-      <p class="eyebrow">Informativa</p>
       <h1>Cookie policy</h1>
       <p class="doc__agg">Ai sensi dell'art. 122 del D.Lgs. 196/2003 e delle Linee guida del Garante privacy del 10 giugno 2021 · Ultimo aggiornamento: 15 dicembre 2026</p>
 

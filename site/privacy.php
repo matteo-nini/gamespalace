@@ -5,7 +5,6 @@ gp_header(false);
 ?>
   <main class="doc">
     <div class="wrap">
-      <p class="eyebrow">Informativa</p>
       <h1>Privacy policy</h1>
       <p class="doc__agg">Informativa ai sensi degli artt. 13 e 14 del Regolamento (UE) 2016/679 («GDPR») · Ultimo aggiornamento: 15 dicembre 2026</p>
 

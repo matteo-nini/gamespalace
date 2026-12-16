@@ -17,10 +17,10 @@ $fan = '<svg class="fan" viewBox="0 0 180 70" aria-hidden="true"><g fill="none" 
       <div class="hero__frame" aria-hidden="true"></div>
       <div class="hero__content">
         <?= $fan ?>
-        <p class="badge"><span class="badge__dot"></span>Nuova gestione<span class="badge__xmas"> · Buone Feste</span></p>
+        <p class="badge">Nuova gestione<span class="badge__xmas"> · Buone Feste</span></p>
         <p class="hero__logo"><img src="/assets/logo-light.svg" alt="Games Palace" width="560" height="298"></p>
-        <p class="hero__eyebrow">Calcinaia · Centro Torretta White</p>
         <h1 class="hero__title">Sala VLT &amp; Slot <em>a Calcinaia</em></h1>
+        <p class="hero__eyebrow">Calcinaia · Centro Torretta White</p>
         <p class="hero__lead">Nuova gestione, la stessa eleganza. Un ambiente curato, un servizio attento e un bar completo: vi aspettiamo in orario continuato.</p>
         <p class="hero__hours"><small>Aperti <?= e(mb_strtolower($S['giorni'])) ?></small><strong><?= e($S['orario']) ?></strong></p>
         <dl class="hero__info">
@@ -52,7 +52,6 @@ $fan = '<svg class="fan" viewBox="0 0 180 70" aria-hidden="true"><g fill="none" 
         <span class="bauble bauble--gold" style="--x:92%;--l:84px;--s:60px"></span>
       </div>
       <div class="wrap feste__in">
-        <p class="eyebrow eyebrow--gold">Natale al Games Palace</p>
         <h2 class="h2" id="feste-title">Buone Feste <em>da tutti noi.</em></h2>
         <p class="feste__lead">Vi auguriamo un sereno Natale e un felice Anno Nuovo. Per tutte le feste vi aspettiamo nella nostra sala e al bar, per un caffè, un brindisi e un momento di relax in un'atmosfera calda ed elegante.</p>
         <div class="feste__hours">
@@ -67,7 +66,6 @@ $fan = '<svg class="fan" viewBox="0 0 180 70" aria-hidden="true"><g fill="none" 
     <section class="section gestione" id="gestione">
       <div class="wrap gestione__grid">
         <div class="gestione__text">
-          <p class="eyebrow">Benvenuti</p>
           <h2 class="h2">Nuova gestione,<br><em>la stessa eleganza.</em></h2>
           <p class="lead">Games Palace riparte con una nuova gestione e con un obiettivo preciso: farvi sentire a vostro agio dal primo istante.</p>
           <p>Sale curate, un servizio attento e cortese, un bar completo e spazi confortevoli per una pausa. Vi aspettiamo al Centro Torretta White di Calcinaia, <?= e(mb_strtolower($S['giorni'])) ?> dalle <?= e(preg_replace('/\s*[–-]\s*/u', ' alle ', $S['orario'])) ?>, in orario continuato.</p>
@@ -81,7 +79,6 @@ $fan = '<svg class="fan" viewBox="0 0 180 70" aria-hidden="true"><g fill="none" 
     <section class="section sala" id="sala">
       <div class="wrap">
         <div class="section__head">
-          <p class="eyebrow">La sala</p>
           <h2 class="h2">VLT, slot <em>e momenti di relax</em></h2>
         </div>
         <div class="cards">
@@ -108,7 +105,6 @@ $fan = '<svg class="fan" viewBox="0 0 180 70" aria-hidden="true"><g fill="none" 
     <section class="section galleria" id="galleria">
       <div class="wrap">
         <div class="section__head">
-          <p class="eyebrow">Foto</p>
           <h2 class="h2">Benvenuti <em>a palazzo</em></h2>
         </div>
         <div class="mosaic">
@@ -124,7 +120,6 @@ $fan = '<svg class="fan" viewBox="0 0 180 70" aria-hidden="true"><g fill="none" 
     <section class="section dove" id="dove">
       <div class="wrap dove__grid">
         <div>
-          <p class="eyebrow eyebrow--gold">Dove siamo</p>
           <h2 class="h2">Vi aspettiamo<br><em>a Calcinaia.</em></h2>
           <dl class="info">
             <div><dt>Indirizzo</dt><dd><?= e(GP['via']) ?><br><?= e(GP['centro']) ?><br><?= e(GP['cap'] . ' ' . GP['citta'] . ' (' . GP['prov'] . ')') ?></dd></div>

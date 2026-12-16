@@ -88,8 +88,8 @@ $S = gp_impostazioni();
   <meta name="robots" content="noindex, nofollow">
   <title>Pannello · Games Palace</title>
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/brand.css?v=3">
-  <link rel="stylesheet" href="admin.css?v=3">
+  <link rel="stylesheet" href="/assets/brand.css?v=4">
+  <link rel="stylesheet" href="admin.css?v=4">
 </head>
 <body>
 <header class="top">

@@ -18,21 +18,6 @@
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
-  // Comparsa morbida delle sezioni
-  var items = document.querySelectorAll(".section__head, .gestione__grid > *, .card, .mosaic figure, .dove__grid > *");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
-      });
-    }, { threshold: 0.12 });
-    items.forEach(function (el, i) {
-      el.classList.add("reveal");
-      if (el.matches(".card, .mosaic figure")) el.style.transitionDelay = (i % 4) * 90 + "ms";
-      io.observe(el);
-    });
-  }
-
   // Natale: filo di luci e neve leggera nell'intestazione (disattivati se "riduci movimento" è attivo)
   if (document.documentElement.classList.contains("natale")) {
     var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;

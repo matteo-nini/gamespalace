@@ -6,7 +6,6 @@ gp_header(false);
 ?>
   <main class="doc">
     <div class="wrap" style="text-align:center">
-      <p class="eyebrow">Errore 404</p>
       <h1>Pagina non trovata</h1>
       <p>La pagina che cercate non esiste o è stata spostata.</p>
       <p><a class="btn btn--primary" href="/">Torna alla pagina iniziale</a></p>

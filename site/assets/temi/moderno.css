@@ -3,16 +3,14 @@
   --accent:#b3122e;--accent-hover:#8a0c24;--em:#b3122e;--gold-ink:#777;--line:#e4e1dc;--nav-solid:rgba(255,255,255,.97)}
 .btn{font-weight:700}
 .btn--ghost{color:#141414}
-.eyebrow{color:#b3122e;font-weight:700}
 .nav{border-bottom:2px solid #141414}
 .nav__links a{font-weight:600;letter-spacing:.14em}
 
 .hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100svh - 84px);background:#fff}
 .hero__media{order:2;min-height:520px}
 .hero__content{order:1;display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,6vw,80px) clamp(24px,5vw,80px) clamp(40px,6vw,80px) max(16px,calc((100vw - 1160px)/2))}
-.badge{align-self:flex-start;font-weight:700}
-.badge__dot{background:#fff}
-.hero__eyebrow{margin:0 0 14px;color:#777;letter-spacing:.24em}
+.badge{display:none}
+.hero__eyebrow{margin:16px 0 0;color:#5c5c5c;letter-spacing:.2em}
 .hero__title{margin-top:0;font-size:clamp(3rem,7vw,6.4rem);line-height:.95;letter-spacing:-.01em}
 .hero__title em{display:block}
 .hero__lead{font:500 1.05rem/1.6 var(--gp-sans);font-style:normal;color:#555}
@@ -26,8 +24,10 @@
 @media (max-width:900px){
   .hero{grid-template-columns:1fr;min-height:0}
   .hero__media{order:0;min-height:0;aspect-ratio:16/10}
-  .hero__content{padding:34px 16px 56px}
-  .hero__hours{position:static;align-self:flex-start;margin:28px 0 0}
+  .hero__content{padding:30px 16px 56px}
+  .hero__title{font-size:clamp(2.6rem,11vw,3.4rem)}
+  .hero__hours{display:none}
+  .hero__info{margin-top:26px}
   .gestione__photo{margin-right:18px}
   .dove__photo{margin-left:18px;margin-top:18px}
 }
@@ -36,8 +36,7 @@
 .ticker span{font:700 1rem/1 var(--gp-sans);letter-spacing:.24em}
 .h2{letter-spacing:-.01em}
 .gestione__photo::before{content:"";position:absolute;right:-18px;bottom:-18px;width:55%;height:55%;background:#b3122e;z-index:-1}
-.card{border:1px solid var(--line)}
-.card__body{border-top:4px solid #b3122e}
+.card{border:1px solid var(--line);border-top:4px solid #b3122e}
 .card h3{font:700 1.2rem/1.2 var(--gp-sans);text-transform:uppercase;letter-spacing:.06em}
 .dove{border-top:4px solid #c9a24a}
 .dove__photo::before{content:"";position:absolute;left:-18px;top:-18px;width:40%;height:40%;background:#b3122e}
