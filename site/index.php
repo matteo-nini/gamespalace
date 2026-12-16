@@ -34,6 +34,7 @@ $orario_testo = preg_replace('/\s*[–-]\s*/u', ' alle ', $S['orario']);
           <svg class="riga__icona" aria-hidden="true"><use href="#i-strada"/></svg>
           <span class="riga__et"><?= e(GP['via']) ?> · <?= e(GP['centro']) ?></span>
           <strong class="riga__val">Indicazioni</strong>
+          <svg class="riga__freccia" aria-hidden="true"><use href="#i-freccia"/></svg>
         </a>
       </div>
     </section>

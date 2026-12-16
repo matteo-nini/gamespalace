@@ -1,0 +1,1188 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T22:07:15+00:00",
+  "title": "Design System: Games Palace",
+  "extensions": {
+    "colorMeta": {
+      "boiserie-intonaco": {
+        "role": "neutral",
+        "world": "Boiserie (avorio)",
+        "displayName": "Intonaco",
+        "canonical": "#f3f2ee",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#43423f",
+          "#62615e",
+          "#83827f",
+          "#a6a5a2",
+          "#cac9c7",
+          "#efeeec"
+        ]
+      },
+      "boiserie-intonaco-ombra": {
+        "role": "neutral",
+        "world": "Boiserie (avorio)",
+        "displayName": "Intonaco ombra",
+        "canonical": "#e7e5df",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262522",
+          "#43423e",
+          "#63615c",
+          "#84827d",
+          "#a6a5a0",
+          "#cac9c5",
+          "#efeeeb"
+        ]
+      },
+      "boiserie-soffitto": {
+        "role": "neutral",
+        "world": "Boiserie (avorio)",
+        "displayName": "Soffitto",
+        "canonical": "#e2e1dc",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262523",
+          "#43423f",
+          "#62615d",
+          "#83827e",
+          "#a6a5a1",
+          "#cac9c6",
+          "#efeeec"
+        ]
+      },
+      "boiserie-superficie": {
+        "role": "neutral",
+        "world": "Boiserie (avorio)",
+        "displayName": "Superficie",
+        "canonical": "#fbfaf7",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#62615f",
+          "#838280",
+          "#a6a5a3",
+          "#cac9c7",
+          "#efeeed"
+        ]
+      },
+      "boiserie-inchiostro": {
+        "role": "neutral",
+        "world": "Boiserie (avorio)",
+        "displayName": "Inchiostro",
+        "canonical": "#24201c",
+        "tonalRamp": [
+          "#0d0b09",
+          "#272522",
+          "#45413e",
+          "#65605c",
+          "#86817d",
+          "#a8a4a0",
+          "#ccc8c5",
+          "#f1eeeb"
+        ]
+      },
+      "boiserie-muted": {
+        "role": "neutral",
+        "world": "Boiserie (avorio)",
+        "displayName": "Muted",
+        "canonical": "#57514a",
+        "tonalRamp": [
+          "#0d0b08",
+          "#282420",
+          "#46413c",
+          "#666059",
+          "#87817a",
+          "#a9a49e",
+          "#cdc8c3",
+          "#f1eeea"
+        ]
+      },
+      "boiserie-argento": {
+        "role": "neutral",
+        "world": "Boiserie (avorio)",
+        "displayName": "Argento",
+        "canonical": "#8f8b88",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#272523",
+          "#44413f",
+          "#64605e",
+          "#85817f",
+          "#a7a4a2",
+          "#cbc8c6",
+          "#f0eeec"
+        ]
+      },
+      "boiserie-linea": {
+        "role": "neutral",
+        "world": "Boiserie (avorio)",
+        "displayName": "Linea",
+        "canonical": "#d8d4cb",
+        "tonalRamp": [
+          "#0c0b08",
+          "#272521",
+          "#44423c",
+          "#64615a",
+          "#85827a",
+          "#a8a59e",
+          "#cbc9c3",
+          "#f0eeea"
+        ]
+      },
+      "boiserie-tappeto": {
+        "role": "primary",
+        "world": "Boiserie (avorio)",
+        "displayName": "Tappeto",
+        "canonical": "#a3112a",
+        "tonalRamp": [
+          "#250000",
+          "#4e000b",
+          "#7b1220",
+          "#aa2b37",
+          "#d25157",
+          "#ef7f80",
+          "#ffacaa",
+          "#ffd8d6"
+        ]
+      },
+      "boiserie-tappeto-scuro": {
+        "role": "neutral",
+        "world": "Boiserie (avorio)",
+        "displayName": "Tappeto scuro",
+        "canonical": "#7d0a1f",
+        "tonalRamp": [
+          "#210001",
+          "#480911",
+          "#722128",
+          "#9f3a40",
+          "#c65d60",
+          "#e38787",
+          "#ffb1b0",
+          "#ffdcdb"
+        ]
+      },
+      "boiserie-luce": {
+        "role": "secondary",
+        "world": "Boiserie (avorio)",
+        "displayName": "Luce",
+        "canonical": "#fffdf6",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262522",
+          "#43423e",
+          "#63615c",
+          "#84827d",
+          "#a6a5a0",
+          "#cac9c5",
+          "#efeeeb"
+        ]
+      },
+      "boiserie-neve": {
+        "role": "neutral",
+        "world": "Boiserie (avorio)",
+        "displayName": "Neve",
+        "canonical": "#b9c3cf",
+        "tonalRamp": [
+          "#080b0f",
+          "#21262b",
+          "#3c434a",
+          "#5a626c",
+          "#7b838e",
+          "#9ea6af",
+          "#c3cad2",
+          "#eaeff5"
+        ]
+      },
+      "bacheca-feltro": {
+        "role": "neutral",
+        "world": "Bacheca del bar (notte)",
+        "displayName": "Feltro",
+        "canonical": "#161616",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "bacheca-feltro-scuro": {
+        "role": "neutral",
+        "world": "Bacheca del bar (notte)",
+        "displayName": "Feltro scuro",
+        "canonical": "#0e0e0e",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "bacheca-superficie": {
+        "role": "neutral",
+        "world": "Bacheca del bar (notte)",
+        "displayName": "Superficie",
+        "canonical": "#1d1d1d",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "bacheca-plastica": {
+        "role": "primary",
+        "world": "Bacheca del bar (notte)",
+        "displayName": "Plastica",
+        "canonical": "#f1eee6",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262521",
+          "#44423d",
+          "#63615b",
+          "#85827b",
+          "#a7a59f",
+          "#cbc9c4",
+          "#f0eeea"
+        ]
+      },
+      "bacheca-muted": {
+        "role": "neutral",
+        "world": "Bacheca del bar (notte)",
+        "displayName": "Muted",
+        "canonical": "#c4beb2",
+        "tonalRamp": [
+          "#0d0b07",
+          "#28251f",
+          "#45423a",
+          "#666157",
+          "#878277",
+          "#a9a49b",
+          "#ccc9c1",
+          "#f1eee8"
+        ]
+      },
+      "bacheca-linea": {
+        "role": "neutral",
+        "world": "Bacheca del bar (notte)",
+        "displayName": "Linea",
+        "canonical": "#3a3a3a",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "bacheca-rosso": {
+        "role": "secondary",
+        "world": "Bacheca del bar (notte)",
+        "displayName": "Rosso",
+        "canonical": "#ff5c6c",
+        "tonalRamp": [
+          "#280000",
+          "#52000b",
+          "#800020",
+          "#b11937",
+          "#da4657",
+          "#f6787f",
+          "#ffa7aa",
+          "#ffd5d6"
+        ]
+      },
+      "bacheca-rosso-pieno": {
+        "role": "neutral",
+        "world": "Bacheca del bar (notte)",
+        "displayName": "Rosso pieno",
+        "canonical": "#c8102e",
+        "tonalRamp": [
+          "#290000",
+          "#540002",
+          "#830014",
+          "#b50e29",
+          "#de424a",
+          "#fa7675",
+          "#ffa5a2",
+          "#ffd4cf"
+        ]
+      },
+      "bacheca-spessore-tassello": {
+        "role": "neutral",
+        "world": "Bacheca del bar (notte)",
+        "displayName": "Spessore tassello",
+        "canonical": "#9a958b",
+        "tonalRamp": [
+          "#0d0b08",
+          "#272520",
+          "#45423b",
+          "#656158",
+          "#868279",
+          "#a9a59d",
+          "#ccc9c2",
+          "#f1eee9"
+        ]
+      },
+      "bacheca-etichetta-tassello": {
+        "role": "neutral",
+        "world": "Bacheca del bar (notte)",
+        "displayName": "Etichetta tassello",
+        "canonical": "#4a463f",
+        "tonalRamp": [
+          "#0c0b08",
+          "#272521",
+          "#45423c",
+          "#65615a",
+          "#86827b",
+          "#a8a49e",
+          "#ccc9c3",
+          "#f0eeea"
+        ]
+      },
+      "cartelli-cemento": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Cemento",
+        "canonical": "#e6e6e3",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "cartelli-cemento-ombra": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Cemento ombra",
+        "canonical": "#dcdcd8",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#424240",
+          "#61615e",
+          "#82827f",
+          "#a5a5a2",
+          "#c9c9c7",
+          "#eeeeec"
+        ]
+      },
+      "cartelli-cartello": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Cartello",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "cartelli-nero": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Nero",
+        "canonical": "#141414",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "cartelli-muted": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Muted",
+        "canonical": "#45474a",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404244",
+          "#5f6164",
+          "#808285",
+          "#a3a5a8",
+          "#c8c9cb",
+          "#edeef0"
+        ]
+      },
+      "cartelli-linea": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Linea",
+        "canonical": "#cfcfca",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#42423f",
+          "#61615d",
+          "#83837e",
+          "#a5a5a1",
+          "#c9c9c6",
+          "#efefec"
+        ]
+      },
+      "cartelli-rosso": {
+        "role": "primary",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Rosso",
+        "canonical": "#c8102e",
+        "tonalRamp": [
+          "#290000",
+          "#540002",
+          "#830014",
+          "#b50e29",
+          "#de424a",
+          "#fa7675",
+          "#ffa5a2",
+          "#ffd4cf"
+        ]
+      },
+      "cartelli-rosso-scuro": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Rosso scuro",
+        "canonical": "#9b0c23",
+        "tonalRamp": [
+          "#250000",
+          "#4d000a",
+          "#79151f",
+          "#a92e36",
+          "#d05356",
+          "#ed817f",
+          "#ffada9",
+          "#ffd9d5"
+        ]
+      },
+      "cartelli-blu": {
+        "role": "secondary",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Blu",
+        "canonical": "#1d4f91",
+        "tonalRamp": [
+          "#000923",
+          "#082449",
+          "#1d4273",
+          "#3461a0",
+          "#5484c5",
+          "#7ea7e0",
+          "#a9ccfc",
+          "#d5f1ff"
+        ]
+      },
+      "cartelli-blu-testo": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Blu testo",
+        "canonical": "#e2e9f3",
+        "tonalRamp": [
+          "#090b0e",
+          "#22252a",
+          "#3e4249",
+          "#5c626a",
+          "#7d838b",
+          "#a0a5ad",
+          "#c5c9d0",
+          "#ebeff4"
+        ]
+      },
+      "cartelli-asfalto": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Asfalto",
+        "canonical": "#2c2e31",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404245",
+          "#5f6164",
+          "#808286",
+          "#a3a5a8",
+          "#c7c9cc",
+          "#edeef0"
+        ]
+      },
+      "cartelli-mezzeria": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Mezzeria",
+        "canonical": "#f1f1ee",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "cartelli-neve": {
+        "role": "neutral",
+        "world": "Cartelli stradali (moderno)",
+        "displayName": "Neve",
+        "canonical": "#9fb3c8",
+        "tonalRamp": [
+          "#060c13",
+          "#1c2630",
+          "#364351",
+          "#526375",
+          "#738497",
+          "#98a7b7",
+          "#becbd8",
+          "#e5f0fb"
+        ]
+      },
+      "sera-notte": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Notte",
+        "canonical": "#17132f",
+        "tonalRamp": [
+          "#0a0916",
+          "#242235",
+          "#403f57",
+          "#5f5d7d",
+          "#807e9f",
+          "#a3a1bf",
+          "#c7c6df",
+          "#edecff"
+        ]
+      },
+      "sera-notte-profonda": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Notte profonda",
+        "canonical": "#120f26",
+        "tonalRamp": [
+          "#0a0a14",
+          "#242333",
+          "#403f54",
+          "#5f5e79",
+          "#807f9b",
+          "#a3a2bb",
+          "#c7c7dc",
+          "#ededfd"
+        ]
+      },
+      "sera-parete": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Parete",
+        "canonical": "#231d4d",
+        "tonalRamp": [
+          "#0a081c",
+          "#22213e",
+          "#3e3d64",
+          "#5c5b8c",
+          "#7d7cb0",
+          "#a0a0ce",
+          "#c5c5ec",
+          "#ebebff"
+        ]
+      },
+      "sera-parete-chiara": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Parete chiara",
+        "canonical": "#2e2763",
+        "tonalRamp": [
+          "#0a071f",
+          "#221f43",
+          "#3d3b6b",
+          "#5b5995",
+          "#7c7ab9",
+          "#9f9fd6",
+          "#c3c4f3",
+          "#eaebff"
+        ]
+      },
+      "sera-viola": {
+        "role": "secondary",
+        "world": "Sala di sera (sera)",
+        "displayName": "Viola",
+        "canonical": "#6a55e0",
+        "tonalRamp": [
+          "#0c0032",
+          "#23105f",
+          "#3e2b90",
+          "#5b47c5",
+          "#7a6bec",
+          "#9b94ff",
+          "#c0bdff",
+          "#e6e6ff"
+        ]
+      },
+      "sera-blu": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Blu",
+        "canonical": "#3d6bff",
+        "tonalRamp": [
+          "#020039",
+          "#071569",
+          "#17329e",
+          "#2a50d5",
+          "#4775fd",
+          "#719eff",
+          "#9ec6ff",
+          "#ccedff"
+        ]
+      },
+      "sera-luce": {
+        "role": "primary",
+        "world": "Sala di sera (sera)",
+        "displayName": "Luce",
+        "canonical": "#fff6e6",
+        "tonalRamp": [
+          "#0e0b06",
+          "#29241d",
+          "#474137",
+          "#676054",
+          "#898174",
+          "#aba499",
+          "#cec8bf",
+          "#f2eee6"
+        ]
+      },
+      "sera-lavanda": {
+        "role": "secondary",
+        "world": "Sala di sera (sera)",
+        "displayName": "Lavanda",
+        "canonical": "#d9d4ff",
+        "tonalRamp": [
+          "#0b0916",
+          "#252236",
+          "#423e59",
+          "#615c7e",
+          "#827da1",
+          "#a4a1c1",
+          "#c8c5e0",
+          "#eeecff"
+        ]
+      },
+      "sera-testo": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Testo",
+        "canonical": "#f3f1ff",
+        "tonalRamp": [
+          "#0b0a0f",
+          "#25242a",
+          "#424149",
+          "#61606b",
+          "#82818c",
+          "#a5a3ae",
+          "#c9c8d0",
+          "#eeedf4"
+        ]
+      },
+      "sera-muted": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Muted",
+        "canonical": "#c8c2ec",
+        "tonalRamp": [
+          "#0b0916",
+          "#252236",
+          "#423e59",
+          "#615c7e",
+          "#827da1",
+          "#a5a0c0",
+          "#c9c5e0",
+          "#eeecff"
+        ]
+      },
+      "sera-linea": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Linea",
+        "canonical": "rgba(217,212,255,.18)",
+        "tonalRamp": [
+          "#0b0916",
+          "#252236",
+          "#423e59",
+          "#615c7e",
+          "#827da1",
+          "#a4a1c1",
+          "#c8c5e0",
+          "#eeecff"
+        ]
+      },
+      "sera-su-luce": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Su luce",
+        "canonical": "#1b1638",
+        "tonalRamp": [
+          "#0a0918",
+          "#242238",
+          "#403e5b",
+          "#5f5c81",
+          "#7f7da4",
+          "#a2a1c3",
+          "#c7c6e3",
+          "#ececff"
+        ]
+      },
+      "sera-etichetta-medaglione": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Etichetta medaglione",
+        "canonical": "#4a4270",
+        "tonalRamp": [
+          "#0b081a",
+          "#25213b",
+          "#423c5f",
+          "#615a87",
+          "#827baa",
+          "#a49fc8",
+          "#c8c4e7",
+          "#eeebff"
+        ]
+      },
+      "sera-aperto": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Aperto",
+        "canonical": "#1a7f4e",
+        "tonalRamp": [
+          "#001202",
+          "#002f15",
+          "#00502d",
+          "#187346",
+          "#429667",
+          "#73b78d",
+          "#a1d8b5",
+          "#d0fbdf"
+        ]
+      },
+      "sera-aperto-punto": {
+        "role": "neutral",
+        "world": "Sala di sera (sera)",
+        "displayName": "Aperto punto",
+        "canonical": "#1fa463",
+        "tonalRamp": [
+          "#001300",
+          "#00310f",
+          "#005325",
+          "#00773e",
+          "#249a5e",
+          "#64ba86",
+          "#97dcaf",
+          "#c9feda"
+        ]
+      },
+      "bollino-18": {
+        "role": "primary",
+        "world": "Struttura comune",
+        "displayName": "18",
+        "canonical": "#c8102e",
+        "tonalRamp": [
+          "#290000",
+          "#540002",
+          "#830014",
+          "#b50e29",
+          "#de424a",
+          "#fa7675",
+          "#ffa5a2",
+          "#ffd4cf"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "boiserie-display": {
+        "displayName": "boiserie-display",
+        "world": "Boiserie (avorio)",
+        "purpose": "Titoli di sezione (.h2)."
+      },
+      "boiserie-insegna": {
+        "displayName": "boiserie-insegna",
+        "world": "Boiserie (avorio)",
+        "purpose": "H1 della tabella (.tabella__titolo)."
+      },
+      "boiserie-orario": {
+        "displayName": "boiserie-orario",
+        "world": "Boiserie (avorio)",
+        "purpose": "Orario nella tabella, il testo più grande della pagina."
+      },
+      "boiserie-targa": {
+        "displayName": "boiserie-targa",
+        "world": "Boiserie (avorio)",
+        "purpose": "Valori di telefono e indicazioni sulle targhe."
+      },
+      "boiserie-body": {
+        "displayName": "boiserie-body",
+        "world": "Boiserie (avorio)",
+        "purpose": "Testo corrente."
+      },
+      "boiserie-label": {
+        "displayName": "boiserie-label",
+        "world": "Boiserie (avorio)",
+        "purpose": "Etichette (dt, .riga__et)."
+      },
+      "bacheca-display": {
+        "displayName": "bacheca-display",
+        "world": "Bacheca del bar (notte)",
+        "purpose": "Titoli di sezione (.h2)."
+      },
+      "bacheca-insegna": {
+        "displayName": "bacheca-insegna",
+        "world": "Bacheca del bar (notte)",
+        "purpose": "H1 della tabella (.tabella__titolo)."
+      },
+      "bacheca-orario": {
+        "displayName": "bacheca-orario",
+        "world": "Bacheca del bar (notte)",
+        "purpose": "Orario nella tabella, il testo più grande della pagina."
+      },
+      "bacheca-body": {
+        "displayName": "bacheca-body",
+        "world": "Bacheca del bar (notte)",
+        "purpose": "Testo corrente."
+      },
+      "bacheca-label": {
+        "displayName": "bacheca-label",
+        "world": "Bacheca del bar (notte)",
+        "purpose": "Etichette (dt, .riga__et)."
+      },
+      "cartelli-display": {
+        "displayName": "cartelli-display",
+        "world": "Cartelli stradali (moderno)",
+        "purpose": "Titoli di sezione (.h2)."
+      },
+      "cartelli-orario": {
+        "displayName": "cartelli-orario",
+        "world": "Cartelli stradali (moderno)",
+        "purpose": "Orario nella tabella, il testo più grande della pagina."
+      },
+      "cartelli-button": {
+        "displayName": "cartelli-button",
+        "world": "Cartelli stradali (moderno)",
+        "purpose": "Testo dei pulsanti."
+      },
+      "cartelli-body": {
+        "displayName": "cartelli-body",
+        "world": "Cartelli stradali (moderno)",
+        "purpose": "Testo corrente."
+      },
+      "cartelli-label": {
+        "displayName": "cartelli-label",
+        "world": "Cartelli stradali (moderno)",
+        "purpose": "Etichette (dt, .riga__et)."
+      },
+      "sera-display": {
+        "displayName": "sera-display",
+        "world": "Sala di sera (sera)",
+        "purpose": "Titoli di sezione (.h2)."
+      },
+      "sera-orario": {
+        "displayName": "sera-orario",
+        "world": "Sala di sera (sera)",
+        "purpose": "Orario nella tabella, il testo più grande della pagina."
+      },
+      "sera-title": {
+        "displayName": "sera-title",
+        "world": "Sala di sera (sera)",
+        "purpose": "Titoli delle schede servizi."
+      },
+      "sera-body": {
+        "displayName": "sera-body",
+        "world": "Sala di sera (sera)",
+        "purpose": "Testo corrente."
+      }
+    },
+    "shadows": [
+      {
+        "name": "boiserie-rilievo",
+        "value": "inset 1px 1px 0 #fff,inset -1px -1px 0 rgba(60,48,36,.14),1px 1px 0 rgba(255,255,255,.9),-1px -1px 0 rgba(60,48,36,.1),0 2px 6px rgba(60,48,36,.06)",
+        "purpose": "Cornice di boiserie in rilievo, luce dall'alto a sinistra (--rilievo in avorio.css)."
+      },
+      {
+        "name": "boiserie-medaglione",
+        "value": "0 0 0 10px #f3f2ee,0 0 0 11px rgba(60,48,36,.12),0 0 0 12px #fff,0 0 60px 18px rgba(255,236,190,.55),inset 0 0 30px rgba(222,200,150,.45)",
+        "purpose": "Retroilluminazione del medaglione con l'orario."
+      },
+      {
+        "name": "boiserie-targa",
+        "value": "inset 0 0 0 4px #fff,inset 0 0 0 5px #8f8b88,0 3px 0 rgba(0,0,0,.25)",
+        "purpose": "Targa bianca a filetto argento sulla passatoia."
+      },
+      {
+        "name": "bacheca-tassello",
+        "value": "0 2px 0 #9a958b,0 8px 14px -6px rgba(0,0,0,.7)",
+        "purpose": "Spessore del tassello di plastica."
+      },
+      {
+        "name": "bacheca-cornice",
+        "value": "0 14px 30px -8px rgba(0,0,0,.75),inset 0 0 0 1px rgba(0,0,0,.8),inset 0 6px 14px rgba(0,0,0,.6)",
+        "purpose": "Bacheca appesa in cornice d'alluminio (con border-image a gradiente)."
+      },
+      {
+        "name": "cartelli-filetto",
+        "value": "inset 0 0 0 5px #fff,inset 0 0 0 8px #141414",
+        "purpose": "Filetto nero del cartello (--filetto); varianti blu (--filetto-b) e rossa (--filetto-r)."
+      },
+      {
+        "name": "cartelli-ombra",
+        "value": "0 2px 0 rgba(0,0,0,.08),0 12px 22px -14px rgba(0,0,0,.45)",
+        "purpose": "Cartello staccato dal cemento (--ombra)."
+      },
+      {
+        "name": "sera-modanatura",
+        "value": "inset 0 0 0 1px rgba(217,212,255,.22),inset 0 0 0 10px transparent,inset 0 0 0 11px rgba(217,212,255,.12)",
+        "purpose": "Doppia cornice dei pannelli nella luce viola (--modanatura)."
+      },
+      {
+        "name": "sera-alone-luce",
+        "value": "0 0 0 6px rgba(255,246,230,.12),0 10px 30px -10px rgba(255,230,180,.55)",
+        "purpose": "Alone del pulsante primario di luce."
+      }
+    ],
+    "motion": [
+      {
+        "name": "colore-pulsanti",
+        "value": "background-color .2s, color .2s, border-color .2s",
+        "purpose": "Transizione dei pulsanti (.btn)."
+      },
+      {
+        "name": "twinkle",
+        "value": "2s ease-in-out infinite",
+        "purpose": "Lampadine del filo di Natale; disattivate con prefers-reduced-motion."
+      },
+      {
+        "name": "scroll-smooth",
+        "value": "scroll-behavior: smooth",
+        "purpose": "Solo con prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "percorso-sera",
+        "value": "scroll-snap-type: x mandatory",
+        "purpose": "Percorso orizzontale di servizi e foto in Sala di sera sotto 1100px."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mini",
+        "value": "340px"
+      },
+      {
+        "name": "telefono",
+        "value": "520px"
+      },
+      {
+        "name": "servizi-1col",
+        "value": "560px"
+      },
+      {
+        "name": "mosaico-2col",
+        "value": "700px"
+      },
+      {
+        "name": "footer-1col",
+        "value": "760px"
+      },
+      {
+        "name": "griglie-1col",
+        "value": "860px"
+      },
+      {
+        "name": "apertura-desktop",
+        "value": "900px"
+      },
+      {
+        "name": "nav-link",
+        "value": "980px"
+      },
+      {
+        "name": "sera-griglia",
+        "value": "1100px"
+      }
+    ],
+    "worlds": [
+      {
+        "key": "avorio",
+        "name": "Boiserie",
+        "file": "site/assets/temi/avorio.css",
+        "themeColor": "#f3f2ee",
+        "preloadFont": "marcellus-latin-400-normal"
+      },
+      {
+        "key": "notte",
+        "name": "Bacheca del bar",
+        "file": "site/assets/temi/notte.css",
+        "themeColor": "#151515",
+        "preloadFont": "archivo-narrow-latin-600-normal"
+      },
+      {
+        "key": "moderno",
+        "name": "Cartelli stradali",
+        "file": "site/assets/temi/moderno.css",
+        "themeColor": "#e6e6e3",
+        "preloadFont": "barlow-condensed-latin-700-normal"
+      },
+      {
+        "key": "sera",
+        "name": "Sala di sera",
+        "file": "site/assets/temi/sera.css",
+        "themeColor": "#17132f",
+        "preloadFont": "jost-latin-300-normal"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Boiserie: pulsante primario",
+      "kind": "button",
+      "refersTo": "boiserie-btn-primary",
+      "description": "Pulsante sul tappeto rosso a trama, spigoli di 2px.",
+      "html": "<a class=\"ds-bo-btn\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" aria-hidden=\"true\"><path d=\"M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"10\" r=\"2.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg> Apri in Google Maps</a>",
+      "css": ".ds-bo-btn{display:inline-flex;align-items:center;gap:.6em;min-height:52px;padding:.85em 1.6em;font:600 1rem/1.2 Mulish,system-ui,sans-serif;color:#fff;text-decoration:none;border:2px solid #a3112a;border-radius:2px;background:#a3112a repeating-linear-gradient(45deg,rgba(0,0,0,.07) 0 2px,transparent 2px 4px);transition:background-color .2s}.ds-bo-btn:hover{background-color:#7d0a1f;border-color:#7d0a1f}.ds-bo-btn:focus-visible{outline:3px solid #a3112a;outline-offset:3px}.ds-bo-btn:active{background-color:#7d0a1f}"
+    },
+    {
+      "name": "Boiserie: medaglione dell'orario",
+      "kind": "custom",
+      "refersTo": "boiserie-medaglione",
+      "description": "Medaglione retroilluminato con insegna, orario e stato.",
+      "html": "<div class=\"ds-bo-med\"><p class=\"ds-bo-ins\">Sala VLT &amp; Slot <span>a Calcinaia</span></p><p class=\"ds-bo-et\">Aperti tutti i giorni</p><strong class=\"ds-bo-ora\">10:00 – 03:00</strong><p class=\"ds-bo-stato\">Aperto ora · chiude alle 03:00</p></div>",
+      "css": ".ds-bo-med{display:grid;place-content:center;justify-items:center;text-align:center;width:320px;aspect-ratio:1;border-radius:50%;padding:26px;color:#24201c;background:radial-gradient(circle at 50% 45%,#fff 0 46%,#fffdf6 62%,#f1ece0 100%);box-shadow:0 0 0 10px #f3f2ee,0 0 0 11px rgba(60,48,36,.12),0 0 0 12px #fff,0 0 60px 18px rgba(255,236,190,.55),inset 0 0 30px rgba(222,200,150,.45)}.ds-bo-ins{margin:0;font:400 1.05rem/1.35 Marcellus,Georgia,serif;letter-spacing:.16em;text-transform:uppercase;color:#57514a}.ds-bo-ins span{display:block;color:#a3112a}.ds-bo-et{margin:14px 0 0;font:600 .95rem Mulish,sans-serif;color:#57514a}.ds-bo-ora{font:300 3rem/1.05 Mulish,sans-serif;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}.ds-bo-stato{margin:8px 0 0;font:600 1rem Mulish,sans-serif;color:#a3112a}"
+    },
+    {
+      "name": "Boiserie: targa sulla passatoia",
+      "kind": "button",
+      "refersTo": "boiserie-targa",
+      "description": "Riga telefono o indicazioni come targa bianca sulla passatoia rossa.",
+      "html": "<div class=\"ds-bo-pass\"><a class=\"ds-bo-targa\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" aria-hidden=\"true\"><path d=\"M6.6 3.5h2.8l1.4 4.3-2 1.4a12 12 0 0 0 6 6l1.4-2 4.3 1.4v2.8a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg><span>Chiamate</span><strong>0587 291514</strong></a></div>",
+      "css": ".ds-bo-pass{padding:28px;background:#a3112a repeating-linear-gradient(45deg,rgba(0,0,0,.07) 0 2px,transparent 2px 4px);box-shadow:inset 0 0 0 6px #7d0a1f,inset 0 0 0 8px rgba(255,255,255,.25)}.ds-bo-targa{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center;padding:16px 18px;background:#fff;color:#24201c;text-decoration:none;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 5px #8f8b88,0 3px 0 rgba(0,0,0,.25)}.ds-bo-targa svg{grid-row:span 2;color:#a3112a}.ds-bo-targa span{font:400 .95rem Mulish,sans-serif;color:#57514a}.ds-bo-targa strong{font:300 1.55rem/1.15 Mulish,sans-serif;font-variant-numeric:lining-nums tabular-nums}.ds-bo-targa:hover{background:#fffdf6}.ds-bo-targa:hover strong{color:#a3112a}.ds-bo-targa:focus-visible{outline:3px solid #fff;outline-offset:3px}.ds-bo-targa:active{background:#fffdf6}"
+    },
+    {
+      "name": "Bacheca: listino con tassello",
+      "kind": "card",
+      "refersTo": "bacheca-tassello",
+      "description": "Feltro a scanalature in cornice d'alluminio, orario in lettere bianche, stato rosso, tassello del telefono.",
+      "html": "<div class=\"ds-ba\"><p class=\"ds-ba-et\">Aperti tutti i giorni</p><strong class=\"ds-ba-ora\">10:00 – 03:00</strong><p class=\"ds-ba-stato\">Aperto ora · chiude alle 03:00</p><a class=\"ds-ba-tass\" href=\"#\"><span>Chiamate</span><strong>0587 291514</strong></a></div>",
+      "css": ".ds-ba{padding:22px 18px 20px;color:#f1eee6;background:repeating-linear-gradient(180deg,transparent 0 9px,rgba(0,0,0,.6) 9px 10px,rgba(255,255,255,.045) 10px 11px,transparent 11px 12px),#161616;border:10px solid transparent;border-image:linear-gradient(135deg,#e9ebec 0%,#9aa0a6 22%,#f4f5f6 46%,#858b91 70%,#d4d7da 100%) 1;box-shadow:0 14px 30px -8px rgba(0,0,0,.75),inset 0 6px 14px rgba(0,0,0,.6)}.ds-ba-et,.ds-ba-ora,.ds-ba-stato{display:block;margin:0;font-family:\"Archivo Narrow\",\"Arial Narrow\",sans-serif;text-transform:uppercase;letter-spacing:.07em;text-shadow:0 1px 0 rgba(0,0,0,.7),0 2px 3px rgba(0,0,0,.45)}.ds-ba-et{font-weight:600;color:#c4beb2;border-top:2px dotted rgba(241,238,230,.35);padding-top:14px}.ds-ba-ora{font-weight:700;font-size:3.4rem;line-height:1;white-space:nowrap}.ds-ba-stato{margin-top:10px;font-weight:700;font-size:1.15rem;color:#ff5c6c}.ds-ba-tass{display:block;margin-top:12px;padding:12px 16px;background:#f1eee6;color:#111;border-radius:3px;text-decoration:none;box-shadow:0 2px 0 #9a958b,0 8px 14px -6px rgba(0,0,0,.7);font-family:\"Archivo Narrow\",sans-serif;text-transform:uppercase}.ds-ba-tass span{display:block;font-weight:600;font-size:.9rem;color:#4a463f;letter-spacing:.05em}.ds-ba-tass strong{font-size:1.6rem}.ds-ba-tass:hover{background:#fff}.ds-ba-tass:focus-visible{outline:3px solid #ff5c6c;outline-offset:3px}.ds-ba-tass:active{background:#fff}"
+    },
+    {
+      "name": "Cartelli: freccia del marchio e cartello",
+      "kind": "custom",
+      "refersTo": "cartelli-freccia",
+      "description": "Freccia rossa con l'insegna e cartello bianco a filetto nero con pittogramma blu.",
+      "html": "<div class=\"ds-ca\"><p class=\"ds-ca-freccia\">Sala VLT &amp; Slot<span>a Calcinaia</span></p><a class=\"ds-ca-riga\" href=\"#\"><i><svg viewBox=\"0 0 24 24\" width=\"28\" height=\"28\" aria-hidden=\"true\"><path d=\"M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"10\" r=\"2.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg></i><span>Via del Tiglio 149/F</span><strong>Indicazioni</strong></a></div>",
+      "css": ".ds-ca{display:grid;gap:14px;padding:16px;background:#e6e6e3}.ds-ca-freccia{margin:0;padding:16px 56px 16px 22px;background:#c8102e;color:#fff;font:700 2.2rem/1 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;text-transform:uppercase;letter-spacing:.01em;clip-path:polygon(0 0,calc(100% - 36px) 0,100% 50%,calc(100% - 36px) 100%,0 100%)}.ds-ca-freccia span{display:block;font-size:.62em;margin-top:6px}.ds-ca-riga{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center;padding:16px 20px;background:#fff;color:#141414;text-decoration:none;border-radius:12px;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 8px #141414,0 2px 0 rgba(0,0,0,.08),0 12px 22px -14px rgba(0,0,0,.45)}.ds-ca-riga i{grid-row:span 2;display:grid;place-items:center;width:46px;height:46px;border-radius:6px;background:#1d4f91;color:#fff;box-shadow:inset 0 0 0 2px #fff,0 0 0 1px #1d4f91}.ds-ca-riga span{font:600 1rem/1.25 Barlow,sans-serif;color:#45474a}.ds-ca-riga strong{font:700 2rem/1 \"Barlow Condensed\",sans-serif}.ds-ca-riga:hover{box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 8px #c8102e,0 2px 0 rgba(0,0,0,.08),0 12px 22px -14px rgba(0,0,0,.45)}.ds-ca-riga:hover strong{color:#c8102e}.ds-ca-riga:focus-visible{outline:3px solid #1d4f91;outline-offset:3px}.ds-ca-riga:active strong{color:#9b0c23}"
+    },
+    {
+      "name": "Cartelli: pulsante primario",
+      "kind": "button",
+      "refersTo": "cartelli-btn-primary",
+      "description": "Pulsante rosso da segnaletica con filetto bianco interno.",
+      "html": "<a class=\"ds-ca-btn\" href=\"#\">Apri in Google Maps</a>",
+      "css": ".ds-ca-btn{display:inline-flex;align-items:center;min-height:52px;padding:1em 1.8em;border-radius:10px;background:#c8102e;color:#fff;text-decoration:none;font:700 1.2rem/1.2 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;letter-spacing:.03em;text-transform:uppercase;box-shadow:inset 0 0 0 5px #c8102e,inset 0 0 0 8px #fff,0 2px 0 rgba(0,0,0,.08),0 12px 22px -14px rgba(0,0,0,.45);transition:background-color .2s}.ds-ca-btn:hover{background:#9b0c23;box-shadow:inset 0 0 0 5px #9b0c23,inset 0 0 0 8px #fff}.ds-ca-btn:focus-visible{outline:3px solid #1d4f91;outline-offset:3px}.ds-ca-btn:active{background:#9b0c23}"
+    },
+    {
+      "name": "Sala di sera: tabella con medaglione",
+      "kind": "card",
+      "refersTo": "sera-tabella",
+      "description": "Pannello di parete viola con il medaglione bianco caldo dell'orario e la pillola del telefono.",
+      "html": "<div class=\"ds-se\"><p class=\"ds-se-tit\">Sala VLT &amp; Slot <span>a Calcinaia</span></p><div class=\"ds-se-med\"><p>Aperti tutti i giorni</p><strong>10:00 – 03:00</strong><em>Aperto ora · chiude alle 03:00</em></div><a class=\"ds-se-pill\" href=\"#\"><i><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" aria-hidden=\"true\"><path d=\"M6.6 3.5h2.8l1.4 4.3-2 1.4a12 12 0 0 0 6 6l1.4-2 4.3 1.4v2.8a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg></i><span>Chiamate<b>0587 291514</b></span></a></div>",
+      "css": ".ds-se{padding:26px 22px 22px;border-radius:22px;color:#f3f1ff;font-family:Jost,system-ui,sans-serif;background:linear-gradient(180deg,rgba(46,39,99,.94),rgba(35,29,77,.97));box-shadow:inset 0 0 0 1px rgba(217,212,255,.22),inset 0 0 0 11px rgba(217,212,255,.12),0 0 80px -20px rgba(106,85,224,.6)}.ds-se-tit{margin:0;font:300 2.4rem/1.08 Jost,sans-serif;letter-spacing:-.01em}.ds-se-tit span{color:#d9d4ff}.ds-se-med{margin-top:18px;padding:18px 20px;border-radius:16px;color:#1b1638;background:radial-gradient(circle at 50% 40%,#fff 0 40%,#fff6e6 75%,#f1e3c6 100%);box-shadow:0 0 50px -6px rgba(255,236,200,.55)}.ds-se-med p{margin:0;font-weight:500;color:#4a4270}.ds-se-med strong{display:block;font:300 3.2rem/1 Jost,sans-serif;letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}.ds-se-med em{font-style:normal;font-weight:500;color:#1a7f4e}.ds-se-pill{display:flex;align-items:center;gap:14px;margin-top:12px;padding:12px 16px;border-radius:999px;color:#f3f1ff;text-decoration:none;background:rgba(217,212,255,.08);box-shadow:inset 0 0 0 1px rgba(217,212,255,.18)}.ds-se-pill i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#fff6e6;color:#1b1638}.ds-se-pill span{color:#c8c2ec;font-size:.95rem}.ds-se-pill b{display:block;color:#f3f1ff;font-weight:500;font-size:1.45rem}.ds-se-pill:hover{background:rgba(217,212,255,.16)}.ds-se-pill:focus-visible{outline:3px solid #fff6e6;outline-offset:3px}.ds-se-pill:active{background:rgba(217,212,255,.16)}"
+    },
+    {
+      "name": "Sala di sera: pulsante di luce",
+      "kind": "button",
+      "refersTo": "sera-btn-primary",
+      "description": "Pillola bianco caldo con alone.",
+      "html": "<a class=\"ds-se-btn\" href=\"#\">Sì, sono maggiorenne</a>",
+      "css": ".ds-se-btn{display:inline-flex;align-items:center;min-height:52px;padding:.85em 1.6em;border-radius:999px;background:#fff6e6;color:#1b1638;text-decoration:none;font:500 1rem/1.2 Jost,sans-serif;letter-spacing:.02em;border:2px solid #fff6e6;box-shadow:0 0 0 6px rgba(255,246,230,.12),0 10px 30px -10px rgba(255,230,180,.55);transition:background-color .2s}.ds-se-btn:hover{background:#fff;border-color:#fff}.ds-se-btn:focus-visible{outline:3px solid #fff6e6;outline-offset:3px}.ds-se-btn:active{background:#fff}"
+    },
+    {
+      "name": "Bollino 18+ e avvertenza",
+      "kind": "chip",
+      "refersTo": "bollino-18",
+      "description": "Bollino obbligatorio del piè di pagina, identico in tutti i mondi.",
+      "html": "<p class=\"ds-18\"><span>18+</span> Il gioco è vietato ai minori di 18 anni. Il gioco può causare dipendenza patologica. Gioca responsabilmente.</p>",
+      "css": ".ds-18{display:flex;align-items:center;gap:14px;font:600 .95rem/1.6 system-ui,sans-serif}.ds-18 span{flex:none;display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;border:5px solid #c8102e;background:#fff;color:#111;font:800 .95rem/1 system-ui,sans-serif}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Il cartello della sala",
+    "overview": "Il sito non è una pubblicità: è il cartello informativo della sala. In apertura c'è la cosa che si consulta (orario, aperto ora, telefono, strada) dentro un oggetto che il pubblico conosce già, e ogni stile grafico è un oggetto diverso. Quattro mondi, un solo HTML: la parete della sala di giorno (Boiserie), il listino a lettere del bar (Bacheca del bar), la segnaletica stradale italiana (Cartelli stradali) e la sala com'è oggi, la sera, nella luce blu e viola (Sala di sera). Il titolare sceglie il mondo dal pannello `/admin`; il contenuto, l'ordine delle sezioni e i dati restano identici.\n\nOgni colore è un materiale della sala o della strada (intonaco, tappeto, feltro, plastica, alluminio, cemento, asfalto, parete, luce) e ogni ombra è lo spessore di un oggetto fisico, mai decorazione. Il pubblico è adulto, anche anziano, quasi sempre da telefono: testo grande (corpo 1.125rem), cifre dritte e tabellari, zone da toccare di almeno 48px.\n\nRifiuti confermati: il nero-oro da casinò e il crema-serif «elegante». Questo sistema ha sostituito il vecchio look Avorio & Oro / Notte Bordeaux / Contemporaneo (Cormorant Garamond + Montserrat, oro in gradiente), che sopravvive solo in `site/assets/brand.css` (token `--gp-*`), nel pannello `/admin`, nei video dei canali TV (`video/`) e nelle firme email (`firma/`). Quei token non sono il sistema del sito pubblico.",
+    "keyCharacteristics": [
+      "Un solo HTML (`site/index.php` + `site/inc/layout.php`), quattro file tema in `site/assets/temi/`, scelti con `data-stile` sull'elemento `<html>`.",
+      "L'oggetto del mondo contiene orario, stato aperto/chiuso, telefono e indicazioni, sempre sopra la piega a 390px.",
+      "Solo foto vere della sala (`site/foto/`; le `sera-*.jpg` sono fotogrammi del video del titolare).",
+      "Icone solo dallo sprite SVG in linea in `layout.php`; font solo da `site/assets/fonts`.",
+      "Il blocco legale (18+, gioco responsabile, numero verde ISS, dati ADM e societari) chiude ogni pagina in chiaro, in tutti i mondi."
+    ],
+    "rules": [
+      {
+        "name": "The Materiale Rule",
+        "body": "Ogni colore di un mondo nomina un materiale del suo oggetto (intonaco, tappeto, feltro, plastica, cemento, asfalto, parete, luce); un colore che non è un materiale non entra nella tavolozza. Unica eccezione funzionale: il verde dello stato aperto in Sala di sera.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stato Rule",
+        "body": "«Aperto ora» prende sempre il colore più forte del mondo (tappeto in Boiserie, rosso lettera in Bacheca, badge nero in Cartelli, verde sul medaglione in Sala di sera); «Chiuso ora» resta neutro (muted, o badge bianco bordato di nero in Cartelli), mai rosso.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cifre Dritte Rule",
+        "body": "Orari e telefono usano sempre cifre allineate e tabellari; in Boiserie passano a Mulish 300 perché le cifre antiche di Marcellus si leggono male da telefono.",
+        "section": "typography"
+      },
+      {
+        "name": "The Spessore Rule",
+        "body": "Un'ombra esiste solo se l'oggetto esiste nella sala o per strada: rilievo d'intonaco, targa, tassello di plastica, cornice d'alluminio, cartello, pannello a modanatura. Gli scostamenti netti sono solo verticali e non superano 3px.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** tenere un solo HTML per tutti i mondi e far cambiare il mondo solo al file tema scelto da `data-stile`.",
+      "**Do** mettere orario, stato, telefono e indicazioni dentro l'oggetto del mondo, sopra la piega a 390px.",
+      "**Do** usare cifre `lining-nums tabular-nums` per orari e telefono, e Mulish 300 per le cifre in Boiserie.",
+      "**Do** tenere le zone da toccare ad almeno 48px (52px per i pulsanti) e il corpo a 1.125rem.",
+      "**Do** prendere le icone solo dallo sprite SVG di `layout.php` (`#i-tel`, `#i-strada`, `#i-orario`, `#i-freccia`, `#i-bar`, `#i-relax`, `#i-vlt`, `#i-slot`, `#i-p`) e i font solo da `site/assets/fonts`.",
+      "**Do** usare solo foto vere della sala da `site/foto/`.",
+      "**Do** lasciare il blocco legale completo e leggibile nel piè di pagina di ogni mondo."
+    ],
+    "donts": [
+      "**Don't** usare il nero-oro da casinò né il crema-serif «elegante», e non riportare sul sito i token `--gp-*` di `brand.css` (Cormorant Garamond, Montserrat, oro in gradiente) del vecchio look.",
+      "**Don't** mostrare vincite, importi, fiches, carte, monete o qualunque immagine o frase che inviti a giocare.",
+      "**Don't** aggiungere markup o classi valide per un solo mondo: se un mondo ha bisogno di un elemento, lo nasconde o lo trasforma via CSS (come `.servizio__foto` in Bacheca e Cartelli).",
+      "**Don't** usare ombre senza un oggetto dietro, né scostamenti netti orizzontali o superiori a 3px.",
+      "**Don't** usare il rosso per «Chiuso ora».",
+      "**Don't** caricare font, script o immagini da servizi esterni."
+    ]
+  }
+}
