@@ -83,6 +83,7 @@ body{background:var(--intonaco)}
 @media (min-width:900px){
   .apertura{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;min-height:min(780px,calc(100svh - 70px))}
   .apertura__foto{order:2;margin:0;border:0;aspect-ratio:auto;box-shadow:none}
+  .apertura__foto img{position:absolute;inset:0}
   .tabella{padding-top:40px;grid-template-rows:auto auto;align-content:center;grid-template-columns:1fr 1fr;column-gap:16px;padding-inline:max(var(--gutter),calc((100vw - var(--max))/2)) 40px}
   .tabella__insegna{grid-column:1/-1;width:340px}
   .tabella::after{grid-column:1/-1;grid-row:2;margin:24px 0 0}
