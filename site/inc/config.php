@@ -29,9 +29,9 @@ const GP = [
 ];
 
 const GP_STILI = [
-  'avorio'  => ['nome' => 'Avorio & Oro',   'descr' => 'Classico e luminoso: fondo avorio, foto ad arco, dettagli oro e bordeaux.'],
-  'notte'   => ['nome' => 'Notte Bordeaux', 'descr' => 'Art Déco: fondo scuro, cornici e ventaglio oro, atmosfera serale.'],
-  'moderno' => ['nome' => 'Contemporaneo',  'descr' => 'Editoriale: fondo bianco, rosso e nero, informazioni in primo piano.'],
+  'avorio'  => ['nome' => 'Boiserie',          'descr' => 'Chiaro, come la sala: pareti bianche a pannelli, medaglione luminoso con l\'orario, passatoia rossa.'],
+  'notte'   => ['nome' => 'Bacheca del bar',   'descr' => 'Serale: il listino a lettere bianche e rosse su feltro nero, con cornice in alluminio.'],
+  'moderno' => ['nome' => 'Cartelli stradali', 'descr' => 'Contemporaneo: cartelli bianchi e freccia rossa sul palo, servizi su pannello blu.'],
 ];
 
 // Valori di partenza delle impostazioni (usati se il file manca o un campo è vuoto)

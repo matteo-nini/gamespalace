@@ -1,12 +1,13 @@
 # Games Palace · Calcinaia
 
 Sito, video promo per i monitor in sala e firme email. Logo: **L1**, il logo originale ridisegnato. "Games" è in corsivo e la coda della G passa sopra la P, PALACE è tra due filetti e sotto c'è **VLT & SLOT**. I file sono in `site/assets/logo.svg` (sfondi chiari) e `logo-light.svg` (sfondi scuri). Le proposte sono in `brand/proposte-grafica/`.
-Tre stili grafici coerenti tra sito, video e firme:
-- **Avorio & Oro**: classico e luminoso.
-- **Notte Bordeaux**: Art Déco, scuro.
-- **Contemporaneo**: nero, bianco e rosso.
+Video e firme usano tre stili (Avorio & Oro, Notte Bordeaux, Contemporaneo) con Cormorant Garamond e Montserrat.
+Il sito, ridisegnato a dicembre 2026, ha tre stili molto diversi tra loro (descritti in `DESIGN.md`), che mantengono le stesse chiavi nel pannello:
+- **Boiserie** (`avorio`): chiaro, come la sala: pareti bianche a pannelli, medaglione luminoso con l'orario, passatoia rossa. Font Marcellus e Mulish.
+- **Bacheca del bar** (`notte`): serale, il listino a lettere bianche e rosse su feltro nero con cornice in alluminio. Font Archivo Narrow e Archivo.
+- **Cartelli stradali** (`moderno`): cartelli bianchi, freccia rossa sul palo, servizi su pannello blu. Font Barlow e Barlow Condensed.
 
-Font: Cormorant Garamond e Montserrat, inclusi in locale. Le foto della sala sono in `site/foto/`.
+Tutti i font sono inclusi in locale (`site/assets/fonts/`, licenze OFL accanto). Le foto della sala sono in `site/foto/`.
 
 ## Sito — `site/` (PHP, per SiteGround)
 Pagine: `index.php` (home), `privacy.php` (`/privacy`), `cookie.php` (`/cookie`), `404.php`. La struttura comune è in `inc/layout.php`.
@@ -14,7 +15,7 @@ I dati fissi (indirizzo, telefono, società titolare) sono in `inc/config.php`.
 
 ### Pannello di gestione — `https://gamespalace.it/admin/`
 Si entra con una password. Dal pannello si gestiscono:
-- lo **stile del sito** (Avorio & Oro, Notte Bordeaux, Contemporaneo), con anteprima visibile solo a chi è collegato;
+- lo **stile del sito** (Boiserie, Bacheca del bar, Cartelli stradali), con anteprima visibile solo a chi è collegato;
 - il **tocco natalizio** (neve, luci, sezione «Buone Feste»);
 - **giorni e orario** di apertura, mostrati in tutto il sito;
 - un **avviso in evidenza** in cima alle pagine (per esempio gli orari delle feste);

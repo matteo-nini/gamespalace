@@ -5,132 +5,127 @@ gp_testa(
   'Games Palace, sala VLT e slot a Calcinaia (PI), Centro Torretta White, Via del Tiglio 149/F. Nuova gestione, bar e area relax, aperti ' . mb_strtolower($S['giorni']) . ' ' . $S['orario'] . '. Gioco riservato ai maggiorenni.'
 );
 gp_header();
-$fan = '<svg class="fan" viewBox="0 0 180 70" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M10 68 A80 80 0 0 1 170 68"/><path d="M30 68 A60 60 0 0 1 150 68"/><path d="M50 68 A40 40 0 0 1 130 68"/><path d="M90 68 L90 8 M90 68 L40 22 M90 68 L140 22 M90 68 L17 48 M90 68 L163 48"/></g></svg>';
+$ac = trim($S['avviso']) === '' ? gp_apre_chiude() : null; // con un avviso attivo (chiusure, feste) lo stato automatico non si mostra
+$giorni = mb_strtolower($S['giorni']);
+$orario_testo = preg_replace('/\s*[–-]\s*/u', ' alle ', $S['orario']);
 ?>
   <main>
-    <section class="hero">
-      <div class="hero__media">
-        <img class="hero__photo" src="/foto/accoglienza.jpg" alt="L'ingresso e l'area accoglienza del Games Palace" fetchpriority="high">
-        <div class="hero__shade" aria-hidden="true"></div>
+    <section class="apertura" aria-labelledby="apertura-titolo">
+      <div class="apertura__foto">
+        <img src="/foto/accoglienza.jpg" alt="L'accoglienza del Games Palace, con il bancone, i divani bianchi e il tappeto rosso" width="1572" height="1050" fetchpriority="high">
         <canvas class="snow" aria-hidden="true"></canvas>
       </div>
-      <div class="hero__frame" aria-hidden="true"></div>
-      <div class="hero__content">
-        <?= $fan ?>
-        <p class="badge">Nuova gestione<span class="badge__xmas"> · Buone Feste</span></p>
-        <p class="hero__logo"><img src="/assets/logo-light.svg" alt="Games Palace" width="560" height="298"></p>
-        <h1 class="hero__title">Sala VLT &amp; Slot <em>a Calcinaia</em></h1>
-        <p class="hero__eyebrow">Calcinaia · Centro Torretta White</p>
-        <p class="hero__lead">Nuova gestione, la stessa eleganza. Un ambiente curato, un servizio attento e un bar completo: vi aspettiamo in orario continuato.</p>
-        <p class="hero__hours"><small>Aperti <?= e(mb_strtolower($S['giorni'])) ?></small><strong><?= e($S['orario']) ?></strong></p>
-        <dl class="hero__info">
-          <div><dt>Orari</dt><dd><?= e($S['orario']) ?></dd></div>
-          <div><dt>Telefono</dt><dd><a href="tel:<?= GP['tel_link'] ?>"><?= e(GP['tel']) ?></a></dd></div>
-          <div><dt>Dove</dt><dd><?= e(GP['via']) ?></dd></div>
-        </dl>
-        <div class="hero__ctas">
-          <a class="btn btn--primary" href="#dove">Come arrivare</a>
-          <a class="btn btn--ghost" href="tel:<?= GP['tel_link'] ?>">Chiamateci</a>
+      <div class="tabella">
+        <div class="tabella__insegna">
+          <h1 class="tabella__titolo" id="apertura-titolo"><span class="tabella__nome">Games Palace</span> Sala VLT &amp; Slot <span class="tabella__luogo">a Calcinaia</span></h1>
+          <p class="riga riga--orario">
+          <svg class="riga__icona" aria-hidden="true"><use href="#i-orario"/></svg>
+          <span class="riga__et">Aperti <?= e($giorni) ?></span>
+          <strong class="riga__val"><?= e($S['orario']) ?></strong>
+          <?php if ($ac): ?><span class="stato" data-apre="<?= e($ac[0]) ?>" data-chiude="<?= e($ac[1]) ?>" hidden></span><?php endif ?>
+          </p>
         </div>
+        <a class="riga riga--tel" href="tel:<?= GP['tel_link'] ?>">
+          <svg class="riga__icona" aria-hidden="true"><use href="#i-tel"/></svg>
+          <span class="riga__et">Chiamate</span>
+          <strong class="riga__val"><?= e(GP['tel']) ?></strong>
+        </a>
+        <a class="riga riga--strada" href="<?= e(GP['maps']) ?>" target="_blank" rel="noopener">
+          <svg class="riga__icona" aria-hidden="true"><use href="#i-strada"/></svg>
+          <span class="riga__et"><?= e(GP['via']) ?> · <?= e(GP['centro']) ?></span>
+          <strong class="riga__val">Indicazioni</strong>
+        </a>
       </div>
     </section>
-
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker__track">
-        <?php $voci = array_merge($S['natale'] ? ['Buone Feste'] : [], ['Sala VLT & Slot', $S['giorni'] . ' ' . $S['orario'], 'Nuova gestione', 'Bar e area relax', 'Centro Torretta White']);
-        for ($k = 0; $k < 2; $k++) foreach ($voci as $v) echo '<span>' . e($v) . '</span><i></i>'; ?>
-      </div>
-    </div>
 
     <?php if ($S['natale']): ?>
     <section class="feste" id="feste" aria-labelledby="feste-title">
       <div class="lights" aria-hidden="true"></div>
-      <div class="feste__baubles" aria-hidden="true">
-        <span class="bauble bauble--red" style="--x:6%;--l:70px;--s:58px"></span>
-        <span class="bauble bauble--gold" style="--x:13%;--l:30px;--s:42px"></span>
-        <span class="bauble bauble--green" style="--x:84%;--l:40px;--s:44px"></span>
-        <span class="bauble bauble--gold" style="--x:92%;--l:84px;--s:60px"></span>
-      </div>
       <div class="wrap feste__in">
-        <h2 class="h2" id="feste-title">Buone Feste <em>da tutti noi.</em></h2>
-        <p class="feste__lead">Vi auguriamo un sereno Natale e un felice Anno Nuovo. Per tutte le feste vi aspettiamo nella nostra sala e al bar, per un caffè, un brindisi e un momento di relax in un'atmosfera calda ed elegante.</p>
-        <div class="feste__hours">
-          <span>Aperti <?= e(mb_strtolower($S['giorni'])) ?></span>
-          <strong><?= e($S['orario']) ?></strong>
-          <span>Orario continuato</span>
-        </div>
+        <h2 class="h2" id="feste-title">Buone Feste <span class="sub">da tutti noi</span></h2>
+        <p class="feste__lead">Vi auguriamo un sereno Natale e un felice Anno Nuovo. Per tutte le feste vi aspettiamo in sala e al bar, per un caffè, un brindisi e un momento di relax.</p>
+        <p class="feste__hours"><span>Aperti <?= e($giorni) ?></span> <strong><?= e($S['orario']) ?></strong></p>
       </div>
     </section>
     <?php endif ?>
 
-    <section class="section gestione" id="gestione">
+    <section class="section gestione" id="gestione" aria-labelledby="gestione-title">
       <div class="wrap gestione__grid">
         <div class="gestione__text">
-          <h2 class="h2">Nuova gestione,<br><em>la stessa eleganza.</em></h2>
+          <h2 class="h2" id="gestione-title">Nuova gestione, <span class="sub">la stessa eleganza</span></h2>
           <p class="lead">Games Palace riparte con una nuova gestione e con un obiettivo preciso: farvi sentire a vostro agio dal primo istante.</p>
-          <p>Sale curate, un servizio attento e cortese, un bar completo e spazi confortevoli per una pausa. Vi aspettiamo al Centro Torretta White di Calcinaia, <?= e(mb_strtolower($S['giorni'])) ?> dalle <?= e(preg_replace('/\s*[–-]\s*/u', ' alle ', $S['orario'])) ?>, in orario continuato.</p>
+          <p>Dall'accoglienza all'area relax trovate un ambiente curato, un servizio attento, un bar completo e spazi comodi per una pausa. Siamo al Centro Torretta White di Calcinaia, con il parcheggio del centro, <?= e($giorni) ?> dalle <?= e($orario_testo) ?>, in orario continuato.</p>
         </div>
         <figure class="gestione__photo">
-          <img src="/foto/logo-bancone.jpg" alt="Il logo Games Palace sul bancone del bar" loading="lazy">
+          <img src="/foto/logo-bancone.jpg" alt="Il logo Games Palace illuminato sul bancone del bar" width="1572" height="1338" loading="lazy">
         </figure>
       </div>
     </section>
 
-    <section class="section sala" id="sala">
+    <section class="section sala" id="sala" aria-labelledby="sala-title">
       <div class="wrap">
-        <div class="section__head">
-          <h2 class="h2">VLT, slot <em>e momenti di relax</em></h2>
-        </div>
-        <div class="cards">
-          <article class="card">
-            <div class="card__img"><img src="/foto/vlt-dettaglio.jpg" alt="Postazioni VLT" loading="lazy"></div>
-            <div class="card__body"><h3>Videolottery</h3><p>Postazioni VLT in un ambiente curato e confortevole, con personale sempre a disposizione.</p></div>
-          </article>
-          <article class="card">
-            <div class="card__img"><img src="/foto/slot.jpg" alt="Area slot" loading="lazy"></div>
-            <div class="card__body"><h3>Slot</h3><p>Apparecchi da intrattenimento in sale ordinate, luminose e confortevoli.</p></div>
-          </article>
-          <article class="card">
-            <div class="card__img"><img src="/foto/bar.jpg" alt="Il bar del Games Palace" loading="lazy"></div>
-            <div class="card__body"><h3>Bar</h3><p>Caffetteria, bibite e aperitivi serviti con cura, in un ambiente accogliente.</p></div>
-          </article>
-          <article class="card">
-            <div class="card__img"><img src="/foto/sala-relax.jpg" alt="Area relax con poltrona" loading="lazy"></div>
-            <div class="card__body"><h3>Area relax</h3><p>Poltrone e salotti per una pausa in tutta tranquillità, in un ambiente elegante.</p></div>
-          </article>
-        </div>
+        <h2 class="h2 sala__titolo" id="sala-title">In sala</h2>
+        <ul class="servizi">
+          <li class="servizio">
+            <img class="servizio__foto" src="/foto/vlt-dettaglio.jpg" alt="Postazioni VLT" width="1572" height="1050" loading="lazy">
+            <svg class="servizio__icona" aria-hidden="true"><use href="#i-vlt"/></svg>
+            <h3>Videolottery</h3>
+            <p>Postazioni VLT in un ambiente curato, con personale sempre a disposizione.</p>
+          </li>
+          <li class="servizio">
+            <img class="servizio__foto" src="/foto/slot.jpg" alt="Area slot" width="1572" height="1050" loading="lazy">
+            <svg class="servizio__icona" aria-hidden="true"><use href="#i-slot"/></svg>
+            <h3>Slot</h3>
+            <p>Apparecchi da intrattenimento in sale ordinate e luminose.</p>
+          </li>
+          <li class="servizio">
+            <img class="servizio__foto" src="/foto/bar.jpg" alt="Il bar del Games Palace" width="1572" height="1050" loading="lazy">
+            <svg class="servizio__icona" aria-hidden="true"><use href="#i-bar"/></svg>
+            <h3>Bar</h3>
+            <p>Caffetteria, bibite e aperitivi serviti con cura.</p>
+          </li>
+          <li class="servizio">
+            <img class="servizio__foto" src="/foto/sala-relax.jpg" alt="Area relax con poltrona bianca" width="1572" height="1050" loading="lazy">
+            <svg class="servizio__icona" aria-hidden="true"><use href="#i-relax"/></svg>
+            <h3>Area relax</h3>
+            <p>Poltrone e salotti per una pausa in tranquillità.</p>
+          </li>
+          <li class="servizio servizio--p">
+            <svg class="servizio__icona" aria-hidden="true"><use href="#i-p"/></svg>
+            <h3>Parcheggio</h3>
+            <p>Potete lasciare l'auto nel parcheggio del Centro Torretta White.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="section galleria" id="galleria">
+    <section class="section galleria" id="galleria" aria-labelledby="galleria-title">
       <div class="wrap">
-        <div class="section__head">
-          <h2 class="h2">Benvenuti <em>a palazzo</em></h2>
-        </div>
+        <h2 class="h2" id="galleria-title">Le foto <span class="sub">della sala</span></h2>
         <div class="mosaic">
-          <figure class="mosaic__wide"><img src="/foto/sala-vlt.jpg" alt="La sala VLT con il tappeto rosso" loading="lazy"></figure>
-          <figure><img src="/foto/ingresso.jpg" alt="La porta d'ingresso con il logo Games Palace" loading="lazy"></figure>
-          <figure><img src="/foto/bar.jpg" alt="Il bar" loading="lazy"></figure>
-          <figure><img src="/foto/corridoio.jpg" alt="Il passaggio tra le sale" loading="lazy"></figure>
-          <figure class="mosaic__long"><img src="/foto/accoglienza.jpg" alt="L'ingresso e l'area accoglienza" loading="lazy"></figure>
+          <figure class="mosaic__a"><img src="/foto/sala-vlt.jpg" alt="La sala VLT con il tappeto rosso" width="1572" height="1050" loading="lazy"><figcaption>Sala VLT</figcaption></figure>
+          <figure class="mosaic__b"><img src="/foto/ingresso.jpg" alt="La porta d'ingresso con il logo Games Palace" width="1572" height="1050" loading="lazy"><figcaption>Ingresso</figcaption></figure>
+          <figure class="mosaic__c"><img src="/foto/bar.jpg" alt="Il bancone del bar" width="1572" height="1050" loading="lazy"><figcaption>Bar</figcaption></figure>
+          <figure class="mosaic__d"><img src="/foto/corridoio.jpg" alt="Il passaggio tra le sale, con le finestre ad arco" width="1572" height="1050" loading="lazy"><figcaption>Passaggio tra le sale</figcaption></figure>
+          <figure class="mosaic__e"><img src="/foto/sala-relax.jpg" alt="Postazioni e poltrona nell'area relax" width="1572" height="1050" loading="lazy"><figcaption>Area relax</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <section class="section dove" id="dove">
+    <section class="section dove" id="dove" aria-labelledby="dove-title">
       <div class="wrap dove__grid">
-        <div>
-          <h2 class="h2">Vi aspettiamo<br><em>a Calcinaia.</em></h2>
+        <div class="dove__testo">
+          <h2 class="h2" id="dove-title">Dove siamo</h2>
           <dl class="info">
-            <div><dt>Indirizzo</dt><dd><?= e(GP['via']) ?><br><?= e(GP['centro']) ?><br><?= e(GP['cap'] . ' ' . GP['citta'] . ' (' . GP['prov'] . ')') ?></dd></div>
-            <div><dt>Telefono</dt><dd><a href="tel:<?= GP['tel_link'] ?>"><?= e(GP['tel']) ?></a></dd></div>
-            <div><dt>Email</dt><dd><a href="mailto:<?= e(GP['email']) ?>"><?= e(GP['email']) ?></a></dd></div>
-            <div><dt>Orari</dt><dd><strong class="info__hours"><?= e($S['orario']) ?></strong><br><?= e($S['giorni']) ?>, orario continuato</dd></div>
+            <div class="info__riga"><dt>Indirizzo</dt><dd><?= e(GP['via']) ?><br><?= e(GP['centro']) ?><br><?= e(GP['cap'] . ' ' . GP['citta'] . ' (' . GP['prov'] . ')') ?></dd></div>
+            <div class="info__riga"><dt>Orario</dt><dd><strong class="info__hours"><?= e($S['orario']) ?></strong><br><?= e($S['giorni']) ?>, orario continuato</dd></div>
+            <div class="info__riga"><dt>Telefono</dt><dd><a href="tel:<?= GP['tel_link'] ?>"><?= e(GP['tel']) ?></a></dd></div>
+            <div class="info__riga"><dt>Email</dt><dd><a href="mailto:<?= e(GP['email']) ?>"><?= e(GP['email']) ?></a></dd></div>
           </dl>
-          <a class="btn btn--primary" href="<?= e(GP['maps']) ?>" target="_blank" rel="noopener">Apri in Google Maps</a>
+          <a class="btn btn--primary dove__maps" href="<?= e(GP['maps']) ?>" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-strada"/></svg> Apri in Google Maps</a>
         </div>
         <figure class="dove__photo">
-          <img src="/foto/ingresso.jpg" alt="" loading="lazy">
+          <img src="/foto/ingresso.jpg" alt="La porta d'ingresso del Games Palace" width="1572" height="1050" loading="lazy">
         </figure>
       </div>
     </section>
