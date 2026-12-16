@@ -1,0 +1,95 @@
+# Pubblica il sito su SiteGround a ogni modifica di site/ su main (o a mano da GitHub → Actions).
+# Servono questi «secrets» del repository (Settings → Secrets and variables → Actions):
+#   SG_HOST      host SSH di SiteGround (Site Tools → Sviluppatori → Gestione chiavi SSH → Credenziali)
+#   SG_USER      nome utente SSH (es. u123-abcdef)
+#   SG_PORT      porta SSH (di solito 18765)
+#   SG_PATH      cartella del sito sul server (es. www/gamespalace.it/public_html)
+#   SG_SSH_KEY   la chiave privata generata in SiteGround (tutto il testo, comprese le righe BEGIN/END)
+#   SG_SSH_PASS  la password della chiave, se ne ha una (altrimenti lasciatelo non impostato)
+# Finché i secrets non ci sono, l'azione si ferma senza fare nulla.
+# Non tocca mai la cartella dati/ sul server (impostazioni e password del pannello)
+# e prima di ogni caricamento salva una copia del sito online in ~/backup-sito/ sul server.
+name: Pubblica su SiteGround
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: pubblica-siteground
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Controlla che i secrets ci siano
+        id: verifica
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PATH: ${{ secrets.SG_PATH }}
+          SG_SSH_KEY: ${{ secrets.SG_SSH_KEY }}
+        run: |
+          if [ -z "$SG_HOST" ] || [ -z "$SG_USER" ] || [ -z "$SG_PATH" ] || [ -z "$SG_SSH_KEY" ]; then
+            echo "Secrets di SiteGround non impostati: nessuna pubblicazione." >> "$GITHUB_STEP_SUMMARY"
+            echo "pronto=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "pronto=si" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.verifica.outputs.pronto == 'si'
+
+      - name: Prepara la chiave SSH
+        if: steps.verifica.outputs.pronto == 'si'
+        env:
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_SSH_KEY: ${{ secrets.SG_SSH_KEY }}
+          SG_SSH_PASS: ${{ secrets.SG_SSH_PASS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SG_SSH_KEY" > ~/.ssh/sg
+          chmod 600 ~/.ssh/sg
+          # Se la chiave ha una password, la si toglie solo sulla copia temporanea di questa esecuzione
+          if [ -n "$SG_SSH_PASS" ]; then ssh-keygen -p -q -P "$SG_SSH_PASS" -N "" -f ~/.ssh/sg; fi
+          ssh-keyscan -p "${SG_PORT:-18765}" "$SG_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          printf 'Host sg\n  HostName %s\n  User %s\n  Port %s\n  IdentityFile ~/.ssh/sg\n  IdentitiesOnly yes\n' \
+            "$SG_HOST" "${{ secrets.SG_USER }}" "${SG_PORT:-18765}" > ~/.ssh/config
+
+      - name: Copia di sicurezza del sito online
+        if: steps.verifica.outputs.pronto == 'si'
+        env:
+          SG_PATH: ${{ secrets.SG_PATH }}
+        run: |
+          quando=$(date -u +%Y%m%d-%H%M%S)
+          ssh sg "mkdir -p ~/backup-sito && tar -czf ~/backup-sito/sito-$quando.tar.gz -C \"$SG_PATH\" . && ls -1t ~/backup-sito/sito-*.tar.gz | tail -n +11 | xargs -r rm -f"
+          echo "Copia di sicurezza: ~/backup-sito/sito-$quando.tar.gz (si tengono le ultime 10)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Carica i file (senza toccare dati/)
+        if: steps.verifica.outputs.pronto == 'si'
+        env:
+          SG_PATH: ${{ secrets.SG_PATH }}
+        run: |
+          rsync -rlptvz --checksum \
+            --exclude 'dati/' \
+            --exclude '.DS_Store' \
+            -e ssh site/ "sg:$SG_PATH/"
+
+      - name: Controlla il sito online
+        if: steps.verifica.outputs.pronto == 'si'
+        run: |
+          atteso=$(grep -o 'style.css?v=[0-9]*' site/inc/layout.php | head -1)
+          sleep 5
+          if curl -fsS https://gamespalace.it/ | grep -q "$atteso"; then
+            echo "Online risulta $atteso." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Online non risulta ancora $atteso: svuotate la cache in Site Tools → Velocità → Caching." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Cancella la chiave
+        if: always()
+        run: rm -f ~/.ssh/sg
