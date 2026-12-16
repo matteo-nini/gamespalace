@@ -14,31 +14,6 @@
     setTimeout(function () { try { yes.focus({ preventScroll: true }); } catch (e) {} }, 50);
   }
 
-  // Stile «Bacheca»: le lettere in plastica non sono mai perfettamente allineate
-  if (document.documentElement.dataset.stile === "notte") {
-    var seme = 7, caso = function () { seme = (seme * 9301 + 49297) % 233280; return seme / 233280; };
-    document.querySelectorAll(".tabella__titolo, .riga--orario .riga__val, .feste .h2, .h2").forEach(function (el) {
-      var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodi = [];
-      while (w.nextNode()) if (!w.currentNode.parentElement.closest(".tabella__nome")) nodi.push(w.currentNode);
-      nodi.forEach(function (t) {
-        var f = document.createDocumentFragment();
-        t.nodeValue.split(/(\s+)/).forEach(function (parola) {
-          if (!parola) return;
-          if (/^\s+$/.test(parola)) { f.appendChild(document.createTextNode(parola)); return; }
-          var p = document.createElement("span"); p.className = "parola";
-          for (var i = 0; i < parola.length; i++) {
-            var s = document.createElement("span"); s.className = "l"; s.textContent = parola[i];
-            s.style.setProperty("--j", ((caso() - 0.5) * 3.2).toFixed(1) + "px");
-            s.style.setProperty("--r", ((caso() - 0.5) * 2.6).toFixed(1) + "deg");
-            p.appendChild(s);
-          }
-          f.appendChild(p);
-        });
-        t.parentNode.replaceChild(f, t);
-      });
-    });
-  }
-
   // Video dell'apertura: fermo se il visitatore chiede meno movimento o risparmio dati (resta l'immagine)
   var video = document.querySelector(".apertura__video");
   if (video) {

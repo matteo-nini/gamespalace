@@ -29,15 +29,12 @@ const GP = [
 ];
 
 const GP_STILI = [
-  'avorio'  => ['nome' => 'Boiserie',          'descr' => 'Chiaro, come la sala: pareti bianche a pannelli, medaglione luminoso con l\'orario, tappeto rosso dell\'ingresso.'],
-  'notte'   => ['nome' => 'Bacheca del bar',   'descr' => 'Serale: il listino a lettere bianche e rosse su feltro nero, con cornice in alluminio.'],
-  'moderno' => ['nome' => 'Cartelli stradali', 'descr' => 'Contemporaneo: cartelli bianchi e freccia rossa sul palo, servizi su pannello blu.'],
-  'sera'    => ['nome' => 'Sala di sera',      'descr' => 'La sala com\'è oggi di sera: pareti a pannelli nella luce blu e viola, foto a tutta pagina, visita della sala da scorrere.'],
+  'luce' => ['nome' => 'Luce delle postazioni', 'descr' => 'La sala di sera: la postazione accesa con il logo, la sala sullo schermo, i profili di luce blu e viola.'],
 ];
 
 // Valori di partenza delle impostazioni (usati se il file manca o un campo è vuoto)
 const GP_DEFAULT = [
-  'stile'          => 'avorio',
+  'stile'          => 'luce',
   'natale'         => true,
   'giorni'         => 'Tutti i giorni',
   'orario'         => '10:00 – 03:00',

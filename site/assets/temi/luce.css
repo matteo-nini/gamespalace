@@ -1,0 +1,173 @@
+/* Stile «Luce delle postazioni» (chiave: luce)
+   Il sito è una postazione della sala accesa di sera: cappello luminoso col logo, schermo con la sala vera,
+   targhetta con l'orario, pulsantiera. Laccato nero, profili di luce blu e viola, bianco boiserie, luce calda del bar. */
+@font-face{font-family:"Unbounded";font-weight:400;font-display:swap;src:url(../fonts/unbounded-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Unbounded";font-weight:600;font-display:swap;src:url(../fonts/unbounded-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:400;font-display:swap;src:url(../fonts/manrope-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:600;font-display:swap;src:url(../fonts/manrope-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(../fonts/manrope-latin-700-normal.woff2) format("woff2")}
+
+:root{
+  --laccato:#0a0a12;--notte:#12122a;--pannello:#17172e;--pannello-chiaro:#1f1f3d;
+  --blu:#3d6bff;--viola:#8a5cff;--ciano:#5fe6ff;--boiserie:#f4f2ee;--caldo:#ffe9c2;--caldo-scuro:#3a2a10;--rosso:#c8102e;
+  --bg:var(--laccato);--bg-alt:#07070d;--surface:var(--pannello);--text:#f5f5fa;--muted:#c3c3dc;--line:rgba(244,242,238,.14);
+  --accent:var(--caldo);--accent-hover:#fff3dc;--on-accent:#1a1206;--focus:var(--ciano);--neve:#fff;
+  --head:"Unbounded",system-ui,sans-serif;--body:"Manrope",system-ui,sans-serif;
+  --profilo:linear-gradient(170deg,var(--ciano) 0%,var(--blu) 30%,var(--viola) 75%,#c06bff 100%);
+  --pavimento:radial-gradient(ellipse 70% 55% at 50% 100%,rgba(61,107,255,.42),transparent 70%),radial-gradient(ellipse 45% 50% at 0% 90%,rgba(138,92,255,.32),transparent 70%),radial-gradient(ellipse 45% 50% at 100% 90%,rgba(138,92,255,.32),transparent 70%);
+  --parete:repeating-linear-gradient(90deg,transparent 0 calc(33.33% - 1px),rgba(244,242,238,.07) calc(33.33% - 1px) 33.33%);
+  color-scheme:dark;
+  /* tavole disegnate: la sala tracciata con la luce */
+  --illu-fondo:#0f0f22;--illu-tratto:#a9bbff;--illu-luce:var(--caldo);--illu-rosso:#e0284f;--illu-blu:var(--blu);--illu-oro:var(--caldo);--illu-bianco:#0f0f22;
+}
+body{background:var(--laccato);font-weight:400;line-height:1.65}
+::selection{background:var(--viola);color:#fff}
+.h2{font:600 clamp(1.8rem,6vw,3rem)/1.12 var(--head);letter-spacing:-.01em}
+.h2 .sub{color:var(--caldo);font-weight:400}
+.lead{font:600 1.25rem/1.5 var(--body);color:var(--text)}
+.btn{border-radius:14px;font-weight:700}
+
+/* Profilo luminoso: un bordo a gradiente disegnato con la maschera, come le luci sugli spigoli delle postazioni */
+.postazione--accesa::before,.schermo::before,.ts::before,.info::before,.agegate__box::before,.feste__in::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:var(--profilo);pointer-events:none;
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+
+/* Intestazione */
+.nav{background:rgba(10,10,18,.94);box-shadow:0 1px 0 rgba(95,230,255,.25),0 2px 0 rgba(138,92,255,.25)}
+.nav.is-scrolled{box-shadow:0 1px 0 rgba(95,230,255,.35),0 12px 30px -14px rgba(0,0,0,.9)}
+.nav__logo--light{display:block}.nav__logo--dark{display:none}
+.nav__links a{font-weight:600}
+.nav__links a:hover{color:var(--caldo);text-decoration:none}
+.nav__hours{font:600 1rem/1.1 var(--head);letter-spacing:.01em}
+.nav__hours span{font:600 .75rem/1.3 var(--body);color:var(--caldo)}
+.nav__tel{border-radius:999px;background:var(--caldo);color:var(--on-accent);font-weight:700;box-shadow:0 0 0 3px rgba(255,233,194,.18),0 6px 18px -6px rgba(255,214,150,.6)}
+.nav__tel:hover{background:#fff3dc}
+
+/* Apertura: la fila di postazioni nella sala */
+.apertura{padding:20px var(--gutter) 44px;background:var(--pavimento),var(--parete),linear-gradient(180deg,var(--notte),var(--laccato) 85%);overflow:hidden}
+.fila{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;max-width:var(--max);margin:0 auto}
+.postazione{position:relative;width:100%;max-width:460px;padding:12px 12px 16px;border-radius:130px 130px 28px 28px/86px 86px 28px 28px;
+  background:linear-gradient(180deg,#1a1a34 0%,#101022 40%,#0b0b16 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 40px 60px -30px rgba(61,107,255,.55),0 20px 40px -20px rgba(0,0,0,.9)}
+.postazione--penombra{display:none}
+/* il cappello illuminato col logo */
+.postazione__cappello{display:grid;place-items:center;height:96px;padding:10px 30px 8px;border-radius:118px 118px 14px 14px/78px 78px 14px 14px;
+  background:radial-gradient(ellipse 80% 90% at 50% 110%,rgba(138,92,255,.75),rgba(61,107,255,.25) 55%,transparent 75%),#0d0d20;
+  box-shadow:inset 0 0 0 1px rgba(95,230,255,.35),inset 0 -2px 0 rgba(95,230,255,.6)}
+.postazione__cappello img{height:68px;width:auto;filter:drop-shadow(0 2px 10px rgba(138,92,255,.6))}
+/* lo schermo con la sala */
+.postazione__schermo{position:relative;margin-top:10px;aspect-ratio:16/11;border-radius:16px;overflow:hidden;background:#000;
+  box-shadow:inset 0 0 0 2px #000,0 0 0 1px rgba(255,255,255,.1)}
+.postazione__schermo :is(img,video){width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.postazione__schermo::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(125deg,rgba(255,255,255,.13) 0%,rgba(255,255,255,0) 32%),linear-gradient(180deg,transparent 70%,rgba(10,10,18,.55))}
+/* la targhetta con l'orario */
+.postazione__targa{margin-top:12px;padding:14px 16px 12px;border-radius:14px;background:linear-gradient(180deg,#fbfaf7,var(--boiserie));color:#15152a;text-align:center;
+  box-shadow:0 2px 0 #c9c6d6,0 10px 24px -8px rgba(244,242,238,.3)}
+.postazione__titolo{margin:0;font:600 .82rem/1.3 var(--head);letter-spacing:.06em;text-transform:uppercase;color:#4a4a66}
+.postazione__titolo span{color:var(--rosso)}
+.orario{display:grid;justify-items:center;margin:8px 0 0}
+.orario__giorni{font:600 .95rem/1.2 var(--body);color:#4a4a66}
+.orario__ore{font:600 clamp(2.1rem,10vw,2.9rem)/1.05 var(--head);letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
+.stato{grid-column:1;margin-top:6px;font:700 1rem/1.2 var(--body)}
+.stato--aperto{color:#0d7a45}
+.stato--aperto::before{content:"";display:inline-block;width:.62em;height:.62em;margin-right:.45em;border-radius:50%;background:#16a35f;box-shadow:0 0 0 3px rgba(22,163,95,.22)}
+.stato--chiuso{color:#4a4a66}
+/* la pulsantiera */
+.postazione__tasti{display:grid;gap:10px;margin-top:12px}
+.tasto{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:14px;min-height:66px;padding:10px 18px;border-radius:16px;text-decoration:none;
+  transition:transform .15s,filter .15s}
+.tasto svg{grid-row:span 2;width:28px;height:28px}
+.tasto__et{font:600 .9rem/1.25 var(--body);opacity:.85}
+.tasto__val{font:600 1.3rem/1.15 var(--head);letter-spacing:-.01em;white-space:nowrap}
+.tasto--tel{background:linear-gradient(180deg,#fff3dc,var(--caldo));color:var(--on-accent);box-shadow:0 3px 0 #b8935a,0 12px 24px -10px rgba(255,214,150,.75)}
+.tasto--strada{background:linear-gradient(135deg,var(--blu),var(--viola));color:#fff;box-shadow:0 3px 0 #3b2fa8,0 12px 24px -10px rgba(110,90,255,.85)}
+.tasto:hover{filter:brightness(1.08)}
+.tasto:active{transform:translateY(2px)}
+
+@media (min-width:980px){
+  .apertura{padding:48px max(var(--gutter),calc((100% - var(--max))/2)) 72px}
+  .fila{grid-template-columns:1fr minmax(0,460px) 1fr;align-items:end;gap:34px}
+  .postazione--penombra{display:block;max-width:300px;opacity:.5;transform:translateY(-10px);filter:saturate(.7)}
+  .postazione--penombra .postazione__cappello{height:72px}
+  .postazione--penombra .postazione__schermo{aspect-ratio:3/4}
+  .postazione__base{height:90px;margin-top:12px;border-radius:12px;background:linear-gradient(180deg,#15152c,#0b0b16);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+  .postazione--penombra:first-child{justify-self:end}
+  .postazione--penombra:last-child{justify-self:start}
+}
+
+/* Sezioni */
+.section{padding:clamp(60px,9vw,112px) 0}
+.servizio{background:linear-gradient(180deg,var(--laccato),var(--notte))}
+.servizio__testa{max-width:720px}
+.servizio__testa p:not(.lead){color:var(--muted)}
+.tasti-servizio{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ts{position:relative;display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:start;padding:20px 20px 22px;border-radius:20px;background:var(--pannello)}
+.ts__icona{grid-row:span 2;width:52px;height:52px;padding:12px;border-radius:50%;background:rgba(61,107,255,.16);color:#b8c6ff;box-shadow:inset 0 0 0 1px rgba(95,230,255,.35)}
+.ts--caldo .ts__icona{background:var(--caldo);color:var(--on-accent);box-shadow:0 0 0 4px rgba(255,233,194,.16)}
+.ts h3{margin:4px 0 2px;font:600 1.05rem/1.3 var(--head)}
+.ts p{margin:0;color:var(--muted);font-size:1.02rem;line-height:1.5}
+@media (max-width:900px){.tasti-servizio{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.tasti-servizio{grid-template-columns:1fr;gap:10px}.ts{padding:16px}}
+
+.sala{background:var(--notte)}
+.sala__intro{margin:14px 0 0;max-width:56ch;color:var(--muted);font-size:1.15rem}
+.schermi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.schermo{position:relative;margin:0;border-radius:18px;overflow:hidden;background:#000;aspect-ratio:3/2}
+.schermo img{width:100%;height:100%;object-fit:cover}
+.schermo--grande{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.schermo figcaption{position:absolute;left:12px;bottom:12px;padding:6px 14px;border-radius:999px;background:rgba(10,10,18,.82);font:600 .95rem/1.2 var(--body);color:#fff}
+.schermo::before{z-index:1}
+@media (max-width:760px){.schermi{grid-template-columns:1fr 1fr;gap:10px}.schermo--grande{grid-column:span 2;grid-row:auto;aspect-ratio:3/2}}
+.sala__sotto{margin:64px 0 0;font:600 1.3rem/1.3 var(--head);color:var(--caldo)}
+.tavole{margin-top:20px}
+.tavola .illu{border-radius:18px;filter:drop-shadow(0 0 1px rgba(169,187,255,.6))}
+.tavola .illu .t{filter:drop-shadow(0 0 2px rgba(110,140,255,.7))}
+.tavola figcaption strong{font:600 1.05rem/1.3 var(--head)}
+
+.dove{background:var(--pavimento),var(--laccato)}
+.dove__grid{align-items:center}
+.info{position:relative;padding:8px 24px;border-radius:20px;background:var(--pannello)}
+.info__riga:last-child{border-bottom:0}
+.info dt{font:600 .85rem/1.6 var(--head);letter-spacing:.04em;text-transform:uppercase;color:var(--caldo)}
+.info dd{font-size:1.1rem}
+.info__hours{font:600 1.7rem/1.2 var(--head)}
+.dove__maps{min-height:60px}
+.dove__disegno .illu{border-radius:20px}
+.dove__disegno .illu .t{filter:drop-shadow(0 0 2px rgba(110,140,255,.7))}
+
+/* Natale */
+.feste{padding:clamp(56px,8vw,96px) var(--gutter);background:var(--laccato)}
+.feste__in{position:relative;padding:48px 22px 32px;border-radius:24px;background:var(--pannello)}
+.feste .lights{top:-12px;height:54px}
+.feste__lead{color:var(--muted)}
+.feste__hours{border-radius:14px;background:var(--caldo);color:var(--on-accent);font-weight:700}
+.feste__hours strong{font:600 2.2rem/1 var(--head)}
+
+/* Piè di pagina */
+.footer{background:var(--bg-alt);color:#c9c9dd;box-shadow:0 -1px 0 rgba(95,230,255,.2)}
+.footer__logo--light{display:block}.footer__logo--dark{display:none}
+.footer__18{color:#fff}
+.footer a{color:#fff}
+
+/* Pagine di testo */
+.doc h1,.doc h2{font-family:var(--head);font-weight:600}
+.doc a:not(.btn){color:var(--caldo)}
+.doc .box{border-radius:16px;border-color:var(--line)}
+
+/* Avviso età */
+.agegate{background:rgba(5,5,12,.9)}
+.agegate__box{position:relative;border-radius:24px;background:var(--pannello)}
+.agegate__logo--light{display:block}.agegate__logo--dark{display:none}
+.agegate h2{font:600 1.6rem/1.25 var(--head)}
+.agegate p{color:var(--muted)}
+.agegate .btn--outline{color:#fff}
+.avviso{background:var(--caldo);color:var(--on-accent)}
+
+@media (prefers-reduced-motion:no-preference){
+  .postazione--accesa .postazione__cappello{animation:accensione 1.6s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes accensione{0%{filter:brightness(.3)}35%{filter:brightness(1.3)}50%{filter:brightness(.7)}100%{filter:none}}
+}
+.feste__hours strong{white-space:nowrap}
+@media (max-width:760px){.schermi .schermo:last-child{grid-column:span 2}}
+@media (min-width:1200px){.fila{grid-template-columns:1fr minmax(0,500px) 1fr}.postazione--accesa{max-width:500px}.postazione--penombra{max-width:320px}}

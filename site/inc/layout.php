@@ -41,8 +41,8 @@ function gp_testa(string $titolo, string $descr, string $percorso = '/', bool $i
                   'postalCode' => GP['cap'], 'addressRegion' => GP['prov'], 'addressCountry' => 'IT'],
   ];
   if ($o = gp_orario_schema($S['orario'])) $schema['openingHours'] = $o;
-  $colore = ['avorio' => '#f3f2ee', 'notte' => '#151515', 'moderno' => '#e6e6e3', 'sera' => '#17132f'][$S['stile']];
-  $font = ['avorio' => 'marcellus-latin-400-normal', 'notte' => 'archivo-narrow-latin-600-normal', 'moderno' => 'barlow-condensed-latin-700-normal', 'sera' => 'jost-latin-300-normal'][$S['stile']];
+  $colore = '#0a0a12';
+  $font = 'unbounded-latin-600-normal';
   ?><!doctype html>
 <html lang="it" data-stile="<?= e($S['stile']) ?>"<?= $classi ? ' class="' . e($classi) . '"' : '' ?>>
 <head>
@@ -61,9 +61,9 @@ function gp_testa(string $titolo, string $descr, string $percorso = '/', bool $i
   <meta property="og:image" content="<?= e(GP['dominio']) ?>/foto/accoglienza.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/<?= $font ?>.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/brand.css?v=6">
-  <link rel="stylesheet" href="/assets/style.css?v=6">
-  <link rel="stylesheet" href="/assets/temi/<?= e($S['stile']) ?>.css?v=6">
+  <link rel="stylesheet" href="/assets/brand.css?v=7">
+  <link rel="stylesheet" href="/assets/style.css?v=7">
+  <link rel="stylesheet" href="/assets/temi/<?= e($S['stile']) ?>.css?v=7">
   <script type="application/ld+json"><?= json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
 </head>
 <body>
@@ -102,6 +102,10 @@ function gp_header(bool $home = true): void {
     <symbol id="i-relax" viewBox="0 0 24 24"><path d="M6 11V7.5A2.5 2.5 0 0 1 8.5 5h7A2.5 2.5 0 0 1 18 7.5V11M4.5 11A1.5 1.5 0 0 1 6 12.5V14h12v-1.5a1.5 1.5 0 1 1 3 0V18H3v-5.5A1.5 1.5 0 0 1 4.5 11ZM5 18v2M19 18v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-vlt" viewBox="0 0 24 24"><path d="M7 3h10a1 1 0 0 1 1 1v17H6V4a1 1 0 0 1 1-1Zm1.5 3h7v6h-7zM8.5 15h7M5 21h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol>
     <symbol id="i-slot" viewBox="0 0 24 24"><path d="M4 6h13v14H4zM7 10h7v5H7zM10.5 10v5M17 9h1.5a1.5 1.5 0 0 1 1.5 1.5V12M20 7.5V12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="20" cy="6" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="i-persona" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20.5c.6-4 3.4-6.5 7-6.5s6.4 2.5 7 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-clima" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-nofumo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.6 5.6l12.8 12.8M6.5 13.5h7v2.5h-7zM16 13.5h1.5V16H16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-vassoio" viewBox="0 0 24 24"><path d="M3 17h18M4.5 17a7.5 7.5 0 0 1 15 0M12 7.5V6M10.5 6h3M2.5 20h19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-p" viewBox="0 0 24 24"><path d="M9 19V5h4.5a4 4 0 0 1 0 8H9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></symbol>
   </svg>
 
@@ -111,9 +115,8 @@ function gp_header(bool $home = true): void {
       <img class="nav__logo nav__logo--dark" src="/assets/logo.svg" alt="" width="105" height="56">
     </a>
     <nav class="nav__links" aria-label="Sezioni">
-      <a href="<?= $h ?>#gestione">Nuova gestione</a>
+      <a href="<?= $h ?>#servizio">Il servizio</a>
       <a href="<?= $h ?>#sala">La sala</a>
-      <a href="<?= $h ?>#galleria">Foto</a>
       <a href="<?= $h ?>#dove">Dove siamo</a>
     </nav>
     <p class="nav__hours"><span><?= e($S['giorni']) ?></span> <?= e($S['orario']) ?></p>
@@ -150,7 +153,7 @@ function gp_footer(): void {
       </div>
     </div>
   </footer>
-  <script src="/assets/main.js?v=6" defer></script>
+  <script src="/assets/main.js?v=7" defer></script>
 </body>
 </html>
 <?php
