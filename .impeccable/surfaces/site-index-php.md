@@ -12,7 +12,7 @@ related_targets: ["site/privacy.php","site/cookie.php","site/404.php"]
 - Audience: adulti anche anziani, quasi sempre da telefono, spesso di sera prima di uscire.
 - Job: orario, stato aperto/chiuso, telefono e strada in un colpo d'occhio; poi capire che ambiente è.
 - Proof: solo le foto vere in `site/foto/`; fatti di PRODUCT.md. Nessuna vincita, nessun importo, nessun muro delle vincite (deciso dal titolare).
-- Constraints: logo L1 intoccabile; testi legali e dati societari invariati; CSP: niente esterno; tre stili selezionabili dal pannello + Natale on/off; stessa struttura HTML per i quattro stili, il mondo lo fa il CSS del tema.
+- Constraints: logo L1 intoccabile; testi legali e dati societari invariati; CSP: niente esterno; quattro stili selezionabili dal pannello + Natale on/off; stessa struttura HTML per i quattro stili, il mondo lo fa il CSS del tema.
 - Decisione utente: look molto diversi, uno per stile. avorio = Boiserie; notte = Bacheca del bar; moderno = Cartelli stradali; sera = Sala di sera (aggiunto dopo il video del titolare: «create un sito coerente con la sala allo stato attuale», foto tratte dal video).
 - Open decisions: nessuna.
 
