@@ -36,7 +36,7 @@ function gp_testa(string $titolo, string $descr, string $percorso = '/', bool $i
   $schema = [
     '@context' => 'https://schema.org', '@type' => 'EntertainmentBusiness', 'name' => GP['nome'],
     'url' => GP['dominio'] . '/', 'telephone' => GP['tel_link'], 'email' => GP['email'],
-    'image' => GP['dominio'] . '/foto/sera-soffitto.jpg',
+    'image' => GP['dominio'] . '/foto/accoglienza.jpg',
     'address' => ['@type' => 'PostalAddress', 'streetAddress' => GP['via'] . ', ' . GP['centro'], 'addressLocality' => GP['citta'],
                   'postalCode' => GP['cap'], 'addressRegion' => GP['prov'], 'addressCountry' => 'IT'],
   ];
@@ -58,12 +58,12 @@ function gp_testa(string $titolo, string $descr, string $percorso = '/', bool $i
   <meta property="og:type" content="website">
   <meta property="og:locale" content="it_IT">
   <meta property="og:url" content="<?= e(GP['dominio'] . $percorso) ?>">
-  <meta property="og:image" content="<?= e(GP['dominio']) ?>/foto/sera-soffitto.jpg">
+  <meta property="og:image" content="<?= e(GP['dominio']) ?>/foto/accoglienza.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/<?= $font ?>.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/brand.css?v=5">
-  <link rel="stylesheet" href="/assets/style.css?v=5">
-  <link rel="stylesheet" href="/assets/temi/<?= e($S['stile']) ?>.css?v=5">
+  <link rel="stylesheet" href="/assets/brand.css?v=6">
+  <link rel="stylesheet" href="/assets/style.css?v=6">
+  <link rel="stylesheet" href="/assets/temi/<?= e($S['stile']) ?>.css?v=6">
   <script type="application/ld+json"><?= json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
 </head>
 <body>
@@ -150,7 +150,7 @@ function gp_footer(): void {
       </div>
     </div>
   </footer>
-  <script src="/assets/main.js?v=5" defer></script>
+  <script src="/assets/main.js?v=6" defer></script>
 </body>
 </html>
 <?php

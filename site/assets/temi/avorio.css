@@ -83,7 +83,7 @@ body{background:var(--intonaco)}
 @media (min-width:900px){
   .apertura{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;min-height:min(780px,calc(100svh - 70px))}
   .apertura__foto{order:2;margin:0;border:0;aspect-ratio:auto;box-shadow:none}
-  .apertura__foto img{position:absolute;inset:0}
+  .apertura__foto :is(img,video){position:absolute;inset:0}
   .tabella{padding-top:40px;grid-template-rows:auto auto;align-content:center;grid-template-columns:1fr 1fr;column-gap:16px;padding-inline:max(var(--gutter),calc((100vw - var(--max))/2)) 40px}
   .tabella__insegna{grid-column:1/-1;width:340px}
   .tabella::after{grid-column:1/-1;grid-row:2;margin:24px 0 0}
@@ -155,3 +155,9 @@ body{background:var(--intonaco)}
 .riga--orario .riga__val,.riga--tel .riga__val,.nav__hours,.info__hours,.feste__hours strong{font-family:var(--body)!important;font-weight:300;letter-spacing:0;font-variant-numeric:lining-nums tabular-nums}
 .riga--orario .riga__val{font-size:clamp(2.6rem,12vw,3.4rem)}
 .nav__hours{font-weight:600}
+
+/* Tavole disegnate: matita grigia su carta, medaglione caldo, tappeto rosso */
+:root{--illu-fondo:#fbfaf7;--illu-tratto:#5f5850;--illu-luce:#fff3d6;--illu-rosso:#a3112a;--illu-blu:#8fa3d8;--illu-oro:#b8954a;--illu-bianco:#fff}
+.tavola .illu,.dove__disegno{padding:10px;background:var(--surface);box-shadow:var(--rilievo),0 10px 18px -12px rgba(60,48,36,.35)}
+.tavola figcaption strong{font:400 1.3rem/1.2 var(--head);letter-spacing:.04em}
+.dove__disegno{padding:12px;background:#fff}

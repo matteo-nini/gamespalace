@@ -37,7 +37,7 @@ body{background:var(--lavaggio) fixed,var(--notte);font-weight:400}
 /* Apertura: la foto della sala a tutta larghezza e il pannello luminoso dell'accoglienza */
 .apertura{display:grid;grid-template-columns:minmax(0,1fr)}
 .apertura__foto{grid-area:1/1;height:min(50svh,520px)}
-.apertura__foto img{object-position:50% 30%}
+.apertura__foto :is(img,video){object-position:50% 30%}
 .apertura__foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,19,47,.15) 0,rgba(23,19,47,.05) 40%,var(--notte) 100%)}
 .tabella{grid-area:2/1;margin:-110px var(--gutter) 0;padding:26px 22px 22px;border-radius:22px;z-index:3;
   background:linear-gradient(180deg,rgba(46,39,99,.94),rgba(35,29,77,.97));
@@ -65,7 +65,7 @@ body{background:var(--lavaggio) fixed,var(--notte);font-weight:400}
     padding-left:max(var(--gutter),calc((100vw - var(--max))/2));background:linear-gradient(180deg,#1d1840,var(--notte))}
   .apertura::before{content:"";position:absolute;left:0;right:0;top:0;height:34%;background:var(--stelle);-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent);pointer-events:none}
   .apertura__foto{grid-area:1/2;height:auto}
-  .apertura__foto img{position:absolute;inset:0;object-position:50% 40%}
+  .apertura__foto :is(img,video){position:absolute;inset:0;object-position:50% 40%}
   .apertura__foto::after{background:linear-gradient(90deg,var(--notte) 0,rgba(23,19,47,0) 28%)}
   .tabella{grid-area:1/1;align-self:center;margin:48px 40px 48px 0;max-width:540px;padding:36px 34px 30px}
 }
@@ -133,3 +133,8 @@ body{background:var(--lavaggio) fixed,var(--notte);font-weight:400}
 .agegate__logo--light{display:block}.agegate__logo--dark{display:none}
 .agegate p{color:var(--muted)}
 .avviso{background:var(--luce);color:var(--on-accent)}
+
+/* Tavole disegnate: linee lavanda sulle pareti della sera, luce del medaglione */
+:root{--illu-fondo:#231d4d;--illu-tratto:#d9d4ff;--illu-luce:#fff6e6;--illu-rosso:#ff5a6e;--illu-blu:#6a55e0;--illu-oro:#e8c76a;--illu-bianco:#2e2763}
+.tavola .illu,.dove__disegno .illu{border-radius:22px}
+.tavola figcaption strong{font-weight:500}

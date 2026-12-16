@@ -12,7 +12,10 @@ $orario_testo = preg_replace('/\s*[–-]\s*/u', ' alle ', $S['orario']);
   <main>
     <section class="apertura" aria-labelledby="apertura-titolo">
       <div class="apertura__foto">
-        <img src="/foto/sera-soffitto.jpg" alt="La sala di sera: il soffitto stellato, il bancone dell'accoglienza e in fondo il bar con il medaglione luminoso" width="720" height="1100" fetchpriority="high">
+        <video class="apertura__video" autoplay muted loop playsinline preload="metadata" poster="/foto/sala-loop.jpg" width="720" height="1100" aria-label="La sala di sera: il soffitto stellato, il bancone dell'accoglienza e in fondo il bar con il medaglione luminoso">
+          <source src="/assets/media/sala-loop.webm" type="video/webm">
+          <source src="/assets/media/sala-loop.mp4" type="video/mp4">
+        </video>
         <canvas class="snow" aria-hidden="true"></canvas>
       </div>
       <div class="tabella">
@@ -68,25 +71,25 @@ $orario_testo = preg_replace('/\s*[–-]\s*/u', ' alle ', $S['orario']);
         <h2 class="h2 sala__titolo" id="sala-title">In sala</h2>
         <ul class="servizi">
           <li class="servizio">
-            <img class="servizio__foto" src="/foto/sera-sala-vlt.jpg" alt="Una sala VLT, con le pareti bianche a pannelli e le luci blu della sera" width="720" height="1100" loading="lazy">
+            <img class="servizio__foto" src="/foto/sala-vlt.jpg" alt="Una sala VLT, con le pareti bianche a pannelli" width="1572" height="1050" loading="lazy">
             <svg class="servizio__icona" aria-hidden="true"><use href="#i-vlt"/></svg>
             <h3>Videolottery</h3>
             <p>Postazioni VLT in un ambiente curato, con personale sempre a disposizione.</p>
           </li>
           <li class="servizio">
-            <img class="servizio__foto" src="/foto/sera-postazioni.jpg" alt="Una fila di apparecchi con le sedute" width="720" height="1100" loading="lazy">
+            <img class="servizio__foto" src="/foto/slot.jpg" alt="Una fila di apparecchi con le sedute" width="1572" height="1050" loading="lazy">
             <svg class="servizio__icona" aria-hidden="true"><use href="#i-slot"/></svg>
             <h3>Slot</h3>
             <p>Apparecchi da intrattenimento in sale ordinate e luminose.</p>
           </li>
           <li class="servizio">
-            <img class="servizio__foto" src="/foto/sera-bar.jpg" alt="Il bar con il medaglione luminoso del logo sul bancone" width="720" height="1100" loading="lazy">
+            <img class="servizio__foto" src="/foto/bar.jpg" alt="Il bar con il medaglione luminoso del logo sul bancone" width="1572" height="1050" loading="lazy">
             <svg class="servizio__icona" aria-hidden="true"><use href="#i-bar"/></svg>
             <h3>Bar</h3>
             <p>Caffetteria, bibite e aperitivi serviti con cura.</p>
           </li>
           <li class="servizio">
-            <img class="servizio__foto" src="/foto/sera-salotto.jpg" alt="Il salotto con i divani bianchi capitonné" width="720" height="1100" loading="lazy">
+            <img class="servizio__foto" src="/foto/sala-relax.jpg" alt="L'area relax con la poltrona bianca" width="1572" height="1050" loading="lazy">
             <svg class="servizio__icona" aria-hidden="true"><use href="#i-relax"/></svg>
             <h3>Area relax</h3>
             <p>Poltrone e salotti per una pausa in tranquillità.</p>
@@ -104,12 +107,24 @@ $orario_testo = preg_replace('/\s*[–-]\s*/u', ' alle ', $S['orario']);
       <div class="wrap">
         <h2 class="h2" id="galleria-title">Le foto <span class="sub">della sala</span></h2>
         <div class="mosaic">
-          <figure class="mosaic__a"><img src="/foto/sera-accoglienza.jpg" alt="Il bancone dell'accoglienza con il medaglione del logo" width="720" height="1100" loading="lazy"><figcaption>Accoglienza</figcaption></figure>
-          <figure class="mosaic__b"><img src="/foto/sera-ingresso.jpg" alt="L'ingresso di sera, con il tappeto rosso davanti alla porta" width="530" height="1040" loading="lazy"><figcaption>Ingresso</figcaption></figure>
-          <figure class="mosaic__c"><img src="/foto/sera-bar.jpg" alt="Il bar" width="720" height="1100" loading="lazy"><figcaption>Bar</figcaption></figure>
-          <figure class="mosaic__d"><img src="/foto/sera-parete-logo.jpg" alt="La parete con il logo Games Palace e le cinque stelle" width="720" height="1100" loading="lazy"><figcaption>La parete del logo</figcaption></figure>
-          <figure class="mosaic__e"><img src="/foto/sera-sala-vlt.jpg" alt="Una sala VLT di sera" width="720" height="1100" loading="lazy"><figcaption>Sala VLT</figcaption></figure>
+          <figure class="mosaic__a"><img src="/foto/accoglienza.jpg" alt="L'accoglienza, con il bancone, i divani bianchi e il soffitto stellato" width="1572" height="1050" loading="lazy"><figcaption>Accoglienza</figcaption></figure>
+          <figure class="mosaic__b"><img src="/foto/ingresso.jpg" alt="La porta con il logo Games Palace inciso" width="1572" height="1050" loading="lazy"><figcaption>Ingresso</figcaption></figure>
+          <figure class="mosaic__c"><img src="/foto/corridoio.jpg" alt="Il passaggio tra le sale, con le finestre ad arco" width="1572" height="1050" loading="lazy"><figcaption>Passaggio tra le sale</figcaption></figure>
+          <figure class="mosaic__d"><img src="/foto/sala-vlt.jpg" alt="Una sala VLT" width="1572" height="1050" loading="lazy"><figcaption>Sala VLT</figcaption></figure>
+          <figure class="mosaic__e"><img src="/foto/logo-bancone.jpg" alt="Il medaglione luminoso con il logo sul bancone del bar" width="1572" height="1338" loading="lazy"><figcaption>Il medaglione del bar</figcaption></figure>
         </div>
+      </div>
+    </section>
+
+    <section class="section tavole-sez" aria-labelledby="tavole-title">
+      <div class="wrap">
+        <h2 class="h2" id="tavole-title">La sala oggi, <span class="sub">disegnata</span></h2>
+        <ul class="tavole">
+          <li><figure class="tavola"><?= file_get_contents(__DIR__ . '/assets/illustrazioni/bar.svg') ?><figcaption><strong>Il bar</strong>Il bancone a pannelli con il medaglione luminoso.</figcaption></figure></li>
+          <li><figure class="tavola"><?= file_get_contents(__DIR__ . '/assets/illustrazioni/salotto.svg') ?><figcaption><strong>Il salotto</strong>Divani bianchi capitonné per una pausa.</figcaption></figure></li>
+          <li><figure class="tavola"><?= file_get_contents(__DIR__ . '/assets/illustrazioni/sala-vlt.svg') ?><figcaption><strong>Le sale VLT</strong>Pareti a pannelli e, di sera, luce blu.</figcaption></figure></li>
+        </ul>
+        <p class="tavole__nota">Disegni ricavati dalle riprese della sala.</p>
       </div>
     </section>
 
@@ -126,7 +141,7 @@ $orario_testo = preg_replace('/\s*[–-]\s*/u', ' alle ', $S['orario']);
           <a class="btn btn--primary dove__maps" href="<?= e(GP['maps']) ?>" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-strada"/></svg> Apri in Google Maps</a>
         </div>
         <figure class="dove__photo">
-          <img src="/foto/sera-ingresso.jpg" alt="L'ingresso del Games Palace di sera, con il tappeto rosso" width="530" height="1040" loading="lazy">
+          <div class="dove__disegno"><?= file_get_contents(__DIR__ . '/assets/illustrazioni/ingresso.svg') ?></div>
         </figure>
       </div>
     </section>

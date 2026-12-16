@@ -54,7 +54,7 @@ a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
 /* ---------- Apertura: foto + tabella informazioni ---------- */
 .apertura{position:relative;isolation:isolate}
 .apertura__foto{position:relative;overflow:hidden}
-.apertura__foto img{width:100%;height:100%;object-fit:cover}
+.apertura__foto :is(img,video){width:100%;height:100%;object-fit:cover}
 .tabella{position:relative}
 .tabella__titolo{margin:0}
 .tabella__nome{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -136,6 +136,27 @@ a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
 .agegate p{margin:0 0 24px;color:var(--muted);font-size:1.05rem}
 .agegate__actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .agegate .btn{flex:1 1 180px}
+
+/* ---------- Tavole disegnate della sala (assets/illustrazioni, colori dal tema) ---------- */
+:root{--illu-fondo:var(--surface);--illu-tratto:var(--text);--illu-luce:#fff6e0;--illu-rosso:var(--accent);--illu-blu:#5b74d8;--illu-oro:#c9a24a;--illu-bianco:var(--surface)}
+.illu{display:block;width:100%;height:auto}
+.illu .fondo{fill:var(--illu-fondo)}
+.illu .t,.illu .tf{fill:none;stroke:var(--illu-tratto);stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.illu .t{stroke-width:1.6}
+.illu .tf{stroke-width:1;opacity:.6}
+.illu .luce,.illu .luce.t{fill:var(--illu-luce)}
+.illu .rosso,.illu .rosso.t{fill:var(--illu-rosso)}
+.illu .bianco,.illu .bianco.t{fill:var(--illu-bianco)}
+.illu .foglia,.illu .foglia.t{fill:var(--illu-fondo)}
+.illu .oro{fill:var(--illu-oro)}
+.illu .punto{fill:var(--illu-tratto)}
+.tavole{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
+.tavola{margin:0}
+.tavola figcaption{margin-top:10px;font-size:1rem;color:var(--muted)}
+.tavola figcaption strong{display:block;color:var(--text);font-size:1.15rem}
+.tavole__nota{margin:18px 0 0;font-size:.95rem;color:var(--muted)}
+@media (max-width:760px){.tavole{grid-template-columns:1fr}}
+.dove__disegno .illu{border-radius:inherit}
 
 /* ---------- Natale (attivo dal pannello) ---------- */
 .snow{display:none}

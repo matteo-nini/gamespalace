@@ -121,3 +121,8 @@
 .doc h1,.doc h2{font-family:var(--head);font-weight:700;text-transform:uppercase}
 .agegate__box{border-radius:16px;box-shadow:var(--filetto)}
 .agegate h2{font:700 2.2rem/1.05 var(--head);text-transform:uppercase}
+
+/* Tavole disegnate: tratto nero da segnaletica su pannello bianco */
+:root{--illu-fondo:#fff;--illu-tratto:#141414;--illu-luce:#ffe9a8;--illu-rosso:#c8102e;--illu-blu:#1d4f91;--illu-oro:#c8102e;--illu-bianco:#fff}
+.tavola .illu,.dove__disegno .illu{border-radius:14px;box-shadow:var(--filetto),var(--ombra);padding:8px;background:#fff}
+.tavola figcaption strong{font:700 1.4rem/1.1 var(--head);text-transform:uppercase}

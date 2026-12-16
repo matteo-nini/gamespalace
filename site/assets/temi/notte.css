@@ -135,3 +135,8 @@ body{background:var(--peluria),var(--scanalature),var(--feltro)}
 .agegate p{color:var(--muted)}
 .avviso{background:var(--rosso-pieno);color:#fff}
 .parola{white-space:nowrap}
+
+/* Tavole disegnate: gesso bianco sulla lavagna, nella cornice d'alluminio */
+:root{--illu-fondo:#1b1b1b;--illu-tratto:#f1eee6;--illu-luce:#f6f1e2;--illu-rosso:#ff5c6c;--illu-blu:#4a64e0;--illu-oro:#e8c76a;--illu-bianco:#1b1b1b}
+.tavola .illu,.dove__disegno .illu{border:8px solid transparent;border-image:var(--alluminio) 1;box-shadow:0 14px 30px -8px rgba(0,0,0,.75)}
+.tavola figcaption strong{font-family:var(--head);text-transform:uppercase;letter-spacing:.07em}
