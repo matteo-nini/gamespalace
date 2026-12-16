@@ -36,13 +36,13 @@ function gp_testa(string $titolo, string $descr, string $percorso = '/', bool $i
   $schema = [
     '@context' => 'https://schema.org', '@type' => 'EntertainmentBusiness', 'name' => GP['nome'],
     'url' => GP['dominio'] . '/', 'telephone' => GP['tel_link'], 'email' => GP['email'],
-    'image' => GP['dominio'] . '/foto/accoglienza.jpg',
+    'image' => GP['dominio'] . '/foto/sera-soffitto.jpg',
     'address' => ['@type' => 'PostalAddress', 'streetAddress' => GP['via'] . ', ' . GP['centro'], 'addressLocality' => GP['citta'],
                   'postalCode' => GP['cap'], 'addressRegion' => GP['prov'], 'addressCountry' => 'IT'],
   ];
   if ($o = gp_orario_schema($S['orario'])) $schema['openingHours'] = $o;
-  $colore = ['avorio' => '#f3f2ee', 'notte' => '#151515', 'moderno' => '#e6e6e3'][$S['stile']];
-  $font = ['avorio' => 'marcellus-latin-400-normal', 'notte' => 'archivo-narrow-latin-600-normal', 'moderno' => 'barlow-condensed-latin-700-normal'][$S['stile']];
+  $colore = ['avorio' => '#f3f2ee', 'notte' => '#151515', 'moderno' => '#e6e6e3', 'sera' => '#17132f'][$S['stile']];
+  $font = ['avorio' => 'marcellus-latin-400-normal', 'notte' => 'archivo-narrow-latin-600-normal', 'moderno' => 'barlow-condensed-latin-700-normal', 'sera' => 'jost-latin-300-normal'][$S['stile']];
   ?><!doctype html>
 <html lang="it" data-stile="<?= e($S['stile']) ?>"<?= $classi ? ' class="' . e($classi) . '"' : '' ?>>
 <head>
@@ -58,7 +58,7 @@ function gp_testa(string $titolo, string $descr, string $percorso = '/', bool $i
   <meta property="og:type" content="website">
   <meta property="og:locale" content="it_IT">
   <meta property="og:url" content="<?= e(GP['dominio'] . $percorso) ?>">
-  <meta property="og:image" content="<?= e(GP['dominio']) ?>/foto/accoglienza.jpg">
+  <meta property="og:image" content="<?= e(GP['dominio']) ?>/foto/sera-soffitto.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/<?= $font ?>.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/brand.css?v=5">

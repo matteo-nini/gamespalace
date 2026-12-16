@@ -19,7 +19,7 @@ input:focus{outline:2px solid #c9a24a;outline-offset:1px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:0 18px}
 @media (max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
-.stili{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:18px}
+.stili{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-bottom:18px}
 @media (max-width:860px){.stili{grid-template-columns:1fr}}
 .stile{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline;margin:0;padding:10px 12px 14px;border:2px solid #e2d6c0;cursor:pointer;font-weight:400;background:#fff}
 .stile:hover{border-color:#cfc3b0}
