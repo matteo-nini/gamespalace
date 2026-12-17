@@ -113,7 +113,7 @@ a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
 .agegate .btn{flex:1 1 180px}
 
 /* ---------- Tavole disegnate della sala (assets/illustrazioni, colori dal tema) ---------- */
-:root{--illu-fondo:var(--surface);--illu-tratto:var(--text);--illu-luce:#fff6e0;--illu-rosso:var(--accent);--illu-blu:#5b74d8;--illu-oro:#c9a24a;--illu-bianco:var(--surface)}
+:root{--illu-fondo:var(--surface);--illu-tratto:var(--text);--illu-luce:#fff6e0;--illu-rosso:var(--accent);--illu-blu:#c9a24a;--illu-oro:#c9a24a;--illu-bianco:var(--surface)}
 .illu{display:block;width:100%;height:auto}
 .illu .fondo{fill:var(--illu-fondo)}
 .illu .t,.illu .tf{fill:none;stroke:var(--illu-tratto);stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
