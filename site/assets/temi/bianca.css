@@ -1,32 +1,31 @@
 /* Stile «Sala bianca» (chiave: bianca)
-   La stessa sala delle postazioni, ma di giorno e com'è davvero alla base: pareti bianche a pannelli,
-   pavimento chiaro, sezioni bianche e pulite. Le postazioni restano nere laccate con i profili di luce. */
-@import url(luce.css?v=7);
+   La stessa sala delle postazioni, com'è alla base: pareti bianche a pannelli, pavimento chiaro,
+   sezioni bianche e pulite. Colori della sala: bianco, rosso del tappeto, oro delle stelle, nero delle postazioni. */
+@import url(luce.css?v=8);
 
 :root{
-  --muro:#f7f6f3;--muro-ombra:#eceae4;--legno:#e4e3e0;--inchiostro:#15152a;
-  --bg:var(--muro);--bg-alt:var(--muro-ombra);--surface:#fff;--text:var(--inchiostro);--muted:#50506a;--line:rgba(21,21,42,.12);
-  --accent:#3a2fb8;--accent-hover:#2a2190;--on-accent:#fff;--focus:#3d6bff;
-  --pavimento:radial-gradient(ellipse 60% 40% at 50% 100%,rgba(61,107,255,.16),transparent 70%);
+  --muro:#f8f6f2;--muro-ombra:#eeeae3;--pavimento-chiaro:#e7e3dc;--inchiostro:#1a1614;
+  --bg:var(--muro);--bg-alt:var(--muro-ombra);--surface:#fff;--text:var(--inchiostro);--muted:#5a524b;--line:rgba(26,22,20,.12);
+  --accent:var(--rosso);--accent-hover:var(--rosso-scuro);--on-accent:#fff;--focus:var(--rosso);
+  --pavimento:radial-gradient(ellipse 60% 40% at 50% 100%,rgba(201,162,74,.14),transparent 70%);
   --parete-img:url(../parete-chiara.svg);--parete-opacita:.09;
   color-scheme:light;
-  --illu-fondo:#fff;--illu-tratto:#3d6bff;--illu-luce:#ffe9c2;--illu-rosso:#c8102e;--illu-blu:#5b7cff;--illu-oro:#b8935a;--illu-bianco:#fff;
+  --illu-fondo:#fff;--illu-tratto:#2a2420;--illu-luce:#fbf1cf;--illu-rosso:#b3122e;--illu-blu:var(--oro);--illu-oro:var(--oro);--illu-bianco:#fff;
 }
 body{background:var(--muro);color:var(--text)}
-::selection{background:#3d6bff;color:#fff}
-.h2 .sub{color:#3a2fb8}
+::selection{background:var(--rosso);color:#fff}
+.h2 .sub{color:var(--rosso)}
 .lead{color:var(--text)}
 
-.nav{background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(61,107,255,.35),0 2px 0 rgba(138,92,255,.2)}
-.nav.is-scrolled{box-shadow:0 1px 0 rgba(61,107,255,.35),0 12px 28px -16px rgba(21,21,42,.35)}
+.nav{background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(201,162,74,.6)}
+.nav.is-scrolled{box-shadow:0 1px 0 rgba(201,162,74,.6),0 12px 28px -16px rgba(26,22,20,.3)}
 .nav__logo--light{display:none}.nav__logo--dark{display:block}
-.nav__links a:hover{color:#3a2fb8}
-.nav__hours span{color:#3a2fb8}
-.nav__tel{box-shadow:0 0 0 1px #e8cf9f,0 6px 16px -8px rgba(160,110,40,.6)}
+.nav__links a:hover{color:var(--rosso)}
+.nav__hours span{color:var(--rosso)}
 
-/* Apertura: la parete bianca a pannelli e il pavimento chiaro; le postazioni restano accese */
-.apertura{background:var(--pavimento),linear-gradient(180deg,#fff 0%,var(--muro) 62%,var(--legno) 62.2%,#d9d8d5 100%)}
-.postazione{box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 30px 50px -28px rgba(61,107,255,.5),0 22px 40px -22px rgba(21,21,42,.55)}
+/* Apertura: la parete bianca a pannelli e il pavimento chiaro; le postazioni restano nere e accese */
+.apertura{background:var(--pavimento),linear-gradient(180deg,#fff 0%,var(--muro) 62%,var(--pavimento-chiaro) 62.2%,#ddd8cf 100%)}
+.postazione{box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 30px 50px -28px rgba(201,162,74,.5),0 22px 40px -22px rgba(26,22,20,.5)}
 .postazione--penombra{opacity:1;filter:none}
 .postazione--penombra .postazione__schermo img{filter:brightness(.55) saturate(.6)}
 
@@ -35,39 +34,36 @@ body{background:var(--muro);color:var(--text)}
 
 .sala{background:var(--muro)}
 .sala__intro{color:var(--muted)}
-.sala__sotto{color:#3a2fb8}
-.schermo figcaption{background:rgba(255,255,255,.92);color:var(--inchiostro)}
-.tavola .illu{filter:none;box-shadow:0 12px 26px -18px rgba(21,21,42,.35)}
-.tavola .illu .t,.dove__disegno .illu .t{filter:drop-shadow(0 0 2px rgba(61,107,255,.45))}
+.sala__sotto{color:var(--rosso)}
+.schermo{border-color:var(--inchiostro)}
+.schermo figcaption{background:rgba(255,255,255,.94);color:var(--inchiostro)}
+.tavola .illu{box-shadow:inset 0 0 0 1px rgba(201,162,74,.45),0 12px 26px -18px rgba(26,22,20,.3)}
+.tavola .illu .t,.dove__disegno .illu .t{filter:none}
 
 .dove{background:#fff}
-.info{background:#fff;box-shadow:0 12px 26px -18px rgba(21,21,42,.35)}
-.info dt{color:#3a2fb8}
-.dove__maps{background:#3a2fb8;border-color:#3a2fb8;color:#fff}
-.dove__maps:hover{background:#2a2190;border-color:#2a2190}
-.dove__disegno .illu{box-shadow:0 12px 26px -18px rgba(21,21,42,.35)}
+.info{background:#fff}
+.info dt{color:var(--rosso)}
+.dove__maps{background:var(--rosso);border-color:var(--rosso);color:#fff}
+.dove__maps:hover{background:var(--rosso-scuro);border-color:var(--rosso-scuro)}
+.dove__disegno .illu{box-shadow:inset 0 0 0 1px rgba(201,162,74,.45),0 12px 26px -18px rgba(26,22,20,.3)}
 
 .feste{background:var(--muro)}
 .feste__in{background:#fff}
 .feste__lead{color:var(--muted)}
 
-.footer{background:var(--muro-ombra);color:#50506a;box-shadow:0 -1px 0 rgba(61,107,255,.3)}
+.footer{background:var(--muro-ombra);color:var(--muted);box-shadow:0 -1px 0 rgba(201,162,74,.6)}
 .footer__logo--light{display:none}.footer__logo--dark{display:block}
 .footer__18{color:var(--inchiostro)}
 .footer a{color:var(--inchiostro)}
 
-.doc a:not(.btn){color:#3a2fb8}
+.doc a:not(.btn){color:var(--rosso)}
 .doc .box{background:#fff}
 
-.agegate{background:rgba(21,21,42,.75)}
+.agegate{background:rgba(26,22,20,.75)}
 .agegate__box{background:#fff}
 .agegate__logo--light{display:none}.agegate__logo--dark{display:block}
 .agegate .btn--outline{color:var(--inchiostro)}
-.agegate .btn--primary{background:#3a2fb8;border-color:#3a2fb8;color:#fff}
-.avviso{background:#3a2fb8;color:#fff}
-/* la luce calda del bar resta con il testo scuro anche nello stile chiaro */
-.tasto--tel,.nav__tel,.feste__hours{color:#1a1206}
-.pulsantiera{background:linear-gradient(180deg,#191934,#10101f)}
-.schermo{border-color:#15152a}
-.info,.feste__in,.agegate__box{box-shadow:inset 0 0 0 1px rgba(61,107,255,.3),0 12px 26px -18px rgba(21,21,42,.35)}
+.avviso{background:var(--rosso);color:#fff}
+.tasto--tel,.nav__tel{color:#1a1206}
+.info,.feste__in,.agegate__box{box-shadow:inset 0 0 0 1px rgba(201,162,74,.55),0 12px 26px -18px rgba(26,22,20,.3)}
 @media (min-width:980px){.apertura::before{inset:0 0 38% 0}}

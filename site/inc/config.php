@@ -29,7 +29,7 @@ const GP = [
 ];
 
 const GP_STILI = [
-  'luce'   => ['nome' => 'Luce delle postazioni', 'descr' => 'La sala di sera: la postazione accesa con il logo, la sala sullo schermo, i profili di luce blu e viola.'],
+  'luce'   => ['nome' => 'Luce delle postazioni', 'descr' => 'La sala di sera: la postazione accesa con il logo, la sala sullo schermo, i profili dorati, il rosso del tappeto.'],
   'bianca' => ['nome' => 'Sala bianca',           'descr' => 'Pulito e chiaro, come la sala alla base: pareti bianche a pannelli, sezioni bianche, le postazioni accese.'],
 ];
 

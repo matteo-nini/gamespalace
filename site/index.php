@@ -114,7 +114,7 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
         <ul class="tavole">
           <li><figure class="tavola"><?= $disegno('bar') ?><figcaption><strong>Il bar</strong>Il bancone a pannelli con il medaglione luminoso.</figcaption></figure></li>
           <li><figure class="tavola"><?= $disegno('salotto') ?><figcaption><strong>Il salotto</strong>Divani bianchi capitonné per una pausa.</figcaption></figure></li>
-          <li><figure class="tavola"><?= $disegno('sala-vlt') ?><figcaption><strong>Le sale VLT</strong>Pareti a pannelli e, di sera, luce blu.</figcaption></figure></li>
+          <li><figure class="tavola"><?= $disegno('sala-vlt') ?><figcaption><strong>Le sale VLT</strong>Pareti a pannelli e postazioni accese.</figcaption></figure></li>
         </ul>
       </div>
     </section>

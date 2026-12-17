@@ -25,7 +25,7 @@ Sito informativo di Games Palace, sala VLT & Slot a Calcinaia (PI), Via del Tigl
 
 ## Operating Context
 
-- Il sito si gestisce da un pannello `/admin` protetto da password: stile grafico (tre temi), tema natalizio on/off, giorni e orario, avviso in evidenza, dati legali ADM e societari.
+- Il sito si gestisce da un pannello `/admin` protetto da password: stile grafico (due stili: «Luce delle postazioni» e «Sala bianca»), tema natalizio on/off, giorni e orario, avviso in evidenza, dati legali ADM e societari.
 - Hosting SiteGround (server UE), PHP senza database; impostazioni salvate in `site/dati/`.
 - Lo stesso marchio compare sui canali TV della sala (video in `video/`) e nelle firme email (`firma/`).
 
@@ -40,6 +40,7 @@ Sito informativo di Games Palace, sala VLT & Slot a Calcinaia (PI), Via del Tigl
 
 ## Brand Commitments
 
+- Colori della sala, confermati dal titolare: **bianco, rosso, oro e nero**. Niente blu né viola nel sito.
 - Nome: **Games Palace**. Logo L1, fedele all'insegna originale (`site/assets/logo.svg`, `logo-light.svg`, `simbolo.svg`).
 - Titolare: ALBA74 S.r.l., Via Bicocchi 1, 58022 Follonica (GR), P.IVA 01716330533. Concessionario: SNAITECH S.p.A.
 - Contatti: 0587 291514, info@gamespalace.it.
