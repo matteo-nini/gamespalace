@@ -1,7 +1,7 @@
 # Games Palace · Calcinaia
 
 Sito, video promo per i monitor in sala e firme email. Logo: **L1**, il logo originale ridisegnato. "Games" è in corsivo e la coda della G passa sopra la P, PALACE è tra due filetti e sotto c'è **VLT & SLOT**. I file sono in `site/assets/logo.svg` (sfondi chiari) e `logo-light.svg` (sfondi scuri). Le proposte sono in `brand/proposte-grafica/`.
-Video e firme usano tre stili (Avorio & Oro, Notte Bordeaux, Contemporaneo) con Cormorant Garamond e Montserrat.
+Le firme email usano tre stili (Avorio & Oro, Notte Bordeaux, Contemporaneo) con Cormorant Garamond e Montserrat; i video usano la linea grafica del sito.
 Il sito, ridisegnato a dicembre 2026, ha due stili selezionabili dal pannello (descritti in `DESIGN.md`), con la stessa struttura: in apertura una fila di postazioni della sala, quella centrale accesa con il logo, il video della sala, l'orario e i tasti Chiamate e Indicazioni.
 - **Luce delle postazioni** (`luce`): la sala di sera, laccato nero e profili di luce blu e viola.
 - **Sala bianca** (`bianca`): pulito e chiaro come la sala alla base, pareti bianche a pannelli; le postazioni restano accese.
@@ -51,8 +51,9 @@ Tre firme HTML per info@gamespalace.it, una per stile. Le istruzioni per Gmail, 
 Il logo è caricato dal sito (`/assets/firma/`), quindi compare solo dopo che il sito è online.
 
 ## Video — `video/`
-Ogni stile ha la sua cartella: `video/out/avorio/`, `video/out/notte/` e `video/out/moderno/`. Le scene sono le stesse, cambia solo la grafica.
-Lo stile si sceglie con `?stile=` sulle scene. `node render.mjs` genera tutti gli stili elencati in `videos.json` → `stili`. Per uno solo: `STILE=avorio node render.mjs`.
+I video usano la stessa linea grafica del sito, lo stile **luce** (nero, oro, rosso e bianco, caratteri Unbounded e Manrope): escono in `video/out/luce/`.
+Le cartelle `video/out/avorio/`, `video/out/notte/` e `video/out/moderno/` contengono i video della grafica precedente.
+Lo stile si sceglie con `?stile=` sulle scene. `node render.mjs` genera tutti gli stili elencati in `videos.json` → `stili` (oggi solo `luce`). Per uno solo: `STILE=luce node render.mjs`.
 
 ### Canali — `video/out/<stile>/TV-1.mp4` … `TV-5.mp4` e `BAR.mp4`
 Sei montaggi diversi da mettere **in loop**: cinque per i televisori della sala e uno per lo schermo del bar

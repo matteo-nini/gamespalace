@@ -217,3 +217,96 @@ body{font-family:var(--gp-sans);color:var(--gp-ivory)}
 .stile-moderno .frame::before{border-color:rgba(179,18,46,.6)}
 .stile-moderno .big{font-family:var(--gp-sans);font-style:normal;font-weight:800;font-size:150px}
 .stile-moderno .anno .big{font-size:120px}
+
+/* ---------------------------------------------------------------------
+   Stile «Luce delle postazioni» (?stile=luce) — la stessa linea grafica del sito:
+   nero caldo, profili dorati, rosso del tappeto, bianco; Unbounded per titoli e cifre, Manrope per i testi.
+   La scena è uno schermo di postazione: cornice dorata arrotondata, intestazione come il cappello illuminato,
+   fascia inferiore come lo schermo scuro con l'orario. */
+@font-face{font-family:"Unbounded";font-weight:600;src:url(../../site/assets/fonts/unbounded-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Unbounded";font-weight:400;src:url(../../site/assets/fonts/unbounded-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:600;src:url(../../site/assets/fonts/manrope-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;src:url(../../site/assets/fonts/manrope-latin-700-normal.woff2) format("woff2")}
+.stile-luce{--l-nero:#0b0a0a;--l-caldo:#141111;--l-oro:#c9a24a;--l-oro-chiaro:#ecd593;--l-oro-scuro:#94702a;--l-rosso:#b3122e;--l-rosso-scuro:#7d0a1f;--l-bianco:#f8f6f2;
+  --l-head:"Unbounded",sans-serif;--l-body:"Manrope",sans-serif;
+  --l-oro-grad:linear-gradient(180deg,#fbf1cf 0%,#ecd593 45%,#c9a24a 100%)}
+.stile-luce,.stile-luce body{background:var(--l-nero)}
+.stile-luce body{font-family:var(--l-body);color:var(--l-bianco)}
+.stile-luce .stage{background:radial-gradient(ellipse 70% 60% at 50% 105%,rgba(201,162,74,.22),transparent 70%),
+  radial-gradient(ellipse 40% 55% at 0% 95%,rgba(179,18,46,.28),transparent 70%),radial-gradient(ellipse 40% 55% at 100% 95%,rgba(179,18,46,.28),transparent 70%),
+  linear-gradient(180deg,var(--l-caldo),var(--l-nero) 80%)}
+/* cornice dello schermo: profilo dorato arrotondato dentro l'area sicura */
+.stile-luce .stage::after{content:"";position:absolute;left:30px;right:30px;top:30px;bottom:30px;z-index:28;pointer-events:none;border-radius:36px;
+  padding:3px;background:linear-gradient(170deg,#f6e6b4 0%,#c9a24a 35%,#94702a 70%,#ecd593 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.stile-luce .photo{opacity:.38;filter:saturate(.85) contrast(1.05) blur(4px)}
+.stile-luce .photo ~ .vignette{background:radial-gradient(ellipse at center,rgba(20,17,17,.55) 0%,rgba(11,10,10,.94) 78%)}
+.stile-luce .vignette{background:radial-gradient(ellipse at center,transparent 40%,rgba(11,10,10,.88) 100%)}
+.stile-luce .rays{background:repeating-conic-gradient(from 0deg,rgba(236,213,147,.06) 0deg 3deg,transparent 3deg 15deg)}
+.stile-luce .sparkles i{background:#fbf1cf;box-shadow:0 0 12px 3px rgba(201,162,74,.75)}
+/* intestazione: come il cappello illuminato della postazione */
+.stile-luce .topshade{height:230px;background:radial-gradient(ellipse 60% 120% at 50% 130%,rgba(179,18,46,.55),transparent 70%),linear-gradient(180deg,rgba(11,10,10,.97) 0%,rgba(11,10,10,.75) 65%,transparent 100%)}
+.stile-luce .topbar::after{left:0;right:0;bottom:-18px;height:2px;background:linear-gradient(90deg,transparent,#c9a24a 15%,#ecd593 50%,#c9a24a 85%,transparent)}
+.stile-luce .topbar__title b{font:600 46px/1 var(--l-head);letter-spacing:.02em;text-transform:none;color:var(--l-bianco);text-shadow:none}
+.stile-luce .topbar__title small{font:700 22px/1 var(--l-body);letter-spacing:.24em;color:var(--l-oro-chiaro)}
+/* fascia inferiore: lo schermo scuro con l'orario, filo d'oro sopra e sotto */
+.stile-luce .infobar{background:linear-gradient(180deg,#1f1a18,#0d0b0a);box-shadow:0 -2px 0 #c9a24a,0 2px 0 #94702a,0 -24px 50px rgba(0,0,0,.6)}
+.stile-luce .infobar small{font-family:var(--l-body);font-weight:700;letter-spacing:.22em;color:var(--l-oro-chiaro)}
+.stile-luce .infobar__hours b{font:600 56px/1 var(--l-head);letter-spacing:-.01em;color:#fff8ea}
+.stile-luce .infobar__addr b,.stile-luce .infobar__tel b{font-family:var(--l-body);font-weight:700;color:var(--l-bianco)}
+.stile-luce .infobar__sep{background:linear-gradient(180deg,transparent,#c9a24a,transparent)}
+.stile-luce .legal{font-family:var(--l-body);font-weight:600;color:#d8cfc2}
+.stile-luce .legal b{border-color:#c8102e;background:#fff;color:#111}
+.stile-luce .fadebox{background:var(--l-nero)}
+/* testi */
+.stile-luce .shine{background:linear-gradient(100deg,#94702a 0%,#c9a24a 20%,#fbf1cf 30%,#ecd593 40%,#c9a24a 60%,#ecd593 80%,#fbf1cf 90%,#c9a24a 100%);background-size:300% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.stile-luce .t-title{font-family:var(--l-head);font-weight:600;text-transform:none;letter-spacing:-.01em;line-height:1.06}
+.stile-luce .t-sub{font-family:var(--l-body);font-style:normal;font-weight:600;color:#e8dfd2}
+.stile-luce .t-tag{padding:14px 34px;border-radius:999px;background:radial-gradient(120% 150% at 50% 0%,#c8142f 0%,#b3122e 50%,#7d0a1f 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 0 0 1px rgba(236,213,147,.45);font-family:var(--l-body);font-weight:700;letter-spacing:.2em}
+.stile-luce .t-note{padding:20px 48px;border-radius:20px;background:radial-gradient(120% 150% at 50% 0%,#fbf1cf 0%,#ecd593 50%,#d4b05a 100%);color:#1a1206;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -10px 18px -10px rgba(120,85,20,.5),0 14px 30px -12px rgba(201,162,74,.6);font-family:var(--l-body);font-weight:700;letter-spacing:.16em}
+.stile-luce .t-points li{font-family:var(--l-body);font-weight:700}
+.stile-luce .t-points li::before{width:20px;height:20px;border-radius:50%;transform:none;background:#b3122e;box-shadow:0 0 0 4px rgba(201,162,74,.55)}
+.stile-luce .kicker{font-family:var(--l-body);font-weight:700;letter-spacing:.3em;color:var(--l-oro-chiaro)}
+.stile-luce .line{background:#c9a24a}
+.stile-luce .display{font-family:var(--l-head);text-transform:none;letter-spacing:0}
+.stile-luce .hour small{font-family:var(--l-body);font-weight:700;color:var(--l-oro-chiaro)}
+.stile-luce .hour b{font-family:var(--l-head);font-weight:600;color:#fff8ea}
+.stile-luce .bridge i{background:#c9a24a}
+/* foto: colori veri, senza viraggi */
+.stile-luce .bleed img{filter:saturate(.95) brightness(.82) contrast(1.03)}
+.stile-luce .bleed::after{background:linear-gradient(180deg,rgba(11,10,10,.1),rgba(11,10,10,.3))}
+.stile-luce .slide::after{background:linear-gradient(90deg,rgba(11,10,10,.92) 0%,rgba(11,10,10,.4) 55%,rgba(11,10,10,.08) 100%),linear-gradient(0deg,rgba(11,10,10,.6),transparent 40%)}
+.stile-luce .cap small{font-family:var(--l-body);font-weight:700;color:var(--l-oro-chiaro)}
+.stile-luce .cap b{font:600 92px/1.04 var(--l-head);color:#fff8ea}
+.stile-luce .cap span{font-family:var(--l-body);font-style:normal;font-weight:600;font-size:40px;color:#e8dfd2}
+/* pannelli, macchina dei rulli, jackpot, ticket, elenchi */
+.stile-luce .panel{background:linear-gradient(180deg,#1f1a18,#0d0b0a);border-color:#c9a24a;border-radius:28px;box-shadow:0 0 0 12px rgba(11,10,10,.7),0 40px 100px -30px rgba(201,162,74,.45)}
+.stile-luce .machine{border-radius:34px;background:linear-gradient(180deg,#25201e,#0d0b0a);box-shadow:0 0 0 4px #c9a24a,0 0 0 12px rgba(11,10,10,.7),0 50px 120px -30px rgba(179,18,46,.45)}
+.stile-luce .ticket__cap{border-radius:16px;background:radial-gradient(120% 150% at 50% 0%,#c8142f 0%,#b3122e 50%,#7d0a1f 100%);box-shadow:inset 0 0 0 1px rgba(236,213,147,.5)}
+.stile-luce .ticket__photo img{border-radius:10px;box-shadow:0 0 0 3px #c9a24a,0 30px 70px -20px rgba(0,0,0,.85)}
+.stile-luce .ticket__amount{font-family:var(--l-head);font-weight:600}
+.stile-luce .ticket__date{font-family:var(--l-body);font-style:normal;font-weight:600;color:#fff}
+.stile-luce .list li{border-radius:12px;background:rgba(255,255,255,.05);border-left-color:rgba(201,162,74,.5)}
+.stile-luce .list li.on{background:linear-gradient(90deg,rgba(179,18,46,.85),rgba(125,10,31,.85));border-left-color:#ecd593}
+.stile-luce .list li.on b{color:#fff}
+.stile-luce .info{font-family:var(--l-body);font-style:normal;font-weight:600;color:#e8dfd2}
+.stile-luce .hours{border-radius:18px;background:radial-gradient(120% 150% at 50% 0%,#fbf1cf 0%,#ecd593 50%,#d4b05a 100%);color:#1a1206;box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+.stile-luce .hours b,.stile-luce .hours small{color:#1a1206}
+.stile-luce .feste{font-family:var(--l-head);font-style:normal;font-weight:600;color:var(--l-oro-chiaro)}
+.stile-luce .frame{border-color:rgba(201,162,74,.6);border-radius:30px}
+.stile-luce .frame::before{border-color:rgba(201,162,74,.25);border-radius:24px}
+.stile-luce .big{font-family:var(--l-head);font-style:normal;font-weight:600}
+.stile-luce .lights svg path{stroke:#3a3127}
+/* misure per il carattere più largo dello stile «luce» */
+.stile-luce .hour b{font:600 138px/1 var(--l-head);letter-spacing:-.02em;color:#fff8ea}
+.stile-luce .ticket__amount{font:600 56px/1 var(--l-head);letter-spacing:-.01em}
+.stile-luce .ticket__date{font-size:30px}
+.stile-luce .win .strip div{font-family:var(--l-head);font-weight:600;font-size:130px;color:#fbf1cf}
+.stile-luce .coin::after{font-family:var(--l-head)}
+.stile-luce .sub{font-family:var(--l-head);font-weight:600;font-size:54px}
+.stile-luce .sub2{font-family:var(--l-body);font-weight:700}
+.stile-luce .list li span{font-family:var(--l-body);font-weight:600}
+.stile-luce .list li b{font-family:var(--l-head);font-weight:600;font-size:30px}

@@ -13,8 +13,8 @@
   var q = new URLSearchParams(location.search);
   var TEMA = q.has("tema") ? q.get("tema") : (I.tema || "");
   if (TEMA) document.body.classList.add("tema-" + TEMA);
-  // Stile grafico: avorio (chiaro), notte (Art Déco scuro), moderno (nero/bianco/rosso)
-  var STILE = q.get("stile") || I.stile || "notte";
+  // Stile grafico: luce (come il sito: nero, oro, rosso, bianco); restano avorio, notte, moderno per i video precedenti
+  var STILE = q.get("stile") || I.stile || "luce";
   document.documentElement.classList.add("stile-" + STILE);
   window.GP_STILE = STILE;
 
