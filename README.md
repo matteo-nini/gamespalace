@@ -5,6 +5,7 @@ Le firme email usano tre stili (Avorio & Oro, Notte Bordeaux, Contemporaneo) con
 Il sito, ridisegnato a dicembre 2026, ha due stili selezionabili dal pannello (descritti in `DESIGN.md`), con la stessa struttura: in apertura il logo, l'orario con «aperto ora», i tasti Chiamate e Indicazioni e il video della sala in un pannello incorniciato. Colori della sala: bianco, rosso, oro e nero.
 - **Luce delle postazioni** (`luce`): la sala di sera, fondo nero caldo con oro e rosso.
 - **Sala bianca** (`bianca`): pulito e chiaro come la sala alla base, pareti bianche a pannelli, rosso e oro.
+- **Automatico** (`auto`): chiaro di giorno e scuro dalla sera; cambia da solo all'alba e al tramonto di Calcinaia (`site/assets/tema.js`).
 Font: Unbounded e Manrope.
 
 Tutti i font sono inclusi in locale (`site/assets/fonts/`, licenze OFL accanto). Le foto della sala sono in `site/foto/`.
@@ -15,7 +16,7 @@ I dati fissi (indirizzo, telefono, società titolare) sono in `inc/config.php`.
 
 ### Pannello di gestione — `https://gamespalace.it/admin/`
 Si entra con una password. Dal pannello si gestiscono:
-- lo **stile del sito** (Luce delle postazioni, Sala bianca), con anteprima visibile solo a chi è collegato;
+- lo **stile del sito** (Luce delle postazioni, Automatico, Sala bianca), con anteprima visibile solo a chi è collegato;
 - il **tocco natalizio** (neve, luci, sezione «Buone Feste»);
 - **giorni e orario** di apertura, mostrati in tutto il sito;
 - un **avviso in evidenza** in cima alle pagine (per esempio gli orari delle feste);

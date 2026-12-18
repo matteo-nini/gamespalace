@@ -41,7 +41,7 @@ function gp_testa(string $titolo, string $descr, string $percorso = '/', bool $i
                   'postalCode' => GP['cap'], 'addressRegion' => GP['prov'], 'addressCountry' => 'IT'],
   ];
   if ($o = gp_orario_schema($S['orario'])) $schema['openingHours'] = $o;
-  $colore = ['luce' => '#0b0a0a', 'bianca' => '#f8f6f2'][$S['stile']] ?? '#0b0a0a';
+  $colore = ['luce' => '#0b0a0a', 'bianca' => '#f8f6f2', 'auto' => '#0b0a0a'][$S['stile']] ?? '#0b0a0a';
   $font = 'unbounded-latin-600-normal';
   ?><!doctype html>
 <html lang="it" data-stile="<?= e($S['stile']) ?>"<?= $classi ? ' class="' . e($classi) . '"' : '' ?>>
@@ -62,7 +62,13 @@ function gp_testa(string $titolo, string $descr, string $percorso = '/', bool $i
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/<?= $font ?>.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css?v=9">
+  <?php if ($S['stile'] === 'auto'): ?>
+  <link rel="stylesheet" href="/assets/temi/luce.css?v=9">
+  <link rel="stylesheet" href="/assets/temi/bianca.css?v=9" id="tema-chiaro" media="not all">
+  <script src="/assets/tema.js?v=9"></script>
+  <?php else: ?>
   <link rel="stylesheet" href="/assets/temi/<?= e($S['stile']) ?>.css?v=9">
+  <?php endif ?>
   <script type="application/ld+json"><?= json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
 </head>
 <body>
