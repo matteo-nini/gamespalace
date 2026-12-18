@@ -16,7 +16,9 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
         <div class="postazione postazione--penombra" aria-hidden="true">
           <div class="postazione__cappello"><img src="/assets/logo-light.svg" alt="" width="210" height="112"></div>
           <div class="postazione__schermo"><img src="/foto/logo-bancone.jpg" alt="" width="1572" height="1338" loading="lazy"></div>
+          <div class="postazione__schermo2"></div>
           <div class="postazione__tasti postazione__tasti--spenti"><span class="tasto tasto--spento"></span><span class="tasto tasto--spento"></span></div>
+          <div class="postazione__base"></div>
         </div>
 
         <div class="postazione postazione--accesa">
@@ -47,12 +49,15 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
               <strong class="tasto__val">Indicazioni</strong>
             </a>
           </div>
+          <div class="postazione__base"></div>
         </div>
 
         <div class="postazione postazione--penombra" aria-hidden="true">
           <div class="postazione__cappello"><img src="/assets/logo-light.svg" alt="" width="210" height="112"></div>
           <div class="postazione__schermo"><img src="/foto/sala-relax.jpg" alt="" width="1572" height="1050" loading="lazy"></div>
+          <div class="postazione__schermo2"></div>
           <div class="postazione__tasti postazione__tasti--spenti"><span class="tasto tasto--spento"></span><span class="tasto tasto--spento"></span></div>
+          <div class="postazione__base"></div>
         </div>
       </div>
     </section>

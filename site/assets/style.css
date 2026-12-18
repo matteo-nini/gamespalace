@@ -123,7 +123,8 @@ a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
 .illu .rosso,.illu .rosso.t{fill:var(--illu-rosso)}
 .illu .bianco,.illu .bianco.t{fill:var(--illu-bianco)}
 .illu .foglia,.illu .foglia.t{fill:var(--illu-fondo)}
-.illu .oro{fill:var(--illu-oro)}
+.illu .oro,.illu .stella{fill:var(--illu-oro)}
+.illu .oro-filo{fill:none;stroke:var(--illu-oro);stroke-width:1.2;vector-effect:non-scaling-stroke;opacity:.85}
 .illu .punto{fill:var(--illu-tratto)}
 .tavole{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
 .tavola{margin:0}
