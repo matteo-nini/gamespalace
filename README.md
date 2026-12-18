@@ -2,9 +2,9 @@
 
 Sito, video promo per i monitor in sala e firme email. Logo: **L1**, il logo originale ridisegnato. "Games" è in corsivo e la coda della G passa sopra la P, PALACE è tra due filetti e sotto c'è **VLT & SLOT**. I file sono in `site/assets/logo.svg` (sfondi chiari) e `logo-light.svg` (sfondi scuri). Le proposte sono in `brand/proposte-grafica/`.
 Le firme email usano tre stili (Avorio & Oro, Notte Bordeaux, Contemporaneo) con Cormorant Garamond e Montserrat; i video usano la linea grafica del sito.
-Il sito, ridisegnato a dicembre 2026, ha due stili selezionabili dal pannello (descritti in `DESIGN.md`), con la stessa struttura: in apertura una fila di postazioni della sala, quella centrale accesa con il logo, il video della sala, l'orario e i tasti Chiamate e Indicazioni.
-- **Luce delle postazioni** (`luce`): la sala di sera, laccato nero e profili di luce blu e viola.
-- **Sala bianca** (`bianca`): pulito e chiaro come la sala alla base, pareti bianche a pannelli; le postazioni restano accese.
+Il sito, ridisegnato a dicembre 2026, ha due stili selezionabili dal pannello (descritti in `DESIGN.md`), con la stessa struttura: in apertura il logo, l'orario con «aperto ora», i tasti Chiamate e Indicazioni e il video della sala in un pannello incorniciato. Colori della sala: bianco, rosso, oro e nero.
+- **Luce delle postazioni** (`luce`): la sala di sera, fondo nero caldo con oro e rosso.
+- **Sala bianca** (`bianca`): pulito e chiaro come la sala alla base, pareti bianche a pannelli, rosso e oro.
 Font: Unbounded e Manrope.
 
 Tutti i font sono inclusi in locale (`site/assets/fonts/`, licenze OFL accanto). Le foto della sala sono in `site/foto/`.
