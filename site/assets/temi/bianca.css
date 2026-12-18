@@ -1,6 +1,6 @@
 /* Stile «Sala bianca» (chiave: bianca)
    La stessa sala delle postazioni, com'è alla base: pareti bianche a pannelli, pavimento chiaro,
-   sezioni bianche e pulite. Colori della sala: bianco, rosso del tappeto, oro delle stelle, nero delle postazioni. */
+   sezioni bianche e pulite. Colori della sala: bianco, rosso del tappeto, oro delle stelle, nero. */
 @import url(luce.css?v=8);
 
 :root{
@@ -23,11 +23,8 @@ body{background:var(--muro);color:var(--text)}
 .nav__links a:hover{color:var(--rosso)}
 .nav__hours span{color:var(--rosso)}
 
-/* Apertura: la parete bianca a pannelli e il pavimento chiaro; le postazioni restano nere e accese */
+/* Apertura: la parete bianca a pannelli e il pavimento chiaro */
 .apertura{background:var(--pavimento),linear-gradient(180deg,#fff 0%,var(--muro) 62%,var(--pavimento-chiaro) 62.2%,#ddd8cf 100%)}
-.postazione{box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 30px 50px -28px rgba(201,162,74,.5),0 22px 40px -22px rgba(26,22,20,.5)}
-.postazione--penombra{opacity:1;filter:none}
-.postazione--penombra .postazione__schermo img{filter:brightness(.55) saturate(.6)}
 
 .servizio{background:#fff}
 .servizio__testa p:not(.lead){color:var(--muted)}
@@ -67,3 +64,11 @@ body{background:var(--muro);color:var(--text)}
 .tasto--tel,.nav__tel{color:#1a1206}
 .info,.feste__in,.agegate__box{box-shadow:inset 0 0 0 1px rgba(201,162,74,.55),0 12px 26px -18px rgba(26,22,20,.3)}
 @media (min-width:980px){.apertura::before{inset:0 0 38% 0}}
+
+/* Apertura chiara */
+.quadro{background:#fff;box-shadow:inset 0 0 0 1px rgba(201,162,74,.7),inset 0 0 0 6px #fff,inset 0 0 0 7px rgba(201,162,74,.35),0 24px 50px -30px rgba(26,22,20,.45)}
+.apertura__titolo span{color:var(--rosso)}
+.apertura .orario{border-top-color:rgba(201,162,74,.6)}
+.apertura .orario__ore{color:var(--inchiostro)}
+.stato--aperto{color:var(--rosso-scuro)}
+@media (max-width:979px){.apertura{background:linear-gradient(180deg,#fff 0%,var(--muro) 100%)}}

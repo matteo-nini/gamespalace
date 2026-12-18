@@ -12,32 +12,22 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
 ?>
   <main>
     <section class="apertura" aria-labelledby="apertura-titolo">
-      <div class="fila">
-        <div class="postazione postazione--penombra" aria-hidden="true">
-          <div class="postazione__cappello"><img src="/assets/logo-light.svg" alt="" width="210" height="112"></div>
-          <div class="postazione__schermo"><img src="/foto/logo-bancone.jpg" alt="" width="1572" height="1338" loading="lazy"></div>
-          <div class="postazione__schermo2"></div>
-          <div class="postazione__tasti postazione__tasti--spenti"><span class="tasto tasto--spento"></span><span class="tasto tasto--spento"></span></div>
-          <div class="postazione__base"></div>
-        </div>
-
-        <div class="postazione postazione--accesa">
-          <div class="postazione__cappello"><img src="/assets/logo-light.svg" alt="Games Palace" width="210" height="112"></div>
-          <div class="postazione__schermo">
-            <video class="apertura__video" autoplay muted loop playsinline preload="metadata" poster="/foto/sala-loop.jpg" width="720" height="1100" aria-label="La sala di sera: il soffitto stellato, il bancone dell'accoglienza e in fondo il bar con il medaglione luminoso">
-              <source src="/assets/media/sala-loop.webm" type="video/webm">
-              <source src="/assets/media/sala-loop.mp4" type="video/mp4">
-            </video>
-            <canvas class="snow" aria-hidden="true"></canvas>
-          </div>
-          <div class="postazione__targa">
-            <h1 class="postazione__titolo" id="apertura-titolo">Sala VLT &amp; Slot a Calcinaia, <span>aperti <?= e($giorni) ?></span></h1>
-            <p class="orario">
-              <strong class="orario__ore"><?= e($S['orario']) ?></strong>
-              <?php if ($ac): ?><span class="stato" data-apre="<?= e($ac[0]) ?>" data-chiude="<?= e($ac[1]) ?>" hidden></span><?php endif ?>
-            </p>
-          </div>
-          <div class="postazione__tasti">
+      <div class="apertura__in">
+        <figure class="quadro">
+          <video class="apertura__video" autoplay muted loop playsinline preload="metadata" poster="/foto/sala-loop.jpg" width="720" height="1100" aria-label="La sala di sera: il soffitto stellato, il bancone dell'accoglienza e in fondo il bar con il medaglione luminoso">
+            <source src="/assets/media/sala-loop.webm" type="video/webm">
+            <source src="/assets/media/sala-loop.mp4" type="video/mp4">
+          </video>
+          <canvas class="snow" aria-hidden="true"></canvas>
+        </figure>
+        <div class="apertura__testo">
+          <h1 class="apertura__titolo" id="apertura-titolo">Sala VLT &amp; Slot <span>a Calcinaia</span></h1>
+          <p class="orario">
+            <span class="orario__giorni">Aperti <?= e($giorni) ?></span>
+            <strong class="orario__ore"><?= e($S['orario']) ?></strong>
+            <?php if ($ac): ?><span class="stato" data-apre="<?= e($ac[0]) ?>" data-chiude="<?= e($ac[1]) ?>" hidden></span><?php endif ?>
+          </p>
+          <div class="apertura__tasti">
             <a class="tasto tasto--tel" href="tel:<?= GP['tel_link'] ?>">
               <svg aria-hidden="true"><use href="#i-tel"/></svg>
               <span class="tasto__et">Chiamate</span>
@@ -49,15 +39,6 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
               <strong class="tasto__val">Indicazioni</strong>
             </a>
           </div>
-          <div class="postazione__base"></div>
-        </div>
-
-        <div class="postazione postazione--penombra" aria-hidden="true">
-          <div class="postazione__cappello"><img src="/assets/logo-light.svg" alt="" width="210" height="112"></div>
-          <div class="postazione__schermo"><img src="/foto/sala-relax.jpg" alt="" width="1572" height="1050" loading="lazy"></div>
-          <div class="postazione__schermo2"></div>
-          <div class="postazione__tasti postazione__tasti--spenti"><span class="tasto tasto--spento"></span><span class="tasto tasto--spento"></span></div>
-          <div class="postazione__base"></div>
         </div>
       </div>
     </section>
