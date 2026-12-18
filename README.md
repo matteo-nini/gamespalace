@@ -51,9 +51,8 @@ Tre firme HTML per info@gamespalace.it, una per stile. Le istruzioni per Gmail, 
 Il logo è caricato dal sito (`/assets/firma/`), quindi compare solo dopo che il sito è online.
 
 ## Video — `video/`
-I video usano la stessa linea grafica del sito, lo stile **luce** (nero, oro, rosso e bianco, caratteri Unbounded e Manrope): escono in `video/out/luce/`.
-Le cartelle `video/out/avorio/`, `video/out/notte/` e `video/out/moderno/` contengono i video della grafica precedente.
-Lo stile si sceglie con `?stile=` sulle scene. `node render.mjs` genera tutti gli stili elencati in `videos.json` → `stili` (oggi solo `luce`). Per uno solo: `STILE=luce node render.mjs`.
+I video usano i due stili del sito: **bianca** (chiaro: bianco, rosso e oro) in `video/out/bianca/` e **luce** (scuro: nero, oro e rosso) in `video/out/luce/`, con i caratteri Unbounded e Manrope.
+Lo stile si sceglie con `?stile=` sulle scene. `node render.mjs` genera tutti gli stili elencati in `videos.json` → `stili`. Per uno solo: `STILE=bianca node render.mjs`.
 
 ### Canali — `video/out/<stile>/TV-1.mp4` … `TV-5.mp4` e `BAR.mp4`
 Sei montaggi diversi da mettere **in loop**: cinque per i televisori della sala e uno per lo schermo del bar
@@ -85,10 +84,10 @@ natale-auguri · natale-anno-nuovo · natale-feste · natale-brindisi
 Ogni canale ha sempre le scene orari e jackpot (in due versioni) e, durante le feste, gli auguri di Natale.
 
 ### Muro delle vincite — `video/out/<stile>/VINCITE.mp4` e `VINCITE-classico.mp4` (+ versioni da 1 ora)
-Canale per una TV dedicata: il muro delle vincite (ticket grande che cambia ogni ~4 s + elenco di tutte le vincite)
+Canale per una TV dedicata: il muro delle vincite (ticket grande che cambia ogni ~4 s + elenco di tutte le vincite; delle vincite si mostrano solo mese e anno, mai il giorno né l'ora)
 alternato a orari, jackpot e gioco responsabile. `VINCITE` è natalizio, `VINCITE-classico` è per dopo le feste.
 - **Solo ticket reali** pagati in sala, con la **foto del ticket** (`video/ticket/`, integrale e non oscurata,
-  ritagliata sul solo ticket) e sotto importo, data e ora in grande. Usare solo ticket già incassati.
+  ritagliata sul solo ticket) e sotto importo, mese e anno in grande. Usare solo ticket già incassati.
 - Per aggiungere o sostituire un ticket: foto ritagliata in `video/ticket/`, una riga in
   `video/scenes/contenuti.js` → `VINCITE` (il muro mostra i primi 5), poi `node render.mjs muro-vincite` e `node render.mjs canali`.
 - L'importo è quello del ticket incassato (credito residuo), non necessariamente la vincita netta: per questo

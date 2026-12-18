@@ -13,12 +13,12 @@
   var q = new URLSearchParams(location.search);
   var TEMA = q.has("tema") ? q.get("tema") : (I.tema || "");
   if (TEMA) document.body.classList.add("tema-" + TEMA);
-  // Stile grafico: luce (come il sito: nero, oro, rosso, bianco); restano avorio, notte, moderno per i video precedenti
+  // Stile grafico: i due stili del sito, luce (scuro: nero, oro, rosso) e bianca (chiaro: bianco, rosso, oro)
   var STILE = q.get("stile") || I.stile || "luce";
   document.documentElement.classList.add("stile-" + STILE);
   window.GP_STILE = STILE;
 
-  var LOGO = '<img class="logo" src="../../site/assets/' + (STILE === "avorio" ? "logo.svg" : "logo-light.svg") + '" alt="">';
+  var LOGO = '<img class="logo" src="../../site/assets/' + (STILE === "bianca" ? "logo.svg" : "logo-light.svg") + '" alt="">';
   document.querySelectorAll("[data-logo]").forEach(function (el) { el.innerHTML = LOGO; });
 
   // Cornice: logo + "Sala VLT & Slot" in alto, fascia rossa con orari/indirizzo/telefono, avvertenze legali.
