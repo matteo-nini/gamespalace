@@ -61,8 +61,8 @@ function gp_testa(string $titolo, string $descr, string $percorso = '/', bool $i
   <meta property="og:image" content="<?= e(GP['dominio']) ?>/foto/accoglienza.jpg">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/<?= $font ?>.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/style.css?v=8">
-  <link rel="stylesheet" href="/assets/temi/<?= e($S['stile']) ?>.css?v=8">
+  <link rel="stylesheet" href="/assets/style.css?v=9">
+  <link rel="stylesheet" href="/assets/temi/<?= e($S['stile']) ?>.css?v=9">
   <script type="application/ld+json"><?= json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
 </head>
 <body>
@@ -152,7 +152,7 @@ function gp_footer(): void {
       </div>
     </div>
   </footer>
-  <script src="/assets/main.js?v=8" defer></script>
+  <script src="/assets/main.js?v=9" defer></script>
 </body>
 </html>
 <?php

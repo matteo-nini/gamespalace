@@ -1,7 +1,7 @@
 /* Stile «Sala bianca» (chiave: bianca)
    La stessa sala delle postazioni, com'è alla base: pareti bianche a pannelli, pavimento chiaro,
    sezioni bianche e pulite. Colori della sala: bianco, rosso del tappeto, oro delle stelle, nero. */
-@import url(luce.css?v=8);
+@import url(luce.css?v=9);
 
 :root{
   --muro:#f8f6f2;--muro-ombra:#eeeae3;--pavimento-chiaro:#e7e3dc;--inchiostro:#1a1614;
