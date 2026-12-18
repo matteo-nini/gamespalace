@@ -37,7 +37,11 @@ a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
 
 /* ---------- Intestazione ---------- */
 .nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:20px;padding:10px max(var(--gutter),calc((100% - var(--max))/2));background:var(--bg);color:var(--text)}
-.nav__brand{margin-right:auto;display:flex}
+.nav__brand{margin-right:auto;display:flex;transition:opacity .35s,visibility .35s}
+/* sulla pagina iniziale il logo in alto compare solo quando quello grande dell'apertura è uscito dallo schermo */
+.nav--home .nav__brand{opacity:0;visibility:hidden}
+.nav--home.mostra-logo .nav__brand{opacity:1;visibility:visible}
+.nascosto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .nav__logo{height:48px;width:auto}
 .nav__logo--light{display:none}
 .nav__links{display:flex;gap:26px}

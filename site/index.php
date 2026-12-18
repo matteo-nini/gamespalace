@@ -21,7 +21,11 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
           <canvas class="snow" aria-hidden="true"></canvas>
         </figure>
         <div class="apertura__testo">
-          <h1 class="apertura__titolo" id="apertura-titolo">Sala VLT &amp; Slot <span>a Calcinaia</span></h1>
+          <h1 class="apertura__titolo" id="apertura-titolo">
+            <img class="apertura__logo apertura__logo--light" src="/assets/logo-light.svg" alt="Games Palace" width="527" height="280">
+            <img class="apertura__logo apertura__logo--dark" src="/assets/logo.svg" alt="" width="527" height="280">
+            <span class="nascosto">Sala VLT &amp; Slot a Calcinaia</span>
+          </h1>
           <p class="orario">
             <span class="orario__giorni">Aperti <?= e($giorni) ?></span>
             <strong class="orario__ore"><?= e($S['orario']) ?></strong>

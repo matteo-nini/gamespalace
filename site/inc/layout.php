@@ -108,7 +108,7 @@ function gp_header(bool $home = true): void {
     <symbol id="i-p" viewBox="0 0 24 24"><path d="M9 19V5h4.5a4 4 0 0 1 0 8H9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></symbol>
   </svg>
 
-  <header class="nav<?= $home ? '' : ' nav--pagina' ?>" id="top">
+  <header class="nav<?= $home ? ' nav--home' : ' nav--pagina' ?>" id="top">
     <a class="nav__brand" href="/" aria-label="Games Palace, pagina iniziale">
       <img class="nav__logo nav__logo--light" src="/assets/logo-light.svg" alt="" width="105" height="56">
       <img class="nav__logo nav__logo--dark" src="/assets/logo.svg" alt="" width="105" height="56">

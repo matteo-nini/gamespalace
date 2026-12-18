@@ -24,7 +24,7 @@ body{background:var(--muro);color:var(--text)}
 .nav__hours span{color:var(--rosso)}
 
 /* Apertura: la parete bianca a pannelli e il pavimento chiaro */
-.apertura{background:var(--pavimento),linear-gradient(180deg,#fff 0%,var(--muro) 62%,var(--pavimento-chiaro) 62.2%,#ddd8cf 100%)}
+.apertura{background:linear-gradient(180deg,#fff 0%,var(--muro) 100%)}
 
 .servizio{background:#fff}
 .servizio__testa p:not(.lead){color:var(--muted)}
@@ -67,8 +67,7 @@ body{background:var(--muro);color:var(--text)}
 
 /* Apertura chiara */
 .quadro{background:#fff;box-shadow:inset 0 0 0 1px rgba(201,162,74,.7),inset 0 0 0 6px #fff,inset 0 0 0 7px rgba(201,162,74,.35),0 24px 50px -30px rgba(26,22,20,.45)}
-.apertura__titolo span{color:var(--rosso)}
+.apertura__logo--light{display:none}.apertura__logo--dark{display:block}
 .apertura .orario{border-top-color:rgba(201,162,74,.6)}
 .apertura .orario__ore{color:var(--inchiostro)}
 .stato--aperto{color:var(--rosso-scuro)}
-@media (max-width:979px){.apertura{background:linear-gradient(180deg,#fff 0%,var(--muro) 100%)}}

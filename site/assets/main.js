@@ -24,7 +24,11 @@
   // Ombra sotto l'intestazione allo scroll
   var nav = document.querySelector(".nav");
   if (nav) {
-    var onScroll = function () { nav.classList.toggle("is-scrolled", window.scrollY > 24); };
+    var logoGrande = document.querySelector(".apertura__titolo");
+    var onScroll = function () {
+      nav.classList.toggle("is-scrolled", window.scrollY > 24);
+      if (logoGrande) nav.classList.toggle("mostra-logo", logoGrande.getBoundingClientRect().bottom < nav.offsetHeight);
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   }
