@@ -126,10 +126,17 @@ a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
 .illu .luce,.illu .luce.t{fill:var(--illu-luce)}
 .illu .rosso,.illu .rosso.t{fill:var(--illu-rosso)}
 .illu .bianco,.illu .bianco.t{fill:var(--illu-bianco)}
-.illu .foglia,.illu .foglia.t{fill:var(--illu-fondo)}
+.illu .foglia,.illu .foglia.t,.illu .pieno,.illu .pieno.t{fill:var(--illu-fondo)}
 .illu .oro,.illu .stella{fill:var(--illu-oro)}
 .illu .oro-filo{fill:none;stroke:var(--illu-oro);stroke-width:1.2;vector-effect:non-scaling-stroke;opacity:.85}
 .illu .punto{fill:var(--illu-tratto)}
+/* tema natalizio dentro i disegni: festone, fiocchi e alberello solo quando è attivo dal pannello */
+.illu .solo-natale{display:none}
+.natale .illu .solo-natale{display:inline}
+.illu .natale-festone{fill:none;stroke:#2f6b3f;stroke-width:2.4;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.illu .natale-rosso{fill:#c8102e}
+.illu .natale-luce{fill:#ffe9a8}
+.illu .natale-albero{fill:#2f6b3f;stroke:var(--illu-tratto);stroke-width:.8;vector-effect:non-scaling-stroke}
 .tavole{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
 .tavola{margin:0}
 .tavola figcaption{margin-top:10px;font-size:1rem;color:var(--muted)}

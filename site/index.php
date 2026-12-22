@@ -14,10 +14,7 @@ $disegno = fn(string $n): string => (string) file_get_contents(__DIR__ . '/asset
     <section class="apertura" aria-labelledby="apertura-titolo">
       <div class="apertura__in">
         <figure class="quadro">
-          <video class="apertura__video" autoplay muted loop playsinline preload="metadata" poster="/foto/sala-loop.jpg" width="720" height="1100" aria-label="La sala di sera: il soffitto stellato, il bancone dell'accoglienza e in fondo il bar con il medaglione luminoso">
-            <source src="/assets/media/sala-loop.webm" type="video/webm">
-            <source src="/assets/media/sala-loop.mp4" type="video/mp4">
-          </video>
+          <?= $disegno('sala-hero') ?>
           <canvas class="snow" aria-hidden="true"></canvas>
         </figure>
         <div class="apertura__testo">

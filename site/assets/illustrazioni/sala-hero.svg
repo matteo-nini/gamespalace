@@ -1,0 +1,299 @@
+<svg class="illu illu--sala" viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Disegno della sala Games Palace vista dall'ingresso: soffitto stellato, finestre ad arco, pareti a pannelli, in fondo il bar con il medaglione luminoso del logo, a sinistra l'accoglienza e a destra il divano bianco capitonné" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="sh-alone"><stop offset="0" style="stop-color:var(--illu-luce)"/><stop offset=".5" style="stop-color:var(--illu-luce);stop-opacity:.35"/><stop offset="1" style="stop-color:var(--illu-luce);stop-opacity:0"/></radialGradient><linearGradient id="sh-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--illu-oro);stop-opacity:.10"/><stop offset="1" style="stop-color:var(--illu-oro);stop-opacity:0"/></linearGradient><clipPath id="sh-pav"><path d="M0 430L232 300H408L640 430V480H0Z"/></clipPath><clipPath id="sh-cie"><path d="M196 0H444L378 158H262Z"/></clipPath></defs>
+<rect class="fondo" width="640" height="480"/>
+<path class="t" d="M0 64L232 158M640 64L408 158"/>
+<path class="t" d="M0 430L232 300M640 430L408 300"/>
+<path class="t" d="M232 158H408V300H232Z"/>
+<path class="tf" d="M0 74L232 163M640 74L408 163"/>
+<path class="tf" d="M196 0L262 158M444 0L378 158"/>
+<path d="M196 0H444L378 158H262Z" fill="url(#sh-cielo)"/>
+<circle class="stella" cx="331.7" cy="52.8" r="1.82"/>
+<circle class="stella" cx="389.6" cy="52.7" r="1.16"/>
+<circle class="stella" cx="322.7" cy="15.7" r="1.41"/>
+<circle class="stella" cx="273.9" cy="6.3" r="1.11"/>
+<circle class="stella" cx="391.9" cy="66.8" r="0.80"/>
+<circle class="stella" cx="301.7" cy="76.5" r="1.57"/>
+<circle class="stella" cx="339.4" cy="86.8" r="0.93"/>
+<circle class="stella" cx="377.1" cy="81.3" r="0.73"/>
+<circle class="stella" cx="246.5" cy="3.4" r="1.50"/>
+<circle class="stella" cx="368.8" cy="77.2" r="1.25"/>
+<circle class="stella" cx="387.6" cy="50.9" r="1.18"/>
+<circle class="stella" cx="320.0" cy="84.4" r="0.71"/>
+<circle class="stella" cx="276.7" cy="53.6" r="0.87"/>
+<circle class="stella" cx="290.6" cy="96.6" r="0.87"/>
+<circle class="stella" cx="231.7" cy="62.5" r="0.82"/>
+<circle class="stella" cx="390.2" cy="44.8" r="1.90"/>
+<circle class="stella" cx="205.7" cy="4.0" r="1.12"/>
+<circle class="stella" cx="415.7" cy="19.2" r="1.04"/>
+<circle class="stella" cx="413.0" cy="55.6" r="1.79"/>
+<circle class="stella" cx="333.3" cy="47.7" r="1.20"/>
+<circle class="stella" cx="285.9" cy="109.8" r="0.58"/>
+<circle class="stella" cx="216.5" cy="31.9" r="2.04"/>
+<circle class="stella" cx="262.1" cy="106.0" r="0.80"/>
+<circle class="stella" cx="242.0" cy="96.4" r="1.36"/>
+<circle class="stella" cx="273.2" cy="113.4" r="0.75"/>
+<circle class="stella" cx="259.2" cy="52.0" r="1.17"/>
+<circle class="stella" cx="296.7" cy="47.6" r="1.87"/>
+<circle class="stella" cx="262.6" cy="47.9" r="1.50"/>
+<circle class="stella" cx="383.8" cy="126.5" r="0.83"/>
+<circle class="stella" cx="266.3" cy="153.6" r="0.50"/>
+<circle class="stella" cx="392.1" cy="43.8" r="0.92"/>
+<circle class="stella" cx="235.8" cy="2.1" r="2.35"/>
+<circle class="stella" cx="379.8" cy="24.8" r="1.69"/>
+<circle class="stella" cx="304.1" cy="119.8" r="0.53"/>
+<circle class="stella" cx="339.4" cy="6.0" r="1.48"/>
+<circle class="stella" cx="288.5" cy="0.6" r="2.37"/>
+<circle class="stella" cx="340.3" cy="9.5" r="1.46"/>
+<circle class="stella" cx="277.5" cy="126.9" r="0.66"/>
+<circle class="stella" cx="262.0" cy="31.8" r="1.31"/>
+<circle class="stella" cx="266.5" cy="99.8" r="0.85"/>
+<circle class="stella" cx="301.8" cy="92.8" r="1.40"/>
+<circle class="stella" cx="306.3" cy="77.9" r="0.75"/>
+<circle class="stella" cx="322.9" cy="7.7" r="1.83"/>
+<circle class="stella" cx="365.3" cy="22.2" r="1.71"/>
+<circle class="stella" cx="401.0" cy="47.9" r="1.87"/>
+<circle class="stella" cx="250.1" cy="29.4" r="0.99"/>
+<circle class="stella" cx="315.2" cy="9.4" r="1.09"/>
+<circle class="stella" cx="410.5" cy="27.6" r="1.33"/>
+<circle class="stella" cx="254.1" cy="104.2" r="1.28"/>
+<circle class="stella" cx="233.5" cy="51.7" r="1.17"/>
+<circle class="stella" cx="326.7" cy="27.9" r="1.33"/>
+<circle class="stella" cx="235.1" cy="6.2" r="2.31"/>
+<circle class="stella" cx="338.0" cy="150.0" r="0.51"/>
+<circle class="stella" cx="394.9" cy="75.5" r="1.58"/>
+<circle class="stella" cx="345.5" cy="135.6" r="0.50"/>
+<circle class="stella" cx="352.6" cy="0.9" r="2.37"/>
+<circle class="stella" cx="275.3" cy="4.0" r="1.49"/>
+<circle class="stella" cx="272.7" cy="153.9" r="0.60"/>
+<circle class="stella" cx="381.9" cy="102.0" r="0.83"/>
+<circle class="stella" cx="380.5" cy="112.7" r="0.95"/>
+<circle class="stella" cx="313.7" cy="5.5" r="1.11"/>
+<circle class="stella" cx="309.0" cy="127.8" r="0.50"/>
+<circle class="stella" cx="329.8" cy="126.3" r="1.04"/>
+<circle class="stella" cx="219.9" cy="41.6" r="0.93"/>
+<circle class="stella" cx="352.9" cy="5.1" r="1.86"/>
+<circle class="stella" cx="350.1" cy="129.5" r="1.01"/>
+<circle class="stella" cx="343.8" cy="140.5" r="0.89"/>
+<circle class="stella" cx="386.8" cy="50.9" r="0.88"/>
+<circle class="stella" cx="322.7" cy="63.5" r="1.36"/>
+<circle class="stella" cx="316.7" cy="77.5" r="1.00"/>
+<circle class="stella" cx="274.1" cy="145.2" r="0.84"/>
+<circle class="stella" cx="212.7" cy="24.4" r="1.69"/>
+<circle class="stella" cx="345.8" cy="11.2" r="1.44"/>
+<circle class="stella" cx="296.0" cy="105.1" r="1.27"/>
+<circle class="stella" cx="270.9" cy="60.1" r="1.74"/>
+<circle class="stella" cx="270.0" cy="88.9" r="1.44"/>
+<circle class="stella" cx="356.7" cy="114.7" r="0.75"/>
+<circle class="stella" cx="304.8" cy="129.6" r="0.81"/>
+<circle class="stella" cx="238.0" cy="18.7" r="1.74"/>
+<circle class="stella" cx="368.4" cy="121.1" r="0.53"/>
+<circle class="stella" cx="293.2" cy="143.7" r="0.55"/>
+<circle class="stella" cx="313.3" cy="8.1" r="1.47"/>
+<circle class="stella" cx="303.6" cy="119.9" r="1.11"/>
+<circle class="stella" cx="355.6" cy="90.1" r="1.42"/>
+<circle class="stella" cx="389.8" cy="33.1" r="1.62"/>
+<circle class="stella" cx="259.1" cy="128.2" r="0.82"/>
+<circle class="stella" cx="285.7" cy="72.2" r="0.77"/>
+<circle class="stella" cx="303.9" cy="84.5" r="0.95"/>
+<circle class="stella" cx="398.8" cy="1.0" r="1.51"/>
+<circle class="stella" cx="364.0" cy="110.0" r="0.58"/>
+<circle class="stella" cx="345.6" cy="51.9" r="1.46"/>
+<circle class="stella" cx="341.9" cy="145.4" r="0.54"/>
+<circle class="stella" cx="285.6" cy="118.6" r="0.54"/>
+<circle class="stella" cx="325.3" cy="105.4" r="0.61"/>
+<circle class="stella" cx="268.2" cy="15.1" r="1.77"/>
+<circle class="stella" cx="402.2" cy="67.0" r="1.07"/>
+<circle class="stella" cx="379.4" cy="43.7" r="1.22"/>
+<circle class="stella" cx="421.8" cy="5.7" r="2.31"/>
+<circle class="stella" cx="309.2" cy="9.8" r="1.09"/>
+<circle class="stella" cx="334.1" cy="41.2" r="1.55"/>
+<circle class="stella" cx="349.4" cy="54.6" r="1.15"/>
+<circle class="stella" cx="405.8" cy="6.8" r="1.11"/>
+<circle class="stella" cx="409.6" cy="19.1" r="1.04"/>
+<circle class="stella" cx="324.3" cy="149.3" r="0.64"/>
+<circle class="stella" cx="367.8" cy="25.2" r="1.01"/>
+<circle class="stella" cx="232.8" cy="37.1" r="1.98"/>
+<circle class="stella" cx="303.5" cy="36.2" r="1.59"/>
+<circle class="stella" cx="229.8" cy="58.4" r="0.84"/>
+<circle class="stella" cx="227.5" cy="49.1" r="1.49"/>
+<circle class="stella" cx="387.6" cy="92.7" r="1.40"/>
+<circle class="stella" cx="323.8" cy="11.8" r="2.25"/>
+<circle class="stella" cx="319.1" cy="142.8" r="0.50"/>
+<circle class="stella" cx="310.8" cy="105.9" r="1.01"/>
+<circle class="stella" cx="328.6" cy="120.0" r="0.71"/>
+<circle class="stella" cx="384.1" cy="64.2" r="1.36"/>
+<circle class="stella" cx="294.7" cy="31.9" r="1.30"/>
+<circle class="stella" cx="243.1" cy="30.9" r="1.64"/>
+<circle class="stella" cx="266.4" cy="72.6" r="0.77"/>
+<circle class="stella" cx="339.9" cy="60.9" r="0.83"/>
+<circle class="stella" cx="236.0" cy="66.7" r="1.67"/>
+<path class="tf" d="M203.5 18.0H436.5"/>
+<path class="tf" d="M225.7 71.2H414.3"/>
+<path class="tf" d="M242.1 110.4H397.9"/>
+<g clip-path="url(#sh-pav)">
+<path class="tf" d="M-288.0 480L232.0 300"/>
+<path class="tf" d="M-240.0 480L240.0 300"/>
+<path class="tf" d="M-192.0 480L248.0 300"/>
+<path class="tf" d="M-144.0 480L256.0 300"/>
+<path class="tf" d="M-96.0 480L264.0 300"/>
+<path class="tf" d="M-48.0 480L272.0 300"/>
+<path class="tf" d="M0.0 480L280.0 300"/>
+<path class="tf" d="M48.0 480L288.0 300"/>
+<path class="tf" d="M96.0 480L296.0 300"/>
+<path class="tf" d="M144.0 480L304.0 300"/>
+<path class="tf" d="M192.0 480L312.0 300"/>
+<path class="tf" d="M240.0 480L320.0 300"/>
+<path class="tf" d="M288.0 480L328.0 300"/>
+<path class="tf" d="M336.0 480L336.0 300"/>
+<path class="tf" d="M384.0 480L344.0 300"/>
+<path class="tf" d="M432.0 480L352.0 300"/>
+<path class="tf" d="M480.0 480L360.0 300"/>
+<path class="tf" d="M528.0 480L368.0 300"/>
+<path class="tf" d="M576.0 480L376.0 300"/>
+<path class="tf" d="M624.0 480L384.0 300"/>
+<path class="tf" d="M672.0 480L392.0 300"/>
+<path class="tf" d="M720.0 480L400.0 300"/>
+<path class="tf" d="M768.0 480L408.0 300"/>
+<path class="tf" d="M0 318H640"/>
+<path class="tf" d="M0 346H640"/>
+<path class="tf" d="M0 384H640"/>
+<path class="tf" d="M0 440H640"/>
+</g>
+<path class="t" d="M40.0 324.0V160.0A32.0 32.0 0 0 1 104.0 160.0V324.0"/>
+<path class="tf" d="M47.7 324.0V160.0A24.3 24.3 0 0 1 96.3 160.0V324.0"/>
+<path class="tf" d="M59.2 249.5l17.9 -17.9"/>
+<path class="t" d="M140.0 286.0V188.0A20.0 20.0 0 0 1 180.0 188.0V286.0"/>
+<path class="tf" d="M144.8 286.0V188.0A15.2 15.2 0 0 1 175.2 188.0V286.0"/>
+<path class="tf" d="M152.0 241.2l11.2 -11.2"/>
+<path class="t" d="M196.0 266.0V197.0A11.0 11.0 0 0 1 218.0 197.0V266.0"/>
+<path class="tf" d="M198.6 266.0V197.0A8.4 8.4 0 0 1 215.4 197.0V266.0"/>
+<path class="tf" d="M202.6 235.6l6.2 -6.2"/>
+<path class="t" d="M565.0 120.0H613.0A5 5 0 0 0 618.0 125.0V235.0A5 5 0 0 0 613.0 240.0H565.0A5 5 0 0 0 560.0 235.0V125.0A5 5 0 0 0 565.0 120.0Z"/>
+<path class="t" d="M475.0 160.0H509.0A5 5 0 0 0 514.0 165.0V241.0A5 5 0 0 0 509.0 246.0H475.0A5 5 0 0 0 470.0 241.0V165.0A5 5 0 0 0 475.0 160.0Z"/>
+<path class="t" d="M435.0 178.0H453.0A5 5 0 0 0 458.0 183.0V233.0A5 5 0 0 0 453.0 238.0H435.0A5 5 0 0 0 430.0 233.0V183.0A5 5 0 0 0 435.0 178.0Z"/>
+<path class="tf" d="M564.0 262.0H614.0A4 4 0 0 0 618.0 266.0V368.0A4 4 0 0 0 614.0 372.0H564.0A4 4 0 0 0 560.0 368.0V266.0A4 4 0 0 0 564.0 262.0Z"/>
+<path class="tf" d="M474.0 262.0H510.0A4 4 0 0 0 514.0 266.0V324.0A4 4 0 0 0 510.0 328.0H474.0A4 4 0 0 0 470.0 324.0V266.0A4 4 0 0 0 474.0 262.0Z"/>
+<path class="tf" d="M434.0 252.0H454.0A4 4 0 0 0 458.0 256.0V290.0A4 4 0 0 0 454.0 294.0H434.0A4 4 0 0 0 430.0 290.0V256.0A4 4 0 0 0 434.0 252.0Z"/>
+<path class="t" d="M254 182H386"/>
+<path class="tf" d="M258 182V178H259.6V176H260.4V178H262V182"/>
+<path class="tf" d="M266 182V178H267.6V176H268.4V178H270V182"/>
+<path class="tf" d="M277 182V176H278.6V174H279.4V176H281V182"/>
+<path class="tf" d="M283 182V172H284.6V170H285.4V172H287V182"/>
+<path class="tf" d="M291 182V172H292.6V170H293.4V172H295V182"/>
+<path class="tf" d="M299 182V176H300.6V174H301.4V176H303V182"/>
+<path class="tf" d="M307 182V172H308.6V170H309.4V172H311V182"/>
+<path class="tf" d="M313 182V174H314.6V172H315.4V174H317V182"/>
+<path class="tf" d="M321 182V172H322.6V170H323.4V172H325V182"/>
+<path class="tf" d="M332 182V174H333.6V172H334.4V174H336V182"/>
+<path class="tf" d="M338 182V176H339.6V174H340.4V176H342V182"/>
+<path class="tf" d="M346 182V178H347.6V176H348.4V178H350V182"/>
+<path class="tf" d="M354 182V176H355.6V174H356.4V176H358V182"/>
+<path class="tf" d="M365 182V178H366.6V176H367.4V178H369V182"/>
+<path class="tf" d="M371 182V176H372.6V174H373.4V176H375V182"/>
+<path class="tf" d="M377 182V176H378.6V174H379.4V176H381V182"/>
+<path class="t" d="M254 204H386"/>
+<path class="tf" d="M258 204V196H259.6V194H260.4V196H262V204"/>
+<path class="tf" d="M266 204V196H267.6V194H268.4V196H270V204"/>
+<path class="tf" d="M272 204V194H273.6V192H274.4V194H276V204"/>
+<path class="tf" d="M278 204V194H279.6V192H280.4V194H282V204"/>
+<path class="tf" d="M289 204V200H290.6V198H291.4V200H293V204"/>
+<path class="tf" d="M300 204V196H301.6V194H302.4V196H304V204"/>
+<path class="tf" d="M311 204V198H312.6V196H313.4V198H315V204"/>
+<path class="tf" d="M322 204V194H323.6V192H324.4V194H326V204"/>
+<path class="tf" d="M328 204V194H329.6V192H330.4V194H332V204"/>
+<path class="tf" d="M339 204V194H340.6V192H341.4V194H343V204"/>
+<path class="tf" d="M350 204V198H351.6V196H352.4V198H354V204"/>
+<path class="tf" d="M361 204V198H362.6V196H363.4V198H365V204"/>
+<path class="tf" d="M372 204V198H373.6V196H374.4V198H376V204"/>
+<path class="t" d="M254 226H386"/>
+<path class="tf" d="M258 226V220H259.6V218H260.4V220H262V226"/>
+<path class="tf" d="M269 226V220H270.6V218H271.4V220H273V226"/>
+<path class="tf" d="M275 226V218H276.6V216H277.4V218H279V226"/>
+<path class="tf" d="M281 226V218H282.6V216H283.4V218H285V226"/>
+<path class="tf" d="M292 226V218H293.6V216H294.4V218H296V226"/>
+<path class="tf" d="M298 226V220H299.6V218H300.4V220H302V226"/>
+<path class="tf" d="M304 226V222H305.6V220H306.4V222H308V226"/>
+<path class="tf" d="M310 226V220H311.6V218H312.4V220H314V226"/>
+<path class="tf" d="M316 226V222H317.6V220H318.4V222H320V226"/>
+<path class="tf" d="M324 226V216H325.6V214H326.4V216H328V226"/>
+<path class="tf" d="M330 226V216H331.6V214H332.4V216H334V226"/>
+<path class="tf" d="M338 226V220H339.6V218H340.4V220H342V226"/>
+<path class="tf" d="M344 226V216H345.6V214H346.4V216H348V226"/>
+<path class="tf" d="M355 226V222H356.6V220H357.4V222H359V226"/>
+<path class="tf" d="M361 226V220H362.6V218H363.4V220H365V226"/>
+<path class="tf" d="M372 226V218H373.6V216H374.4V218H376V226"/>
+<path class="t" d="M246 250H394M250 254V300M390 254V300"/>
+<path class="tf" d="M264.0 262.0H302.0A4 4 0 0 0 306.0 266.0V286.0A4 4 0 0 0 302.0 290.0H264.0A4 4 0 0 0 260.0 286.0V266.0A4 4 0 0 0 264.0 262.0Z"/>
+<path class="tf" d="M338.0 262.0H376.0A4 4 0 0 0 380.0 266.0V286.0A4 4 0 0 0 376.0 290.0H338.0A4 4 0 0 0 334.0 286.0V266.0A4 4 0 0 0 338.0 262.0Z"/>
+<circle cx="320" cy="276" r="40" fill="url(#sh-alone)"/>
+<circle class="luce t" cx="320" cy="276" r="17"/>
+<image href="/assets/logo.svg" x="306" y="270" width="28" height="15" preserveAspectRatio="xMidYMid meet"/>
+<circle class="stella" cx="314.5" cy="266" r=".9"/>
+<circle class="stella" cx="317.3" cy="266" r=".9"/>
+<circle class="stella" cx="320.1" cy="266" r=".9"/>
+<circle class="stella" cx="322.9" cy="266" r=".9"/>
+<circle class="stella" cx="325.7" cy="266" r=".9"/>
+<path class="tf" d="M292 300V310"/>
+<path class="pieno t" d="M18 330L176 318L210 326L52 340Z"/>
+<path class="pieno t" d="M52 340L210 326V404L52 424Z"/>
+<path class="pieno t" d="M18 330L52 340V424L18 410Z"/>
+<path class="tf" d="M60 348L202 336M60 416L202 398"/>
+<ellipse cx="132" cy="378" rx="34" ry="40" fill="url(#sh-alone)"/>
+<ellipse class="luce t" cx="132" cy="376" rx="16" ry="23" transform="rotate(-5 132 376)"/>
+<image href="/assets/logo.svg" x="119" y="369" width="26" height="14" transform="rotate(-5 132 376)" preserveAspectRatio="xMidYMid meet"/>
+<path class="pieno t" d="M84 324L94 300H128L134 322"/>
+<path class="bianco t" d="M452 352Q452 340 464 340H596Q608 340 608 352V396H452Z"/>
+<path class="bianco t" d="M440 380Q440 370 450 370H462V430H440Z"/>
+<path class="bianco t" d="M598 370H610Q620 370 620 380V430H598Z"/>
+<path class="bianco t" d="M462 396H598V420H462Z"/>
+<path class="t" d="M462 420V430H598V420"/>
+<circle class="punto" cx="470" cy="352" r="1.1"/>
+<circle class="punto" cx="486" cy="352" r="1.1"/>
+<circle class="punto" cx="502" cy="352" r="1.1"/>
+<circle class="punto" cx="518" cy="352" r="1.1"/>
+<circle class="punto" cx="534" cy="352" r="1.1"/>
+<circle class="punto" cx="550" cy="352" r="1.1"/>
+<circle class="punto" cx="566" cy="352" r="1.1"/>
+<circle class="punto" cx="582" cy="352" r="1.1"/>
+<circle class="punto" cx="478" cy="366" r="1.1"/>
+<circle class="punto" cx="494" cy="366" r="1.1"/>
+<circle class="punto" cx="510" cy="366" r="1.1"/>
+<circle class="punto" cx="526" cy="366" r="1.1"/>
+<circle class="punto" cx="542" cy="366" r="1.1"/>
+<circle class="punto" cx="558" cy="366" r="1.1"/>
+<circle class="punto" cx="574" cy="366" r="1.1"/>
+<circle class="punto" cx="590" cy="366" r="1.1"/>
+<circle class="punto" cx="470" cy="380" r="1.1"/>
+<circle class="punto" cx="486" cy="380" r="1.1"/>
+<circle class="punto" cx="502" cy="380" r="1.1"/>
+<circle class="punto" cx="518" cy="380" r="1.1"/>
+<circle class="punto" cx="534" cy="380" r="1.1"/>
+<circle class="punto" cx="550" cy="380" r="1.1"/>
+<circle class="punto" cx="566" cy="380" r="1.1"/>
+<circle class="punto" cx="582" cy="380" r="1.1"/>
+<path class="tf" d="M470 352L478 366L486 352L494 366L502 352L510 366L518 352L526 366L534 352L542 366L550 352L558 366L566 352L574 366L582 352L590 366"/>
+<ellipse class="pieno t" cx="398" cy="430" rx="36" ry="9"/>
+<path class="t" d="M398 439V456M386 458H410"/>
+<g class="solo-natale">
+<path class="natale-festone" d="M246 251Q255.2 257.0 264.5 251.0Q273.8 257.0 283.0 251.0Q292.2 257.0 301.5 251.0Q310.8 257.0 320.0 251.0Q329.2 257.0 338.5 251.0Q347.8 257.0 357.0 251.0Q366.2 257.0 375.5 251.0Q384.8 257.0 394.0 251.0"/>
+<circle class="natale-luce" cx="255.2" cy="254.0" r="1.6"/>
+<circle class="natale-rosso" cx="273.8" cy="254.0" r="2.2"/>
+<circle class="natale-luce" cx="292.2" cy="254.0" r="1.6"/>
+<circle class="natale-rosso" cx="310.8" cy="254.0" r="2.2"/>
+<circle class="natale-luce" cx="329.2" cy="254.0" r="1.6"/>
+<circle class="natale-rosso" cx="347.8" cy="254.0" r="2.2"/>
+<circle class="natale-luce" cx="366.2" cy="254.0" r="1.6"/>
+<circle class="natale-rosso" cx="384.8" cy="254.0" r="2.2"/>
+<path class="natale-festone" d="M20 331Q31.1 336.1 42.3 329.3Q53.4 334.4 64.6 327.6Q75.7 332.7 86.9 325.9Q98.0 331.0 109.1 324.1Q120.3 329.3 131.4 322.4Q142.6 327.6 153.7 320.7Q164.9 325.9 176.0 319.0"/>
+<circle class="natale-luce" cx="31.1" cy="333.1" r="1.6"/>
+<circle class="natale-rosso" cx="53.4" cy="331.4" r="2.2"/>
+<circle class="natale-luce" cx="75.7" cy="329.7" r="1.6"/>
+<circle class="natale-rosso" cx="98.0" cy="328.0" r="2.2"/>
+<circle class="natale-luce" cx="120.3" cy="326.3" r="1.6"/>
+<circle class="natale-rosso" cx="142.6" cy="324.6" r="2.2"/>
+<circle class="natale-luce" cx="164.9" cy="322.9" r="1.6"/>
+<path class="natale-rosso" d="M318 248l-5 -3v6zM322 248l5 -3v6z"/>
+<path class="natale-albero" d="M402 260L410 274H406L414 288H409L417 298H387L395 288H390L398 274H394Z"/>
+<circle class="stella" cx="402" cy="262" r="1.8"/>
+</g>
+</svg>

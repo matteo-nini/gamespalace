@@ -14,13 +14,6 @@
     setTimeout(function () { try { yes.focus({ preventScroll: true }); } catch (e) {} }, 50);
   }
 
-  // Video dell'apertura: fermo se il visitatore chiede meno movimento o risparmio dati (resta l'immagine)
-  var video = document.querySelector(".apertura__video");
-  if (video) {
-    var fermo = (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) || (navigator.connection && navigator.connection.saveData);
-    if (fermo) { video.removeAttribute("autoplay"); video.pause(); }
-  }
-
   // Ombra sotto l'intestazione allo scroll
   var nav = document.querySelector(".nav");
   if (nav) {
